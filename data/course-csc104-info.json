@@ -1,0 +1,471 @@
+{
+  "_created": "2026-08-31 — New course added to dyn-syllabi for Fall 2026. Built from the CSC 104 Course Outline Record (Curriculum Committee approved 12/5/2025, proposal start Fall 2026) and the instructor's Fall 2025 CSC104 HTML syllabus, which supplied the 15-week phase structure. CSLOs are verbatim from the COR. Textbook updated to the 2025 Shelly Cashman Series Collection per the instructor.",
+  "_source": "cors/csc104-cor.pdf (CCC000368979); csc104syllabusfall2025.html",
+  "_todoBeforePosting": [
+    "Section number is 0840 — confirm the CRN and add it to metadata.section/metadata.crn.",
+    "IMPORTANT: this section runs 9/1/2026 - 12/11/2026 (15 weeks), while the full Fall 2026 term is 8/17 - 12/11 (17 weeks). The shared college-policies.json keyDates (add/drop 8/28/2026, W deadline 11/6/2026) are FULL-TERM dates and are almost certainly wrong for a 15-week late-start section. Get the section-specific census, drop-without-notation, refund, and W deadlines from Enrollment Services and either (a) confirm they match, or (b) surface the section dates in importantDates so students are not misled by the Policies tab.",
+    "Confirm the drafted grading breakdown, the 1000-point total, and the per-assignment point values below.",
+    "Confirm the drafted late-work policy — it deliberately differs from the shared LATE policy and says so.",
+    "Confirm the AI policy stance (Limited) and specifically the Microsoft 365 Copilot language, since Copilot ships inside the applications students are required to install.",
+    "Confirm whether MindTap is being used this term and, if so, that the MindTap module numbering matches the Word 1-5 / Excel 1-4 / PowerPoint 1-3 mapping in the schedule."
+  ],
+  "_courseObjectives": [
+    "Introduce students to basic fundamental computer concepts such as operating systems, hardware, networking and graphics.",
+    "Demonstrate the interface for and how to use a word processing application.",
+    "Demonstrate basic features in a spreadsheet application.",
+    "Demonstrate email and group scheduling processes.",
+    "Demonstrate tools, tips and techniques for using a presentation application."
+  ],
+  "metadata": {
+    "code": "CSC 104",
+    "section": "0840",
+    "title": "Computers and Computer Applications",
+    "credits": "3",
+    "creditBreakdown": "2.5 lecture + 1.5 lab hours per week",
+    "format": "Online (Asynchronous)",
+    "term": "Fall 2026",
+    "prerequisite": "None",
+    "_transferability": "Transferable to CSU only (COR, approved)",
+    "_courseControlNumber": "CCC000368979",
+    "_sectionDates": "9/1/2026 - 12/11/2026 (15 weeks)"
+  },
+  "description": {
+    "catalog": "This course will present the computer as a problem-solving tool, with a focus on word processing, spreadsheet, presentation, email and group scheduling applications. Additional topics include an introduction to fundamental computer concepts such as operating systems, hardware, networking and graphics.",
+    "expanded": "This section is delivered <strong>fully online with no required synchronous meetings</strong>. Every week releases on Monday and closes Sunday at 11:59 PM, so you can fit the work around a job or family schedule &mdash; but the weekly rhythm is real, and this course is very hard to catch up on once you fall behind, because each module builds on the file-handling and formatting habits of the one before it. The course moves through four blocks: a short orientation to computer concepts and file management, then extended hands-on work in Microsoft Word, Microsoft Excel, and Microsoft PowerPoint, finishing with email and calendar management in Microsoft Outlook. <strong>Note that this section runs 15 weeks (9/1/2026 &ndash; 12/11/2026) rather than the full 17-week term</strong>, so the same amount of work is compressed into two fewer weeks."
+  },
+  "purpose": {
+    "why": "Almost every job you will apply for assumes you can already do this. Employers rarely list &ldquo;can build a formatted multi-page document&rdquo; or &ldquo;can build a working spreadsheet&rdquo; as a requirement, because they assume it &mdash; and then they find out in the first week whether it is true. This course closes that gap deliberately and with practice, so that the assumption is safe in your case.",
+    "beyond": "The habits matter more than the menus. Ribbons move and features get renamed, but the underlying skills &mdash; organizing files so you can find them again, using styles instead of manual formatting, building a spreadsheet whose numbers update themselves instead of being retyped, designing a slide that helps rather than distracts, and writing a professional email that gets a useful reply &mdash; carry across every version and every competing product you will ever be handed."
+  },
+  "slos": [
+    "Use a word-processing application to create, format edit and save a multi-page document that includes features such as tables, ClipArt, borders, shading, headers and footers, as measured by exam questions, exercises and/or projects.",
+    "Use a presentation application to create, format, edit and save a presentation that includes features such as multiple slide layouts, consistent slide design, ClipArt, slide master, headers, footers, transitions and animations, as measured by exam questions, exercises and/or projects.",
+    "Use a spreadsheet application to create, format, edit and save a workbook that includes features such as formulas, functions, ClipArt, borders, shading, charts, headers and footers, as measured by exam questions, exercises, and/or projects.",
+    "Use an email and scheduling application to compose, reply and manage email as well as to create and schedule meetings using an integrated scheduler."
+  ],
+  "schedule": {
+    "phases": [
+      {
+        "title": "Phase 1: Computer Concepts & File Management (Week 1)",
+        "description": "A short orientation block. You set up your tools, learn how this course runs, and build the file-management habits that everything afterward depends on. Do not skip this week because it looks light &mdash; students who never sort out where their files are spend the rest of the term losing work.",
+        "weeks": [
+          {
+            "weekLabel": "Week 1 (9/1/2026 - 9/6/2026)",
+            "weekNumber": 1,
+            "dates": "9/1/2026 - 9/6/2026",
+            "topics": [
+              "Course orientation: how Canvas, the eBook, and MindTap fit together",
+              "Fundamental computer concepts: operating systems, hardware, networking, graphics",
+              "Installing and activating Microsoft 365 (free for Mendocino College students)",
+              "File management: folders, naming, file types and extensions, cloud vs. local storage",
+              "Saving, locating, and submitting a file you can find again"
+            ],
+            "readings": "Course orientation materials in Canvas; Office/Windows or Office/macOS &ldquo;Getting Started&rdquo; module in the eBook",
+            "assignments": [
+              "Hands-On: Getting Started Lab &mdash; install Microsoft 365, build your CSC 104 folder structure, save and submit a test file (25 pts)",
+              "Discussion 1: Introductions and your current comfort level with computers (20 pts)"
+            ],
+            "deliverableDueDate": "Sunday 9/6/2026 11:59 PM",
+            "notes": "Short first week &mdash; the section starts Tuesday 9/1. If you cannot install Microsoft 365, contact the IT Help Desk <strong>this week</strong>, not in Week 3."
+          }
+        ]
+      },
+      {
+        "title": "Phase 2: Word Processing with Microsoft Word (Weeks 2-6)",
+        "description": "Five weeks building from a first formatted document to a multi-page document with tables, graphics, headers and footers, and consistent styles &mdash; the evidence for SLO 1. The block closes with a project you design yourself.",
+        "weeks": [
+          {
+            "weekLabel": "Week 2 (9/7/2026 - 9/13/2026)",
+            "weekNumber": 2,
+            "dates": "9/7/2026 - 9/13/2026",
+            "topics": [
+              "The Word interface: ribbon, backstage view, views and zoom",
+              "Creating, saving, and reopening a document",
+              "Formatting text: fonts, sizes, styles, alignment, spacing",
+              "Inserting and formatting a picture",
+              "Continued file management practice"
+            ],
+            "readings": "Word Module 1",
+            "assignments": [
+              "MindTap: Word Module 1 training and skill assessment (25 pts)",
+              "Hands-On: Word Module 1 application files (25 pts)"
+            ],
+            "deliverableDueDate": "Sunday 9/13/2026 11:59 PM",
+            "notes": "Labor Day is Monday 9/7. This is an asynchronous course, so the week runs as scheduled &mdash; but the campus is closed that day and email replies will be slower."
+          },
+          {
+            "weekLabel": "Week 3 (9/14/2026 - 9/20/2026)",
+            "weekNumber": 3,
+            "dates": "9/14/2026 - 9/20/2026",
+            "topics": [
+              "Page layout: margins, orientation, page and section breaks",
+              "Headers and footers, page numbering",
+              "Lists, indents, tabs and alignment",
+              "Borders and shading",
+              "Proofing tools and their limits"
+            ],
+            "readings": "Word Module 2",
+            "assignments": [
+              "MindTap: Word Module 2 training and skill assessment (25 pts)",
+              "Hands-On: Word Module 2 application files (25 pts)"
+            ],
+            "deliverableDueDate": "Sunday 9/20/2026 11:59 PM"
+          },
+          {
+            "weekLabel": "Week 4 (9/21/2026 - 9/27/2026)",
+            "weekNumber": 4,
+            "dates": "9/21/2026 - 9/27/2026",
+            "topics": [
+              "Tables: creating, structuring, formatting, and using them for layout",
+              "Working with graphics, shapes, and text wrapping",
+              "Document organization and navigation",
+              "Business documents: memo, cover letter, resume conventions"
+            ],
+            "readings": "Word Module 3",
+            "assignments": [
+              "MindTap: Word Module 3 training and skill assessment (25 pts)",
+              "Hands-On: Word Module 3 application files (25 pts)",
+              "Discussion 2: Post a document you reformatted and explain one choice you made (20 pts)"
+            ],
+            "deliverableDueDate": "Sunday 9/27/2026 11:59 PM",
+            "notes": "Campus holiday Friday 9/25. Coursework is unaffected; the campus is closed and responses will be slower that day."
+          },
+          {
+            "weekLabel": "Week 5 (9/28/2026 - 10/4/2026)",
+            "weekNumber": 5,
+            "dates": "9/28/2026 - 10/4/2026",
+            "topics": [
+              "Styles: applying, modifying, and why manual formatting fails at scale",
+              "Multi-page documents: sections, headers/footers that differ by section",
+              "Embedded data: charts, objects, and content from other applications",
+              "References: footnotes, captions, and simple citation tools"
+            ],
+            "readings": "Word Module 4",
+            "assignments": [
+              "MindTap: Word Module 4 training and skill assessment (25 pts)",
+              "Hands-On: Word Module 4 application files (25 pts)"
+            ],
+            "deliverableDueDate": "Sunday 10/4/2026 11:59 PM"
+          },
+          {
+            "weekLabel": "Week 6 (10/5/2026 - 10/11/2026)",
+            "weekNumber": 6,
+            "dates": "10/5/2026 - 10/11/2026",
+            "topics": [
+              "Reviewing and revising: track changes, comments, compare",
+              "Templates and reusable document design",
+              "Sharing, exporting to PDF, and printing",
+              "Putting the whole Word skill set together"
+            ],
+            "readings": "Word Module 5",
+            "assignments": [
+              "MindTap: Word Module 5 training and skill assessment (25 pts)",
+              "<strong>Word Application Project</strong> &mdash; a multi-page document of your own design using tables, graphics, borders/shading, styles, and headers and footers (100 pts)"
+            ],
+            "deliverableDueDate": "Sunday 10/11/2026 11:59 PM",
+            "notes": "First major project. Projects are not accepted late without an arrangement made <em>before</em> the due date &mdash; start early."
+          }
+        ]
+      },
+      {
+        "title": "Phase 3: Spreadsheets with Microsoft Excel (Weeks 7-11)",
+        "description": "Five weeks moving from cells and formulas to functions, absolute and relative referencing, formatting, and charts &mdash; the evidence for SLO 3. This is the block students most often underestimate; the arithmetic is easy, the cell referencing is not.",
+        "weeks": [
+          {
+            "weekLabel": "Week 7 (10/12/2026 - 10/18/2026)",
+            "weekNumber": 7,
+            "dates": "10/12/2026 - 10/18/2026",
+            "topics": [
+              "The Excel interface: workbooks, worksheets, cells, ranges",
+              "Entering and editing text, numbers, and dates",
+              "Building a first formula; order of operations",
+              "AutoFill and the fill handle",
+              "Basic cell formatting"
+            ],
+            "readings": "Excel Module 1",
+            "assignments": [
+              "MindTap: Excel Module 1 training and skill assessment (25 pts)",
+              "Hands-On: Excel Module 1 application files (25 pts)"
+            ],
+            "deliverableDueDate": "Sunday 10/18/2026 11:59 PM"
+          },
+          {
+            "weekLabel": "Week 8 (10/19/2026 - 10/25/2026)",
+            "weekNumber": 8,
+            "dates": "10/19/2026 - 10/25/2026",
+            "topics": [
+              "Functions: SUM, AVERAGE, MIN, MAX, COUNT",
+              "Relative vs. absolute cell references, and when each one breaks",
+              "Copying formulas across rows and columns",
+              "Number formats: currency, percentage, date, decimals"
+            ],
+            "readings": "Excel Module 2",
+            "assignments": [
+              "MindTap: Excel Module 2 training and skill assessment (25 pts)",
+              "Hands-On: Excel Module 2 application files (25 pts)",
+              "Discussion 3: Describe a real task in your life or work that a spreadsheet would improve (20 pts)"
+            ],
+            "deliverableDueDate": "Sunday 10/25/2026 11:59 PM"
+          },
+          {
+            "weekLabel": "Week 9 (10/26/2026 - 11/1/2026)",
+            "weekNumber": 9,
+            "dates": "10/26/2026 - 11/1/2026",
+            "topics": [
+              "Worksheet layout: rows, columns, freezing panes, multiple sheets",
+              "Borders, shading, cell styles, and conditional formatting",
+              "Sorting and filtering data",
+              "Headers, footers, and print setup for spreadsheets"
+            ],
+            "readings": "Excel Module 3",
+            "assignments": [
+              "MindTap: Excel Module 3 training and skill assessment (25 pts)",
+              "Hands-On: Excel Module 3 application files (25 pts)"
+            ],
+            "deliverableDueDate": "Sunday 11/1/2026 11:59 PM"
+          },
+          {
+            "weekLabel": "Week 10 (11/2/2026 - 11/8/2026)",
+            "weekNumber": 10,
+            "dates": "11/2/2026 - 11/8/2026",
+            "topics": [
+              "Charts: column, bar, line, and pie &mdash; and choosing between them",
+              "Chart elements: titles, axis labels, legends, data labels",
+              "Evaluating whether a chart actually communicates the data",
+              "Inserting images and shapes into a workbook"
+            ],
+            "readings": "Excel Module 4",
+            "assignments": [
+              "MindTap: Excel Module 4 training and skill assessment (25 pts)",
+              "Hands-On: Excel Module 4 application files (25 pts)"
+            ],
+            "deliverableDueDate": "Sunday 11/8/2026 11:59 PM",
+            "notes": "The full-term last day to drop with a &lsquo;W&rsquo; notation is November 6, 2026. This 15-week section may have a different deadline &mdash; confirm your section's date in your Class Schedule or with Enrollment Services before you rely on it."
+          },
+          {
+            "weekLabel": "Week 11 (11/9/2026 - 11/15/2026)",
+            "weekNumber": 11,
+            "dates": "11/9/2026 - 11/15/2026",
+            "topics": [
+              "Designing a workbook that someone else can use",
+              "Documenting your assumptions",
+              "Checking formulas: what a wrong answer looks like",
+              "Putting the whole Excel skill set together"
+            ],
+            "readings": "Review Excel Modules 1-4",
+            "assignments": [
+              "<strong>Excel Application Project</strong> &mdash; a workbook of your own design using formulas, functions, absolute and relative references, formatting, borders/shading, at least one chart, and headers and footers (100 pts)",
+              "Discussion 4: Share your chart and explain why you chose that chart type (20 pts)"
+            ],
+            "deliverableDueDate": "Sunday 11/15/2026 11:59 PM",
+            "notes": "Veterans Day is Wednesday 11/11. The campus is closed; the week runs as scheduled."
+          }
+        ]
+      },
+      {
+        "title": "Phase 4: Presentations, Email & Scheduling (Weeks 12-15)",
+        "description": "The final block: three weeks of PowerPoint producing the evidence for SLO 2, then a closing week on Outlook email and calendar management for SLO 4.",
+        "weeks": [
+          {
+            "weekLabel": "Week 12 (11/16/2026 - 11/22/2026)",
+            "weekNumber": 12,
+            "dates": "11/16/2026 - 11/22/2026",
+            "topics": [
+              "The PowerPoint interface and views",
+              "Slide layouts and why you should use them rather than free-floating text boxes",
+              "Formatting text on a slide; readability at a distance",
+              "Presentation guidelines: what belongs on a slide and what belongs in your mouth"
+            ],
+            "readings": "PowerPoint Module 1",
+            "assignments": [
+              "MindTap: PowerPoint Module 1 training and skill assessment (25 pts)",
+              "Hands-On: PowerPoint Module 1 application files (25 pts)"
+            ],
+            "deliverableDueDate": "Sunday 11/22/2026 11:59 PM"
+          },
+          {
+            "weekLabel": "Week 13 (11/23/2026 - 11/29/2026)",
+            "weekNumber": 13,
+            "dates": "11/23/2026 - 11/29/2026",
+            "topics": [
+              "Themes, templates, and consistent slide design",
+              "The slide master: changing every slide at once",
+              "Headers, footers, and slide numbering",
+              "Images, shapes, and simple media on a slide"
+            ],
+            "readings": "PowerPoint Module 2",
+            "assignments": [
+              "MindTap: PowerPoint Module 2 training and skill assessment (25 pts)"
+            ],
+            "deliverableDueDate": "Sunday 11/29/2026 11:59 PM",
+            "notes": "Thanksgiving break is 11/25 - 11/29. This week is deliberately light &mdash; one MindTap module, no hands-on file, no discussion. Everything is posted by Monday 11/23 so you can finish before the holiday if you want to."
+          },
+          {
+            "weekLabel": "Week 14 (11/30/2026 - 12/6/2026)",
+            "weekNumber": 14,
+            "dates": "11/30/2026 - 12/6/2026",
+            "topics": [
+              "Transitions and animations &mdash; and using them sparingly",
+              "Speaker notes, handouts, and rehearsal tools",
+              "Exporting and sharing a presentation",
+              "Putting the whole PowerPoint skill set together"
+            ],
+            "readings": "PowerPoint Module 3",
+            "assignments": [
+              "MindTap: PowerPoint Module 3 training and skill assessment (25 pts)",
+              "<strong>PowerPoint Application Project</strong> &mdash; a presentation of your own design using multiple slide layouts, a consistent theme, the slide master, graphics, headers and footers, transitions, and animations (100 pts)",
+              "Discussion 5: Post one slide from your deck and explain a design decision (20 pts)"
+            ],
+            "deliverableDueDate": "Sunday 12/6/2026 11:59 PM"
+          },
+          {
+            "weekLabel": "Week 15 (12/7/2026 - 12/11/2026)",
+            "weekNumber": 15,
+            "dates": "12/7/2026 - 12/11/2026",
+            "topics": [
+              "Outlook: composing, formatting, replying, and Reply All",
+              "Managing a mailbox: folders, rules, filtering, conversation tracking",
+              "Automatic replies and professional email conventions",
+              "Tasks and to-do lists",
+              "The calendar: creating events, scheduling meetings, inviting required and optional attendees, and finding a time that works for everyone"
+            ],
+            "readings": "Outlook / Email and Scheduling module",
+            "assignments": [
+              "<strong>Email &amp; Scheduling Module</strong> &mdash; compose and reply to a set of business emails, configure your mailbox with folders and a filtering rule, and schedule a meeting around multiple attendees' availability (50 pts)"
+            ],
+            "deliverableDueDate": "Friday 12/11/2026 11:59 PM",
+            "notes": "Short final week &mdash; the section ends Friday 12/11. <strong>Everything closes at 11:59 PM on 12/11/2026.</strong> No work of any kind is accepted after that time, so do not save late submissions for this week."
+          }
+        ]
+      }
+    ]
+  },
+  "grading": {
+    "breakdown": [
+      {
+        "category": "MindTap Training & Skill Assessments",
+        "percentage": 30,
+        "description": "Guided, in-application practice with immediate feedback, one module per week (12 total, 25 pts each). This is where you learn the feature; the hands-on file is where you prove it."
+      },
+      {
+        "category": "Hands-On Application Files",
+        "percentage": 25,
+        "description": "Files you build and submit yourself in Word, Excel, or PowerPoint (10 total, 25 pts each). Graded on whether the required features are present and correctly used."
+      },
+      {
+        "category": "Application Projects",
+        "percentage": 30,
+        "description": "Three open-ended projects of your own design &mdash; Word (Week 6), Excel (Week 11), PowerPoint (Week 14), 100 pts each. These are the primary evidence for SLOs 1, 3, and 2."
+      },
+      {
+        "category": "Discussions",
+        "percentage": 10,
+        "description": "Five discussions (20 pts each) in which you post work and explain a choice you made. Full credit requires an original post and a substantive reply to a classmate."
+      },
+      {
+        "category": "Email & Scheduling Module",
+        "percentage": 5,
+        "description": "The Week 15 Outlook module (50 pts), the evidence for SLO 4."
+      }
+    ],
+    "scale": [
+      { "grade": "A", "range": "90-100%" },
+      { "grade": "B", "range": "80-89%" },
+      { "grade": "C", "range": "70-79%" },
+      { "grade": "D", "range": "60-69%" },
+      { "grade": "F", "range": "Below 60%" }
+    ],
+    "totalPoints": 1000
+  },
+  "materials": {
+    "required": [
+      "<strong>Textbook:</strong> <em>The Shelly Cashman Series&reg; Collection, Microsoft&reg; 365&reg; &amp; Office&reg;</em> by Steven M. Freund, Corinne Hoisington, Rob Wilson, Karen Porter, Susan Sebok, Misty E. Vermaat, Jill West. 1st Edition, Cengage, &copy;2025. <strong>ISBN 9780357881309</strong> (6-month rental).",
+      "<strong>Alternate option &mdash; Cengage Unlimited:</strong> if you are taking other courses that use Cengage books, a Cengage Unlimited subscription is much less expensive. Both the eBook <em>and</em> the MindTap access required for this course are included in Cengage Unlimited.",
+      "<strong>Microsoft 365 &mdash; free for all Mendocino College students.</strong> Install the <strong>desktop</strong> version (Windows or Mac). The web-based apps do not include every feature used in this course. Contact <a href=\"mailto:helpdesk@mendocino.edu\" style=\"color: #1e3a8a;\">helpdesk@mendocino.edu</a> if you need help installing it.",
+      "A computer running Windows 10/11 or macOS 10.14 or newer on which you can install applications. A tablet or phone is not sufficient for this course.",
+      "A reliable internet connection. If yours is limited, the Ukiah campus and the college centers have open lab computers and WiFi &mdash; plan for that rather than around it."
+    ],
+    "optional": [
+      "A USB drive or a cloud folder (OneDrive is included with your college Microsoft 365 account) for keeping a second copy of your work. Losing a project the night before it is due is the single most preventable disaster in this course.",
+      "Headphones, for the video walkthroughs."
+    ]
+  },
+  "importantDates": [
+    {
+      "week": 1,
+      "event": "Section begins",
+      "description": "Tuesday 9/1/2026. This section runs 15 weeks, two weeks shorter than the full Fall 2026 term."
+    },
+    {
+      "week": 1,
+      "event": "Add / drop / refund deadlines",
+      "description": "The dates listed under Policies &amp; Resources are <strong>full-term</strong> dates. Because this is a 15-week section, your add, drop-without-notation, refund, and withdrawal deadlines may differ. Confirm them in your Class Schedule or with Enrollment Services."
+    },
+    {
+      "week": 6,
+      "event": "Word Application Project due",
+      "description": "Sunday 10/11/2026 11:59 PM. 100 points."
+    },
+    {
+      "week": 11,
+      "event": "Excel Application Project due",
+      "description": "Sunday 11/15/2026 11:59 PM. 100 points."
+    },
+    {
+      "week": 13,
+      "event": "Thanksgiving break",
+      "description": "11/25 - 11/29/2026. Week 13 is deliberately light and everything is posted by Monday 11/23."
+    },
+    {
+      "week": 14,
+      "event": "PowerPoint Application Project due",
+      "description": "Sunday 12/6/2026 11:59 PM. 100 points."
+    },
+    {
+      "week": 15,
+      "event": "Section ends &mdash; hard close",
+      "description": "Friday 12/11/2026 11:59 PM. All work in the course closes at this time; nothing is accepted afterward."
+    }
+  ],
+  "workload": {
+    "hoursPerWeek": 10,
+    "breakdown": "2.5 hrs lecture-equivalent + 1.5 hrs lab-equivalent + 5 hrs out-of-class per week at full-term pace, compressed",
+    "notes": "The Course Outline of Record sets this course at 68 in-class hours (42.5 lecture + 25.5 lab) and 85 out-of-class hours &mdash; 153 total student learning hours &mdash; which is 9 hours per week across a 17-week term. This section covers the same 153 hours in 15 weeks, so plan on roughly <strong>10 hours per week</strong>. In an asynchronous course the &ldquo;in-class&rdquo; hours are the time you spend in the eBook, the video walkthroughs, and MindTap; the &ldquo;lab&rdquo; hours are the time in the applications themselves. If you are consistently spending far more than 10 hours, come to student hours &mdash; that usually means a habit is costing you time, and it is fixable."
+  },
+  "policies": {
+    "attendance": "There are no synchronous meetings, but this is not a self-paced course. Attendance in an online course is measured by academic activity, not by logging in. You are expected to be active in Canvas at least three times a week and to submit work every week. A student who submits nothing for two consecutive weeks and does not respond to contact may be dropped for non-participation. If something in your life makes a week impossible, message me through the Canvas Inbox before the week ends &mdash; that is not an imposition, it is the whole reason I have an inbox.",
+    "lateWork": "<strong>This policy replaces the general Assignments &amp; Late Submissions statement in the college policies below for this course.</strong> MindTap assessments, hands-on application files, and discussions are accepted up to <strong>7 days</strong> after the due date with a 15% deduction; after 7 days they close. The three Application Projects and the Week 15 Email &amp; Scheduling Module are <strong>not accepted late</strong> unless you arrange it with me <em>before</em> the due date, in which case there is no penalty. Ask early and the answer is usually yes; ask afterward and it is usually no. Regardless of any arrangement, <strong>everything in the course closes at 11:59 PM on Friday 12/11/2026</strong> and nothing can be accepted after that.",
+    "makeupExams": "This course has no proctored exams and no final exam. Assessment is by MindTap skill assessments, hands-on files, projects, and discussions. MindTap training activities may be attempted more than once; skill assessments follow the attempt limits shown in MindTap for each module.",
+    "academicIntegrity": "All work you submit must be your own. Do not share your assignment files with other students and do not submit a file someone else built &mdash; including a file built by an AI tool. Because this course is about tool use, the AI rules are specific enough to need their own section: see <strong>AI Policy for CSC 104</strong> at the top of this page. The college's Academic Honesty policy (AP 5500.2) applies in full."
+  },
+  "aiPolicy": {
+    "title": "AI Policy for CSC 104",
+    "approach": "<strong>Limited.</strong> AI is a legitimate way to <em>learn</em> a feature. It is not a legitimate way to <em>produce</em> the file you hand in.",
+    "summary": "The outcomes for this course are performance outcomes &mdash; every one of them starts with the word <em>Use</em>. The evidence that you can use Word, Excel, PowerPoint, and Outlook is the document, the workbook, the deck, and the mailbox you built. If a tool built them, there is no evidence, and the grade measures nothing. So: ask AI anything you want about <em>how</em> something works, and then go do it yourself in the application.",
+    "scopeNote": "This policy covers CSC 104 only. Other instructors &mdash; including me, in other courses &mdash; set different rules, some far more permissive. Do not carry this policy into another class, and do not carry another class's policy into this one.",
+    "permitted": [
+      "Ask an AI assistant to explain what a feature does, what a menu is for, or what an error message means.",
+      "Ask it to translate between Windows and Mac, or between the desktop and web versions, when the book's steps do not match what is on your screen.",
+      "Ask it to help you troubleshoot &mdash; why a formula returns <code>#REF!</code>, why your header appears on the wrong page, why a slide layout will not stay put.",
+      "Ask it to generate <em>practice material</em> to work on: sample paragraphs, a set of fake sales numbers, a topic for a practice deck.",
+      "Ask it to quiz you, or to explain a concept from the reading a different way when the book's explanation is not landing.",
+      "Use spell check, grammar check, autocorrect, and design suggestions &mdash; these are ordinary application features, not what this policy is about."
+    ],
+    "required": [
+      "Build every file you submit yourself, in the application, with your own hands on the keyboard.",
+      "Be able to reproduce any technique in your submitted work on request. If I ask you in student hours to show me how you did something, you should be able to show me.",
+      "If AI helped you understand something, say so briefly in the Canvas submission comment. There is no penalty for this &mdash; it is a good habit and I would rather know."
+    ],
+    "notPermittedHeading": "What you may not do",
+    "notPermitted": [
+      "Have an AI tool generate, write, or format the document, workbook, or presentation you submit &mdash; in whole or in part.",
+      "Use <strong>Microsoft 365 Copilot</strong> or any other AI feature built into the Office applications to produce graded work. Copilot ships inside the applications you are required to install, and it will happily write your document, build your formulas, or generate your slides. Turn to it after this course, not during it.",
+      "Paste a project's instructions into an AI tool and submit what comes back.",
+      "Use AI to write your discussion posts or replies.",
+      "Use AI during a MindTap skill assessment."
+    ],
+    "whyThisLine": "Every SLO in this course is a performance outcome: <em>use</em> a word processor, <em>use</em> a spreadsheet, <em>use</em> a presentation application, <em>use</em> an email and scheduling application. The artifact is not a description of the skill &mdash; it <em>is</em> the skill. There is also a practical reason. The employer who assumes you can build a working spreadsheet will find out in your first week whether that is true, and an AI tool will not be sitting beside you explaining why your absolute references broke. The point of these fifteen weeks is that you can do it.",
+    "consequences": "A submission that was produced by an AI tool rather than by you earns no credit for that assignment, and I will ask you to meet with me. A second instance is referred under the college's Academic Honesty policy (AP 5500.2). I would much rather have the conversation in Week 3 than the referral in Week 12.",
+    "uncertainty": "<strong>Not sure whether something crosses the line?</strong> Ask me <em>before</em> you submit &mdash; Canvas Inbox, student hours, or by appointment. Asking is always free and has never once counted against a student. Guessing wrong is the expensive option."
+  }
+}
