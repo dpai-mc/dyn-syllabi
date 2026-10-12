@@ -1,14 +1,14 @@
 {
-  "_created": "2026-08-31 — Second Fall 2026 CSC104 section (9 weeks, 10/12 - 12/11/2026). Cloned from course-csc104-info.json (the 15-week 0840 section) and recompressed. Same COR, same CSLOs, same textbook, same grading structure and point totals; only the schedule, term dates, workload, and pace-related policy language differ.",
-  "_revised2": "Grading is deliberately IDENTICAL to the 0840 section: 14 x 25 + 13 x 100 + 2 x 200 = 2050 assigned, lowest 25 and lowest 100 dropped, graded out of 1925, same three category percentages. Keeping the two sections' grading identical means a change to one is a change to both — check both files when point values move.",
-  "_pointsMath": "Every submission is graded; the drops are applied by Canvas at the end of the term as 'drop lowest' rules on the two assignment groups. Assigned points total 2050: 14 x 25 = 350 (Week 1 Introductions Discussion + 13 MindTap trainings), 13 x 100 = 1300 MindTap projects, 2 x 200 = 400 Canvas projects. One 25-pt score and one 100-pt score are dropped, so 125 points come off and the grade is computed out of 1925. Category shares are calculated on the after-drop numbers: 325/1925 = 16.9%, 1200/1925 = 62.3%, 400/1925 = 20.8%. Any validator that sums the per-week 'pts' values in assignments[] will get 2050, not 1925 — that is expected here, not a bug.",
+  "_created": "2026-08-31 — Second Fall 2026 CSC104 section (9 weeks, 10/12 - 12/11/2026). Cloned from course-csc104-info.json (the 15-week 0840 section) and recompressed. Same COR, same CSLOs, same textbook, same grading structure; differs in schedule, term dates, workload, pace-related policy language, and (since 2026-10-08) one extra Outlook module.",
+  "_revised2": "Grading structure matches the 0840 section (same drop rules, same 50-pt File Management assignment, same 200-pt Canvas projects) but is NOT identical as of 2026-10-08: this section splits Outlook into two modules, so it has 14 x 25 + 13 x 100 + 50 + 2 x 200 = 2100 assigned, graded out of 1975, vs. 1975 / 1850 in 0840. Check both files when point values move.",
+  "_pointsMath": "Every submission is graded; the drops are applied by Canvas at the end of the term as 'drop lowest' rules on the 25-pt and 100-pt assignment groups. Assigned points total 2100: 14 x 25 = 350 (Week 1 Introductions Discussion + 13 MindTap trainings: Word 1-4, Excel 1-4, PowerPoint 1-3, Outlook Managing Email, Outlook Managing Calendars), 13 x 100 = 1300 MindTap projects, 1 x 50 = 50 File Management assignment, 2 x 200 = 400 Canvas projects. One 25-pt score and one 100-pt score are dropped, so 125 points come off and the grade is computed out of 1975. Category shares on after-drop numbers: 325/1975 = 16.46%, 1200/1975 = 60.76%, 50/1975 = 2.53%, 400/1975 = 20.25%; displayed as 16.5 / 60.8 / 2.5 / 20.2 (largest-remainder rounding so the column sums to 100.0). A validator that sums the per-week 'pts' values in assignments[] will get 2100, not 1975 — expected here, not a bug.",
   "_revised": "Course Outline carries no topic lists or readings, same as the 0840 section — the textbook is new to the instructor this term. Week label lives in the `dates` string because the renderer ignores `weekLabel`.",
   "_source": "cors/csc104-cor.pdf (CCC000368979); data/course-csc104-info.json; instructor direction 2026-08-31",
   "_todoBeforePosting": [
     "ADD/DROP DEADLINES ARE CRITICAL HERE: the shared college-policies.json shows full-term dates (add 8/28/2026, W 11/6/2026). The add deadline is six weeks BEFORE this section starts and the W deadline falls in its Week 4. Both are wrong for a 9-week section and will actively mislead students. Get section 4636's real deadlines from Enrollment Services before posting.",
-    "Confirm the compressed late-work window (4 days instead of 7) and the one-week non-participation trigger — both are drafted, not instructor-supplied.",
+    "Confirm File Management's grading category: drafted as its own non-droppable 50-pt category (not in either drop group).",
     "Confirm the module-per-week pairings once the new textbook's chapter structure is known.",
-    "RESOLVED 2026-08-31: end date is 12/11/2026, same as every other Fall 2026 section (an earlier 12/10 was an error). Week 8/9 split stays 2 + 2 — the instructor notes the Outlook module moves quickly. 17 hrs/week figure stays visible on purpose; the instructor will address it in the welcome video. Section number 4636 confirmed."
+    "RESOLVED 2026-10-08: half-week schedule, Outlook split into two modules, Word 5 removed, late window 'until the next deadline'. RESOLVED 2026-08-31: end date 12/11/2026, 17 hrs/week figure stays visible on purpose (instructor addresses it in the welcome video), section number 4636."
   ],
   "_courseObjectives": [
     "Introduce students to basic fundamental computer concepts such as operating systems, hardware, networking and graphics.",
@@ -32,7 +32,7 @@
   },
   "description": {
     "catalog": "This course will present the computer as a problem-solving tool, with a focus on word processing, spreadsheet, presentation, email and group scheduling applications. Additional topics include an introduction to fundamental computer concepts such as operating systems, hardware, networking and graphics.",
-    "expanded": "This section is delivered <strong>fully online with no required synchronous meetings</strong>. Every week releases on Monday and closes Sunday at 11:59 PM, so you can fit the work around a job or family schedule. <strong>But read this part carefully: this is a 9-week section (10/12/2026 &ndash; 12/11/2026) of a course that normally runs 15 to 17 weeks.</strong> The content, the assignments, and the outcomes are identical &mdash; they are simply compressed, which means most weeks carry two modules instead of one and you should plan on roughly <strong>17 hours a week</strong> rather than 10. Students who can give it that do fine. Students who cannot fall behind in about three weeks and rarely recover, because every module builds on the one before it. If your schedule this term is tight, take the 15-week section instead &mdash; it is the same course."
+    "expanded": "This section is delivered <strong>fully online with no required synchronous meetings</strong>. Every week is split into two parts &mdash; Monday&ndash;Wednesday (due Wednesday at 11:59 PM) and Thursday&ndash;Sunday (due Sunday at 11:59 PM) &mdash; and within each part you can work whenever it fits around a job or family schedule. <strong>But read this part carefully: this is a 9-week section (10/12/2026 &ndash; 12/11/2026) of a course that normally runs 15 to 17 weeks.</strong> The content, the assignments, and the outcomes are identical &mdash; they are simply compressed, which means every week covers two topics instead of one and you should plan on roughly <strong>17 hours a week</strong> rather than 10. Students who can give it that do fine. Students who cannot fall behind in about three weeks and rarely recover, because every module builds on the one before it. If your schedule this term is tight, take the 15-week section instead &mdash; it is the same course."
   },
   "purpose": {
     "why": "Almost every job you will apply for assumes you can already do this. Employers rarely list &ldquo;can build a formatted multi-page document&rdquo; or &ldquo;can build a working spreadsheet&rdquo; as a requirement, because they assume it &mdash; and then they find out in the first week whether it is true. This course closes that gap deliberately and with practice, so that the assumption is safe in your case.",
@@ -48,137 +48,139 @@
     "phases": [
       {
         "title": "How Each Week Works",
-        "description": "This is a <strong>9-week section</strong> of a course normally taught in 15 or more. It covers the same material, so most weeks carry <strong>two modules</strong> rather than one. Plan for roughly <strong>17 hours a week</strong>. If that does not fit your schedule this term, the 15-week section is the same course at a slower pace &mdash; switching now is much easier than catching up in Week 5.<br><br>Each module has the same two assignments:<br><br><strong>1. MindTap Training &mdash; 25 points.</strong> I record a walkthrough of each training. Watch it, follow along in the application, and submit the training in MindTap. This is guided practice, not a test.<br><br><strong>2. MindTap Project &mdash; 100 points.</strong> Download the starter file, make the changes the instructions ask for, and submit it through MindTap.<br><br>On top of that there are <strong>two standalone projects</strong>, one for Word (Week 4) and one for Excel (Week 7), worth <strong>200 points each</strong>. Those work the same way &mdash; I give you a starter file and instructions &mdash; but you submit them to <strong>Canvas</strong> rather than MindTap, and I grade them individually. Together they are about a fifth of your grade, so give them room.<br><br><strong>Two scores get dropped.</strong> Every assignment you submit gets graded &mdash; then, at the end of the term, Canvas drops your lowest 25-point score and your lowest 100-point project score automatically. In a nine-week course that safety net goes fast. Use it when you need it rather than spending it in Week 2.<br><br>Everything is due <strong>Sunday at 11:59 PM</strong> of its week, except Week 9, which closes <strong>Friday 12/11</strong>.",
+        "description": "This is a <strong>9-week section</strong> of a course normally taught in 15 or more. It covers the same material, so the pace is doubled. Plan for roughly <strong>17 hours a week</strong>. If that does not fit your schedule this term, the 15-week section is the same course at a slower pace &mdash; switching now is much easier than catching up in Week 5.<br><br><strong>Every week has two parts, each with its own deadline:</strong><br>&bull; <strong>Monday&ndash;Wednesday</strong> &mdash; due <strong>Wednesday at 11:59 PM</strong><br>&bull; <strong>Thursday&ndash;Sunday</strong> &mdash; due <strong>Sunday at 11:59 PM</strong><br>Each part covers one topic. Two exceptions: Thanksgiving week (Week 7) has only the Monday&ndash;Wednesday part, and the last week's second part runs Thursday&ndash;Friday and is due <strong>Friday 12/11</strong>.<br><br>Each module has the same two assignments:<br><br><strong>1. MindTap Training &mdash; 25 points.</strong> I record a walkthrough of each training. Watch it, follow along in the application, and submit the training in MindTap. This is guided practice, not a test.<br><br><strong>2. MindTap Project &mdash; 100 points.</strong> Download the starter file, make the changes the instructions ask for, and submit it through MindTap.<br><br>The exception is <strong>File Management</strong> (Week 1, Thursday&ndash;Sunday), which is a single 50-point assignment.<br><br>On top of that there are <strong>two standalone projects</strong>, one for Word (Week 4, due Wednesday 11/4) and one for Excel (Week 6, due Sunday 11/22), worth <strong>200 points each</strong>. Those work the same way &mdash; I give you a starter file and instructions &mdash; but you submit them to <strong>Canvas</strong> rather than MindTap, and I grade them individually. Together they are about a fifth of your grade, so give them room.<br><br><strong>Two scores get dropped.</strong> Every assignment you submit gets graded &mdash; then, at the end of the term, Canvas drops your lowest 25-point score and your lowest 100-point project score automatically. In a nine-week course that safety net goes fast. Use it when you need it rather than spending it in Week 2.",
         "weeks": []
       },
       {
         "title": "Getting Started (Week 1)",
-        "description": "Get set up and meet the class. Module work starts in Week 2.",
+        "description": "Meet the class and get set up, then File Management in the second half of the week.",
         "weeks": [
           {
             "weekLabel": "Week 1 (10/12/2026 - 10/18/2026)",
             "weekNumber": 1,
-            "dates": "10/12/2026 - 10/18/2026 &mdash; <strong>Intro and Online Environment</strong>",
+            "dates": "10/12/2026 - 10/18/2026 &mdash; <strong>Introductions</strong> (Mon&ndash;Wed) and <strong>File Management</strong> (Thu&ndash;Sun)",
             "assignments": [
-              "<strong>Introductions Discussion</strong> &mdash; introduce yourself to me and to the class, and reply to a couple of your classmates (25 pts)"
+              "<strong>Mon&ndash;Wed:</strong> <strong>Introductions Discussion</strong> &mdash; introduce yourself to me and to the class, and reply to a couple of your classmates (25 pts)",
+              "<strong>Thu&ndash;Sun:</strong> File Management &mdash; one assignment (50 pts)"
             ],
-            "deliverableDueDate": "Sunday 10/18/2026 11:59 PM",
+            "deliverableDueDate": "Introductions: Wednesday 10/14/2026 11:59 PM &middot; File Management: Sunday 10/18/2026 11:59 PM",
             "notes": "Also this week, not graded but do not put it off: install the desktop version of Microsoft 365 and get into MindTap. In a nine-week course there is no room to sort this out in Week 3 &mdash; if either one gives you trouble, contact me and the IT Help Desk <strong>this week</strong>."
           }
         ]
       },
       {
         "title": "Microsoft Word (Weeks 2-4)",
-        "description": "Five Word modules across three weeks, closing with the Word Project.",
+        "description": "Four Word modules, then the Word Project. Excel 1 starts in the second half of Week 4.",
         "weeks": [
           {
             "weekLabel": "Week 2 (10/19/2026 - 10/25/2026)",
             "weekNumber": 2,
-            "dates": "10/19/2026 - 10/25/2026 &mdash; <strong>Word 1 and Word 2</strong>",
+            "dates": "10/19/2026 - 10/25/2026 &mdash; <strong>Word 1</strong> (Mon&ndash;Wed) and <strong>Word 2</strong> (Thu&ndash;Sun)",
             "assignments": [
-              "<strong>Word 1</strong> &mdash; MindTap Training (25 pts)",
-              "<strong>Word 1</strong> &mdash; MindTap Project (100 pts)",
-              "<strong>Word 2</strong> &mdash; MindTap Training (25 pts)",
-              "<strong>Word 2</strong> &mdash; MindTap Project (100 pts)"
+              "<strong>Mon&ndash;Wed:</strong> Word 1 &mdash; MindTap Training (25 pts)",
+              "<strong>Mon&ndash;Wed:</strong> Word 1 &mdash; MindTap Project (100 pts)",
+              "<strong>Thu&ndash;Sun:</strong> Word 2 &mdash; MindTap Training (25 pts)",
+              "<strong>Thu&ndash;Sun:</strong> Word 2 &mdash; MindTap Project (100 pts)"
             ],
-            "deliverableDueDate": "Sunday 10/25/2026 11:59 PM",
-            "notes": "First double-module week. Four assignments. If this week takes far more than 17 hours, tell me now rather than in Week 6."
+            "deliverableDueDate": "Word 1: Wednesday 10/21/2026 11:59 PM &middot; Word 2: Sunday 10/25/2026 11:59 PM",
+            "notes": "First full week of two-part modules: four assignments with two deadlines. If this week takes far more than 17 hours, tell me now rather than in Week 6."
           },
           {
             "weekLabel": "Week 3 (10/26/2026 - 11/1/2026)",
             "weekNumber": 3,
-            "dates": "10/26/2026 - 11/1/2026 &mdash; <strong>Word 3 and Word 4</strong>",
+            "dates": "10/26/2026 - 11/1/2026 &mdash; <strong>Word 3</strong> (Mon&ndash;Wed) and <strong>Word 4</strong> (Thu&ndash;Sun)",
             "assignments": [
-              "<strong>Word 3</strong> &mdash; MindTap Training (25 pts)",
-              "<strong>Word 3</strong> &mdash; MindTap Project (100 pts)",
-              "<strong>Word 4</strong> &mdash; MindTap Training (25 pts)",
-              "<strong>Word 4</strong> &mdash; MindTap Project (100 pts)"
+              "<strong>Mon&ndash;Wed:</strong> Word 3 &mdash; MindTap Training (25 pts)",
+              "<strong>Mon&ndash;Wed:</strong> Word 3 &mdash; MindTap Project (100 pts)",
+              "<strong>Thu&ndash;Sun:</strong> Word 4 &mdash; MindTap Training (25 pts)",
+              "<strong>Thu&ndash;Sun:</strong> Word 4 &mdash; MindTap Project (100 pts)"
             ],
-            "deliverableDueDate": "Sunday 11/1/2026 11:59 PM"
+            "deliverableDueDate": "Word 3: Wednesday 10/28/2026 11:59 PM &middot; Word 4: Sunday 11/1/2026 11:59 PM"
           },
           {
             "weekLabel": "Week 4 (11/2/2026 - 11/8/2026)",
             "weekNumber": 4,
-            "dates": "11/2/2026 - 11/8/2026 &mdash; <strong>Word 5 + Word Project</strong>",
+            "dates": "11/2/2026 - 11/8/2026 &mdash; <strong>Word Project</strong> (Mon&ndash;Wed) and <strong>Excel 1</strong> (Thu&ndash;Sun)",
             "assignments": [
-              "<strong>Word 5</strong> &mdash; MindTap Training (25 pts)",
-              "<strong>Word 5</strong> &mdash; MindTap Project (100 pts)",
-              "<strong>Word Project</strong> &mdash; starter file and instructions provided; <strong>submit to Canvas</strong> (200 pts)"
+              "<strong>Mon&ndash;Wed:</strong> <strong>Word Project</strong> &mdash; starter file and instructions provided; <strong>submit to Canvas</strong> (200 pts)",
+              "<strong>Thu&ndash;Sun:</strong> Excel 1 &mdash; MindTap Training (25 pts)",
+              "<strong>Thu&ndash;Sun:</strong> Excel 1 &mdash; MindTap Project (100 pts)"
             ],
-            "deliverableDueDate": "Sunday 11/8/2026 11:59 PM",
-            "notes": "The Word Project alone is worth more than 10% of your grade. It is not accepted late without an arrangement made <em>before</em> the due date, and it is not one of the droppable scores &mdash; start it early."
+            "deliverableDueDate": "Word Project: Wednesday 11/4/2026 11:59 PM &middot; Excel 1: Sunday 11/8/2026 11:59 PM",
+            "notes": "The Word Project is worth more than 10% of your grade, is not droppable, and is not accepted late without an arrangement made <em>before</em> the due date. Start it early. The full-term last day to drop with a &lsquo;W&rsquo; (11/6/2026) falls this week but does <strong>not</strong> apply to this section; confirm your section's deadline in your Class Schedule or with Enrollment Services."
           }
         ]
       },
       {
-        "title": "Microsoft Excel (Weeks 5-7)",
-        "description": "Four Excel modules across two weeks, then a week for the Excel Project.",
+        "title": "Microsoft Excel (Weeks 5-6)",
+        "description": "Excel 2 through 4, closing with the Excel Project before Thanksgiving week.",
         "weeks": [
           {
             "weekLabel": "Week 5 (11/9/2026 - 11/15/2026)",
             "weekNumber": 5,
-            "dates": "11/9/2026 - 11/15/2026 &mdash; <strong>Excel 1 and Excel 2</strong>",
+            "dates": "11/9/2026 - 11/15/2026 &mdash; <strong>Excel 2</strong> (Mon&ndash;Wed) and <strong>Excel 3</strong> (Thu&ndash;Sun)",
             "assignments": [
-              "<strong>Excel 1</strong> &mdash; MindTap Training (25 pts)",
-              "<strong>Excel 1</strong> &mdash; MindTap Project (100 pts)",
-              "<strong>Excel 2</strong> &mdash; MindTap Training (25 pts)",
-              "<strong>Excel 2</strong> &mdash; MindTap Project (100 pts)"
+              "<strong>Mon&ndash;Wed:</strong> Excel 2 &mdash; MindTap Training (25 pts)",
+              "<strong>Mon&ndash;Wed:</strong> Excel 2 &mdash; MindTap Project (100 pts)",
+              "<strong>Thu&ndash;Sun:</strong> Excel 3 &mdash; MindTap Training (25 pts)",
+              "<strong>Thu&ndash;Sun:</strong> Excel 3 &mdash; MindTap Project (100 pts)"
             ],
-            "deliverableDueDate": "Sunday 11/15/2026 11:59 PM",
-            "notes": "Veterans Day is Wednesday 11/11. The campus is closed; the week runs as scheduled."
+            "deliverableDueDate": "Excel 2: Wednesday 11/11/2026 11:59 PM &middot; Excel 3: Sunday 11/15/2026 11:59 PM",
+            "notes": "Veterans Day is Wednesday 11/11. The campus is closed, but this is an asynchronous course: Excel 2 is still due that night."
           },
           {
             "weekLabel": "Week 6 (11/16/2026 - 11/22/2026)",
             "weekNumber": 6,
-            "dates": "11/16/2026 - 11/22/2026 &mdash; <strong>Excel 3 and Excel 4</strong>",
+            "dates": "11/16/2026 - 11/22/2026 &mdash; <strong>Excel 4</strong> (Mon&ndash;Wed) and <strong>Excel Project</strong> (Thu&ndash;Sun)",
             "assignments": [
-              "<strong>Excel 3</strong> &mdash; MindTap Training (25 pts)",
-              "<strong>Excel 3</strong> &mdash; MindTap Project (100 pts)",
-              "<strong>Excel 4</strong> &mdash; MindTap Training (25 pts)",
-              "<strong>Excel 4</strong> &mdash; MindTap Project (100 pts)"
+              "<strong>Mon&ndash;Wed:</strong> Excel 4 &mdash; MindTap Training (25 pts)",
+              "<strong>Mon&ndash;Wed:</strong> Excel 4 &mdash; MindTap Project (100 pts)",
+              "<strong>Thu&ndash;Sun:</strong> <strong>Excel Project</strong> &mdash; starter file and instructions provided; <strong>submit to Canvas</strong> (200 pts)"
             ],
-            "deliverableDueDate": "Sunday 11/22/2026 11:59 PM"
-          },
-          {
-            "weekLabel": "Week 7 (11/23/2026 - 11/29/2026)",
-            "weekNumber": 7,
-            "dates": "11/23/2026 - 11/29/2026 &mdash; <strong>Excel Project</strong>",
-            "assignments": [
-              "<strong>Excel Project</strong> &mdash; starter file and instructions provided; <strong>submit to Canvas</strong> (200 pts)"
-            ],
-            "deliverableDueDate": "Sunday 11/29/2026 11:59 PM",
-            "notes": "<strong>No new modules this week</strong> &mdash; the whole week is the Excel Project, and it is posted at the start of Week 6 so you can start it early. Thanksgiving break is 11/25 - 11/29, so plan to have this done before the holiday rather than during it. Worth more than 10% of your grade, not accepted late without a prior arrangement, and not droppable."
+            "deliverableDueDate": "Excel 4: Wednesday 11/18/2026 11:59 PM &middot; Excel Project: Sunday 11/22/2026 11:59 PM",
+            "notes": "The Excel Project is worth more than 10% of your grade, is not droppable, and is not accepted late without a prior arrangement. Start it early and have it done before Thanksgiving week."
           }
         ]
       },
       {
-        "title": "PowerPoint and Outlook (Weeks 8-9)",
-        "description": "Three PowerPoint modules and the Outlook module across the last two weeks.",
+        "title": "PowerPoint and Outlook (Weeks 7-9)",
+        "description": "Three PowerPoint modules, then email and calendars in Outlook.",
         "weeks": [
+          {
+            "weekLabel": "Week 7 (11/23/2026 - 11/29/2026)",
+            "weekNumber": 7,
+            "dates": "11/23/2026 - 11/29/2026 &mdash; <strong>PowerPoint 1</strong> (Mon&ndash;Wed)",
+            "assignments": [
+              "<strong>Mon&ndash;Wed:</strong> PowerPoint 1 &mdash; MindTap Training (25 pts)",
+              "<strong>Mon&ndash;Wed:</strong> PowerPoint 1 &mdash; MindTap Project (100 pts)"
+            ],
+            "deliverableDueDate": "PowerPoint 1: Wednesday 11/25/2026 11:59 PM",
+            "notes": "<strong>Thanksgiving week &mdash; Monday&ndash;Wednesday only.</strong> PowerPoint 1 is the only work this week and is due Wednesday 11/25. Thanksgiving break runs 11/25 - 11/29; nothing is due Thursday through Sunday."
+          },
           {
             "weekLabel": "Week 8 (11/30/2026 - 12/6/2026)",
             "weekNumber": 8,
-            "dates": "11/30/2026 - 12/6/2026 &mdash; <strong>PowerPoint 1 and PowerPoint 2</strong>",
+            "dates": "11/30/2026 - 12/6/2026 &mdash; <strong>PowerPoint 2</strong> (Mon&ndash;Wed) and <strong>PowerPoint 3</strong> (Thu&ndash;Sun)",
             "assignments": [
-              "<strong>PowerPoint 1</strong> &mdash; MindTap Training (25 pts)",
-              "<strong>PowerPoint 1</strong> &mdash; MindTap Project (100 pts)",
-              "<strong>PowerPoint 2</strong> &mdash; MindTap Training (25 pts)",
-              "<strong>PowerPoint 2</strong> &mdash; MindTap Project (100 pts)"
+              "<strong>Mon&ndash;Wed:</strong> PowerPoint 2 &mdash; MindTap Training (25 pts)",
+              "<strong>Mon&ndash;Wed:</strong> PowerPoint 2 &mdash; MindTap Project (100 pts)",
+              "<strong>Thu&ndash;Sun:</strong> PowerPoint 3 &mdash; MindTap Training (25 pts)",
+              "<strong>Thu&ndash;Sun:</strong> PowerPoint 3 &mdash; MindTap Project (100 pts)"
             ],
-            "deliverableDueDate": "Sunday 12/6/2026 11:59 PM"
+            "deliverableDueDate": "PowerPoint 2: Wednesday 12/2/2026 11:59 PM &middot; PowerPoint 3: Sunday 12/6/2026 11:59 PM"
           },
           {
             "weekLabel": "Week 9 (12/7/2026 - 12/11/2026)",
             "weekNumber": 9,
-            "dates": "12/7/2026 - 12/11/2026 &mdash; <strong>PowerPoint 3 and Outlook</strong>",
+            "dates": "12/7/2026 - 12/11/2026 &mdash; <strong>Managing Email with Outlook</strong> (Mon&ndash;Wed) and <strong>Managing Calendars with Outlook</strong> (Thu&ndash;Fri)",
             "assignments": [
-              "<strong>PowerPoint 3</strong> &mdash; MindTap Training (25 pts)",
-              "<strong>PowerPoint 3</strong> &mdash; MindTap Project (100 pts)",
-              "<strong>Outlook</strong> &mdash; MindTap Training (25 pts)",
-              "<strong>Outlook</strong> &mdash; MindTap Project (100 pts)"
+              "<strong>Mon&ndash;Wed:</strong> Outlook: Managing Email &mdash; MindTap Training (25 pts)",
+              "<strong>Mon&ndash;Wed:</strong> Outlook: Managing Email &mdash; MindTap Project (100 pts)",
+              "<strong>Thu&ndash;Fri:</strong> Outlook: Managing Calendars &mdash; MindTap Training (25 pts)",
+              "<strong>Thu&ndash;Fri:</strong> Outlook: Managing Calendars &mdash; MindTap Project (100 pts)"
             ],
-            "deliverableDueDate": "Friday 12/11/2026 11:59 PM",
-            "notes": "<strong>Short final week &mdash; five days, and it carries two modules.</strong> The Outlook module moves quickly, so this is a lighter pairing than it looks. Both are posted at the start of Week 8, so treat this as a twelve-day stretch rather than a five-day one. <strong>Everything in the course closes at 11:59 PM on Friday 12/11/2026.</strong> No work of any kind is accepted after that time."
+            "deliverableDueDate": "Managing Email with Outlook: Wednesday 12/9/2026 11:59 PM &middot; Managing Calendars with Outlook: Friday 12/11/2026 11:59 PM",
+            "notes": "<strong>Short final week.</strong> The second part runs Thursday and Friday only and is due <strong>Friday 12/11</strong>. <strong>Everything in the course closes at 11:59 PM on Friday 12/11/2026.</strong> No work of any kind is accepted after that time."
           }
         ]
       }
@@ -188,18 +190,23 @@
     "breakdown": [
       {
         "category": "MindTap Trainings (25 pts each)",
-        "percentage": 16.9,
-        "description": "14 assignments — the Week 1 Introductions Discussion plus one recorded follow-along training per module week. <strong>Your lowest score in this category is dropped</strong>, so 13 of the 14 count: 325 points."
+        "percentage": 16.5,
+        "description": "14 assignments &mdash; the Week 1 Introductions Discussion plus one recorded follow-along training per module. <strong>Your lowest score in this category is dropped</strong>, so 13 of the 14 count: 325 points."
       },
       {
         "category": "MindTap Projects (100 pts each)",
-        "percentage": 62.3,
-        "description": "13 projects — download the starter file, make the requested changes, submit through MindTap. <strong>Your lowest score in this category is dropped</strong>, so 12 of the 13 count: 1200 points."
+        "percentage": 60.8,
+        "description": "13 projects &mdash; download the starter file, make the requested changes, submit through MindTap. <strong>Your lowest score in this category is dropped</strong>, so 12 of the 13 count: 1200 points."
+      },
+      {
+        "category": "File Management Assignment (50 pts)",
+        "percentage": 2.5,
+        "description": "1 assignment in Week 1 (Thursday&ndash;Sunday), 50 points. <strong>Not droppable.</strong>"
       },
       {
         "category": "Word and Excel Projects (200 pts each)",
-        "percentage": 20.8,
-        "description": "2 projects, 400 points total — starter file and instructions provided, submitted to <strong>Canvas</strong> and graded individually by me. Word is due Week 6, Excel is due Week 11. <strong>Neither is droppable</strong>, and together they are more than a fifth of your grade. &mdash;&mdash; <strong>Course total: 325 + 1200 + 400 = 1925 points.</strong> About 2050 points are assigned across the term; the two dropped scores are why your grade is figured out of 1925."
+        "percentage": 20.2,
+        "description": "2 projects, 400 points total &mdash; starter file and instructions provided, submitted to <strong>Canvas</strong> and graded individually by me. Word is due Wednesday of Week 4 (11/4), Excel is due Sunday of Week 6 (11/22). <strong>Neither is droppable</strong>, and together they are about a fifth of your grade. &mdash;&mdash; <strong>Course total: 325 + 1200 + 50 + 400 = 1975 points.</strong> About 2100 points are assigned across the term; the two dropped scores are why your grade is figured out of 1975."
       }
     ],
     "scale": [
@@ -224,7 +231,7 @@
         "range": "Below 60%"
       }
     ],
-    "totalPoints": 1925
+    "totalPoints": 1975
   },
   "materials": {
     "required": [
@@ -252,23 +259,28 @@
       "description": "The dates listed under Policies &amp; Resources are <strong>full-term</strong> dates and <strong>do not apply to this section</strong> &mdash; the full-term add deadline passed six weeks before this section starts. A 9-week section has its own, much earlier, proportionally computed deadlines. Confirm them in your Class Schedule or with Enrollment Services in your first week."
     },
     {
-      "week": 4,
-      "event": "Word Project due (Canvas)",
-      "description": "Sunday 11/8/2026 11:59 PM. <strong>200 points</strong> — over 10% of your grade, and not droppable. Submitted to Canvas, not MindTap."
+      "week": 1,
+      "event": "Two deadlines every week",
+      "description": "Monday&ndash;Wednesday work is due <strong>Wednesday 11:59 PM</strong>; Thursday&ndash;Sunday work is due <strong>Sunday 11:59 PM</strong>. The first Wednesday deadline is 10/14/2026."
     },
     {
-      "week": 7,
+      "week": 4,
+      "event": "Word Project due (Canvas)",
+      "description": "Wednesday 11/4/2026 11:59 PM. <strong>200 points</strong> &mdash; over 10% of your grade, and not droppable. Submitted to Canvas, not MindTap."
+    },
+    {
+      "week": 6,
       "event": "Excel Project due (Canvas)",
-      "description": "Sunday 11/29/2026 11:59 PM. <strong>200 points</strong> — over 10% of your grade, and not droppable. Posted at the start of Week 6; finish it before Thanksgiving rather than during it."
+      "description": "Sunday 11/22/2026 11:59 PM. <strong>200 points</strong> &mdash; over 10% of your grade, and not droppable. Submitted to Canvas, not MindTap."
     },
     {
       "week": 7,
       "event": "Thanksgiving break",
-      "description": "11/25 - 11/29/2026. No new modules that week — the Excel Project is the only thing due."
+      "description": "11/25 - 11/29/2026. Week 7 has only the Monday&ndash;Wednesday part: PowerPoint 1, due Wednesday 11/25. Nothing is due Thursday through Sunday."
     },
     {
       "week": 9,
-      "event": "Section ends — hard close",
+      "event": "Section ends &mdash; hard close",
       "description": "Friday 12/11/2026 11:59 PM. All work in the course closes at this time; nothing is accepted afterward."
     }
   ],
@@ -278,8 +290,8 @@
     "notes": "The Course Outline of Record sets this course at 68 in-class hours (42.5 lecture + 25.5 lab) and 85 out-of-class hours &mdash; <strong>153 total student learning hours</strong> &mdash; which is 9 hours per week across a 17-week term. This section covers the same 153 hours in <strong>9 weeks</strong>, so the honest number is about <strong>17 hours per week</strong>. That is the equivalent of a part-time job, and it is not a typo. In an asynchronous course the &ldquo;in-class&rdquo; hours are the recorded trainings and eBook reading; the &ldquo;lab&rdquo; hours are the time in the applications themselves. If you are carrying a full load or working, please look hard at the 15-week section before committing to this one."
   },
   "policies": {
-    "attendance": "There are no synchronous meetings, but this is not a self-paced course, and in a nine-week section the pace is the whole story. Attendance in an online course is measured by academic activity, not by logging in. You are expected to be active each week and to submit work every week. A student who submits nothing for <strong>one</strong> week and does not respond to contact will hear from me quickly &mdash; in a compressed section, one silent week is already most of a letter grade. If something in your life makes a week impossible, message me through the Canvas Inbox before the week ends.",
-    "lateWork": "<strong>This policy replaces the general Assignments &amp; Late Submissions statement in the college policies below for this course.</strong> MindTap trainings and MindTap projects are accepted up to <strong>4 days</strong> after the due date with a 15% deduction; after 4 days they close. The window is shorter than in the 15-week section because the next module starts immediately and falling a week behind here is very hard to undo. The <strong>Word Project and Excel Project</strong> are <strong>not accepted late</strong> unless you arrange it with me <em>before</em> the due date, in which case there is no penalty. Ask early and the answer is usually yes; ask afterward and it is usually no. Regardless of any arrangement, <strong>everything in the course closes at 11:59 PM on Friday 12/11/2026</strong> and nothing can be accepted after that.<br><br><strong>Dropped scores.</strong> Every submission is graded. At the end of the term Canvas drops your lowest 25-point score and your lowest 100-point project score automatically &mdash; you do not need to ask for it. A missed assignment scores zero and can be the dropped score, so one bad week does not follow you around. The Word and Excel Projects are <em>not</em> droppable. This is a safety net for the week that goes wrong, not a week off you should plan on.",
+    "attendance": "There are no synchronous meetings, but this is not a self-paced course, and in a nine-week section the pace is the whole story. Attendance in an online course is measured by academic activity, not by logging in. You are expected to be active each week and to submit work by both deadlines every week. A student who submits nothing for <strong>one</strong> week and does not respond to contact will hear from me quickly &mdash; in a compressed section, one silent week is already most of a letter grade. If something in your life makes a week impossible, message me through the Canvas Inbox before the week ends.",
+    "lateWork": "<strong>This policy replaces the general Assignments &amp; Late Submissions statement in the college policies below for this course.</strong> MindTap trainings, MindTap projects, and the File Management assignment are accepted late with a 15% deduction <strong>until the next deadline</strong> &mdash; Monday&ndash;Wednesday work until that Sunday at 11:59 PM, Thursday&ndash;Sunday work until the following Wednesday at 11:59 PM &mdash; and then they close. The window is shorter than in the 15-week section because there is a new deadline every three or four days, and falling a week behind here is very hard to undo. The <strong>Word Project and Excel Project</strong> are <strong>not accepted late</strong> unless you arrange it with me <em>before</em> the due date, in which case there is no penalty. Ask early and the answer is usually yes; ask afterward and it is usually no. Regardless of any arrangement, <strong>everything in the course closes at 11:59 PM on Friday 12/11/2026</strong> and nothing can be accepted after that.<br><br><strong>Dropped scores.</strong> Every submission is graded. At the end of the term Canvas drops your lowest 25-point score and your lowest 100-point project score automatically &mdash; you do not need to ask for it. A missed assignment scores zero and can be the dropped score, so one bad week does not follow you around. The Word and Excel Projects are <em>not</em> droppable. This is a safety net for the week that goes wrong, not a week off you should plan on.",
     "makeupExams": "This course has no proctored exams and no final exam. Your grade comes entirely from the weekly MindTap trainings and projects and the two Canvas projects. MindTap training activities may be attempted more than once; projects follow the attempt limits shown in MindTap.",
     "academicIntegrity": "All work you submit must be your own. Do not share your assignment files with other students and do not submit a file someone else built &mdash; including a file built by an AI tool. Because this course is about tool use, the AI rules are specific enough to need their own section: see <strong>AI Policy for CSC 104</strong> at the top of this page. The college's Academic Honesty policy (AP 5500.2) applies in full."
   },
@@ -307,8 +319,9 @@
       "Paste a project's instructions into an AI tool and submit what comes back.",
       "Use AI to complete a MindTap training on your behalf."
     ],
-    "whyThisLine": "Every SLO in this course is a performance outcome: <em>use</em> a word processor, <em>use</em> a spreadsheet, <em>use</em> a presentation application, <em>use</em> an email and scheduling application. The file is not a description of the skill &mdash; it <em>is</em> the skill. There is also a practical reason. The employer who assumes you can build a working spreadsheet will find out in your first week whether that is true, and an AI tool will not be sitting beside you explaining why your absolute references broke. The point of these fifteen weeks is that you can do it.",
-    "consequences": "A submission that was produced by an AI tool rather than by you earns no credit for that assignment, and I will ask you to meet with me. A second instance is referred under the college's Academic Honesty policy (AP 5500.2). I would much rather have the conversation in Week 3 than the referral in Week 12.",
+    "whyThisLine": "Every SLO in this course is a performance outcome: <em>use</em> a word processor, <em>use</em> a spreadsheet, <em>use</em> a presentation application, <em>use</em> an email and scheduling application. The file is not a description of the skill &mdash; it <em>is</em> the skill. There is also a practical reason. The employer who assumes you can build a working spreadsheet will find out in your first week whether that is true, and an AI tool will not be sitting beside you explaining why your absolute references broke. The point of these nine weeks is that you can do it.",
+    "consequences": "A submission that was produced by an AI tool rather than by you earns no credit for that assignment, and I will ask you to meet with me. A second instance is referred under the college's Academic Honesty policy (AP 5500.2). I would much rather have the conversation in Week 2 than the referral in Week 8.",
     "uncertainty": "<strong>Not sure whether something crosses the line?</strong> Ask me <em>before</em> you submit &mdash; Canvas Inbox, student hours, or by appointment. Asking is always free and has never once counted against a student. Guessing wrong is the expensive option."
-  }
+  },
+  "_revised3": "2026-10-08 — Rebuilt on a half-week schedule at the instructor's direction. Each week is split Mon-Wed (due Wed 11:59 PM) and Thu-Sun (due Sun 11:59 PM), one topic per half, mirroring the 15-week section's one-topic-per-week sequence: Intro, File Management, Word 1-4, Word Project, Excel 1-4, Excel Project, PowerPoint 1-3, Outlook Managing Email, Outlook Managing Calendars = 17 slots. Thanksgiving week (W7) runs Mon-Wed only; Week 9's second half is Thu-Fri, due Fri 12/11. The instructor split Word 4 / Word Project and Outlook into separate slots so the 17 topics fill the 17 available half-weeks exactly. Late window changed from 4 days to 'until the next deadline' (instructor-confirmed). The renderer has one due-date line per week, so both half-week deadlines are listed in deliverableDueDate and each assignment is prefixed with its half."
 }

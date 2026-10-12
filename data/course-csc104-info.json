@@ -1,14 +1,14 @@
 {
   "_created": "2026-08-31 — New course added to dyn-syllabi for Fall 2026. Built from the CSC 104 Course Outline Record (Curriculum Committee approved 12/5/2025, proposal start Fall 2026) and the instructor's Fall 2025 CSC104 HTML syllabus, which supplied the 15-week week-by-week mapping. CSLOs are verbatim from the COR. Textbook updated to the 2025 Shelly Cashman Series Collection per the instructor.",
   "_revised2": "2026-08-31c — Point values and drop rules from the instructor's actual practice last semester: the two Canvas projects are 200 pts each (not 100), and the lowest score is dropped from the 25-pt weekly assignments and again from the 100-pt weekly assignments. grading.totalPoints is now 1925, which is the AFTER-DROP figure the grade is computed against — see _pointsMath. This roughly doubles the weight of the Word and Excel projects, from 10.8% to 20.8%.",
-  "_pointsMath": "Every submission is graded; the drops are applied by Canvas at the end of the term as 'drop lowest' rules on the two assignment groups. Assigned points total 2050: 14 x 25 = 350 (Week 1 Introductions Discussion + 13 MindTap trainings), 13 x 100 = 1300 MindTap projects, 2 x 200 = 400 Canvas projects. One 25-pt score and one 100-pt score are dropped, so 125 points come off and the grade is computed out of 1925. Category shares are calculated on the after-drop numbers: 325/1925 = 16.9%, 1200/1925 = 62.3%, 400/1925 = 20.8%. Any validator that sums the per-week 'pts' values in assignments[] will get 2050, not 1925 — that is expected here, not a bug.",
+  "_pointsMath": "Every submission is graded; the drops are applied by Canvas at the end of the term as 'drop lowest' rules on the 25-pt and 100-pt assignment groups. Assigned points total 1975: 13 x 25 = 325 (Week 1 Introductions Discussion + 12 MindTap trainings: Word 1-4, Excel 1-4, PowerPoint 1-3, Outlook), 12 x 100 = 1200 MindTap projects, 1 x 50 = 50 File Management assignment, 2 x 200 = 400 Canvas projects. One 25-pt score and one 100-pt score are dropped, so 125 points come off and the grade is computed out of 1850. Category shares on after-drop numbers: 300/1850 = 16.2%, 1100/1850 = 59.5%, 50/1850 = 2.7%, 400/1850 = 21.6%. A validator that sums the per-week 'pts' values in assignments[] will get 1975, not 1850 — expected here, not a bug.",
   "_revised": "2026-08-31b — Course Outline stripped to week label + assignments at the instructor's request. Per-week topic lists and readings removed entirely: the textbook is new to the instructor this term, so chapter-level content is not yet known and the outline should not claim it. Assignment structure replaced with the instructor's actual design: each module week is (1) a MindTap training the instructor records as a follow-along, 25 pts, and (2) a MindTap project from a starter file submitted through MindTap, 100 pts. Plus two standalone projects (Word, Excel) with instructor-supplied starter files and instructions, submitted to Canvas and graded by hand. Discussions removed — they were invented, not part of the course.",
   "_source": "cors/csc104-cor.pdf (CCC000368979); csc104syllabusfall2025.html; instructor description of weekly structure 2026-08-31",
   "_todoBeforePosting": [
-    "Section number 0840 confirmed by the instructor 2026-08-31. The second Fall 2026 section is 4636 (9 weeks, 10/12 - 12/11) in course-csc104b-info.json — grading is identical across both, so a point change here is a change there.",
+    "Section number 0840 confirmed by the instructor 2026-08-31. The second Fall 2026 section is 4636 (9 weeks, 10/12 - 12/11) in course-csc104b-info.json. Since 2026-10-08 the two differ by one module: 4636 splits Outlook into two modules. Otherwise grading structure is shared, so a point-value change here is a change there.",
     "IMPORTANT: this section runs 9/1/2026 - 12/11/2026 (15 weeks), while the full Fall 2026 term is 8/17 - 12/11 (17 weeks). The shared college-policies.json keyDates (add/drop 8/28/2026, W deadline 11/6/2026) are FULL-TERM dates and are almost certainly wrong for a 15-week late-start section. Get the section-specific census, drop-without-notation, refund, and W deadlines from Enrollment Services.",
     "Week 1 is the Introductions Discussion (25 pts), confirmed by the instructor 2026-08-31 — it sits in the 25-pt assignment group and is droppable, which is why the after-drop denominator is 1925.",
-    "Confirm the module-per-week mapping once the new textbook's chapter structure is known: Word 1-5 in weeks 2-6, Excel 1-4 in weeks 7-10, PowerPoint 1-3 in weeks 12-14, Outlook in week 15. If the new Shelly Cashman Collection splits differently, only the week labels need to change.",
+    "Module-per-week mapping as run in Canvas (2026-10-08): File Management week 2, Word 1-4 in weeks 3-6, Excel 1-4 in weeks 7-10, Excel Project week 11, PowerPoint 1-3 in weeks 12-14, Outlook in week 15. Word 5 removed.",
     "Confirm the drafted late-work policy — it deliberately differs from the shared LATE policy and says so.",
     "Confirm the AI policy stance (Limited) and specifically the Microsoft 365 Copilot language, since Copilot ships inside the applications students are required to install."
   ],
@@ -50,7 +50,7 @@
     "phases": [
       {
         "title": "How Each Week Works",
-        "description": "Almost every week has the same two assignments, so once you learn the rhythm you can stop wondering what is due.<br><br><strong>1. MindTap Training &mdash; 25 points.</strong> I record a walkthrough of each training. Watch it, follow along in the application, and submit the training in MindTap. This is guided practice, not a test.<br><br><strong>2. MindTap Project &mdash; 100 points.</strong> Download the starter file, make the changes the instructions ask for, and submit it through MindTap.<br><br>On top of that there are <strong>two standalone projects</strong>, one for Word (Week 6) and one for Excel (Week 11), worth <strong>200 points each</strong>. Those work the same way &mdash; I give you a starter file and instructions &mdash; but you submit them to <strong>Canvas</strong> rather than MindTap, and I grade them individually. Together they are about a fifth of your grade, so give them room.<br><br><strong>Two scores get dropped.</strong> Every assignment you submit gets graded &mdash; then, at the end of the term, Canvas drops your lowest 25-point score and your lowest 100-point project score automatically. That is a real safety net for one bad week &mdash; a sick kid, a dead laptop, a week that got away from you. Use it when you need it rather than spending it in Week 2.<br><br>Everything is due <strong>Sunday at 11:59 PM</strong> of its week, except Week 15, which closes Friday 12/11.",
+        "description": "Almost every week has the same two assignments, so once you learn the rhythm you can stop wondering what is due. The one exception is <strong>Week 2, File Management</strong>, which is a single 50-point assignment.<br><br><strong>1. MindTap Training &mdash; 25 points.</strong> I record a walkthrough of each training. Watch it, follow along in the application, and submit the training in MindTap. This is guided practice, not a test.<br><br><strong>2. MindTap Project &mdash; 100 points.</strong> Download the starter file, make the changes the instructions ask for, and submit it through MindTap.<br><br>On top of that there are <strong>two standalone projects</strong>, one for Word (Week 6) and one for Excel (Week 11), worth <strong>200 points each</strong>. Those work the same way &mdash; I give you a starter file and instructions &mdash; but you submit them to <strong>Canvas</strong> rather than MindTap, and I grade them individually. Together they are about a fifth of your grade, so give them room.<br><br><strong>Two scores get dropped.</strong> Every assignment you submit gets graded &mdash; then, at the end of the term, Canvas drops your lowest 25-point score and your lowest 100-point project score automatically. That is a real safety net for one bad week &mdash; a sick kid, a dead laptop, a week that got away from you. Use it when you need it rather than spending it in Week 2.<br><br>Everything is due <strong>Sunday at 11:59 PM</strong> of its week, except Week 15, which closes Friday 12/11.",
         "weeks": []
       },
       {
@@ -71,15 +71,14 @@
       },
       {
         "title": "Microsoft Word (Weeks 2-6)",
-        "description": "Five Word modules, closing with the Word Project.",
+        "description": "File Management first, then four Word modules, closing with the Word Project.",
         "weeks": [
           {
             "weekLabel": "Week 2 (9/7/2026 - 9/13/2026)",
             "weekNumber": 2,
-            "dates": "9/7/2026 - 9/13/2026 &mdash; <strong>File Management and Word 1</strong>",
+            "dates": "9/7/2026 - 9/13/2026 &mdash; <strong>File Management</strong>",
             "assignments": [
-              "MindTap Training (25 pts)",
-              "MindTap Project (100 pts)"
+              "<strong>File Management</strong> &mdash; one assignment (50 pts)"
             ],
             "deliverableDueDate": "Sunday 9/13/2026 11:59 PM",
             "notes": "Labor Day is Monday 9/7. This is an asynchronous course, so the week runs as scheduled &mdash; but the campus is closed that day and replies will be slower."
@@ -87,7 +86,7 @@
           {
             "weekLabel": "Week 3 (9/14/2026 - 9/20/2026)",
             "weekNumber": 3,
-            "dates": "9/14/2026 - 9/20/2026 &mdash; <strong>Word 2</strong>",
+            "dates": "9/14/2026 - 9/20/2026 &mdash; <strong>Word 1</strong>",
             "assignments": [
               "MindTap Training (25 pts)",
               "MindTap Project (100 pts)"
@@ -97,7 +96,7 @@
           {
             "weekLabel": "Week 4 (9/21/2026 - 9/27/2026)",
             "weekNumber": 4,
-            "dates": "9/21/2026 - 9/27/2026 &mdash; <strong>Word 3</strong>",
+            "dates": "9/21/2026 - 9/27/2026 &mdash; <strong>Word 2</strong>",
             "assignments": [
               "MindTap Training (25 pts)",
               "MindTap Project (100 pts)"
@@ -108,7 +107,7 @@
           {
             "weekLabel": "Week 5 (9/28/2026 - 10/4/2026)",
             "weekNumber": 5,
-            "dates": "9/28/2026 - 10/4/2026 &mdash; <strong>Word 4</strong>",
+            "dates": "9/28/2026 - 10/4/2026 &mdash; <strong>Word 3</strong>",
             "assignments": [
               "MindTap Training (25 pts)",
               "MindTap Project (100 pts)"
@@ -118,7 +117,7 @@
           {
             "weekLabel": "Week 6 (10/5/2026 - 10/11/2026)",
             "weekNumber": 6,
-            "dates": "10/5/2026 - 10/11/2026 &mdash; <strong>Word 5 + Word Project</strong>",
+            "dates": "10/5/2026 - 10/11/2026 &mdash; <strong>Word 4 + Word Project</strong>",
             "assignments": [
               "MindTap Training (25 pts)",
               "MindTap Project (100 pts)",
@@ -240,18 +239,23 @@
     "breakdown": [
       {
         "category": "MindTap Trainings (25 pts each)",
-        "percentage": 16.9,
-        "description": "14 assignments — the Week 1 Introductions Discussion plus one recorded follow-along training per module week. <strong>Your lowest score in this category is dropped</strong>, so 13 of the 14 count: 325 points."
+        "percentage": 16.2,
+        "description": "13 assignments &mdash; the Week 1 Introductions Discussion plus one recorded follow-along training per module week. <strong>Your lowest score in this category is dropped</strong>, so 12 of the 13 count: 300 points."
       },
       {
         "category": "MindTap Projects (100 pts each)",
-        "percentage": 62.3,
-        "description": "13 projects — download the starter file, make the requested changes, submit through MindTap. <strong>Your lowest score in this category is dropped</strong>, so 12 of the 13 count: 1200 points."
+        "percentage": 59.5,
+        "description": "12 projects &mdash; download the starter file, make the requested changes, submit through MindTap. <strong>Your lowest score in this category is dropped</strong>, so 11 of the 12 count: 1100 points."
+      },
+      {
+        "category": "File Management Assignment (50 pts)",
+        "percentage": 2.7,
+        "description": "1 assignment in Week 2, 50 points. <strong>Not droppable.</strong>"
       },
       {
         "category": "Word and Excel Projects (200 pts each)",
-        "percentage": 20.8,
-        "description": "2 projects, 400 points total — starter file and instructions provided, submitted to <strong>Canvas</strong> and graded individually by me. Word is due Week 6, Excel is due Week 11. <strong>Neither is droppable</strong>, and together they are more than a fifth of your grade. &mdash;&mdash; <strong>Course total: 325 + 1200 + 400 = 1925 points.</strong> About 2050 points are assigned across the term; the two dropped scores are why your grade is figured out of 1925."
+        "percentage": 21.6,
+        "description": "2 projects, 400 points total &mdash; starter file and instructions provided, submitted to <strong>Canvas</strong> and graded individually by me. Word is due Week 6, Excel is due Week 11. <strong>Neither is droppable</strong>, and together they are more than a fifth of your grade. &mdash;&mdash; <strong>Course total: 300 + 1100 + 50 + 400 = 1850 points.</strong> About 1975 points are assigned across the term; the two dropped scores are why your grade is figured out of 1850."
       }
     ],
     "scale": [
@@ -276,7 +280,7 @@
         "range": "Below 60%"
       }
     ],
-    "totalPoints": 1925
+    "totalPoints": 1850
   },
   "materials": {
     "required": [
@@ -362,5 +366,6 @@
     "whyThisLine": "Every SLO in this course is a performance outcome: <em>use</em> a word processor, <em>use</em> a spreadsheet, <em>use</em> a presentation application, <em>use</em> an email and scheduling application. The file is not a description of the skill &mdash; it <em>is</em> the skill. There is also a practical reason. The employer who assumes you can build a working spreadsheet will find out in your first week whether that is true, and an AI tool will not be sitting beside you explaining why your absolute references broke. The point of these fifteen weeks is that you can do it.",
     "consequences": "A submission that was produced by an AI tool rather than by you earns no credit for that assignment, and I will ask you to meet with me. A second instance is referred under the college's Academic Honesty policy (AP 5500.2). I would much rather have the conversation in Week 3 than the referral in Week 12.",
     "uncertainty": "<strong>Not sure whether something crosses the line?</strong> Ask me <em>before</em> you submit &mdash; Canvas Inbox, student hours, or by appointment. Asking is always free and has never once counted against a student. Guessing wrong is the expensive option."
-  }
+  },
+  "_revised3": "2026-10-08 — Synced to what the instructor is actually running in Canvas: File Management split out of the old Week 2 'File Management and Word 1' and made its own week, graded as ONE 50-pt assignment in its own non-droppable category; Word 1-4 moved to Weeks 3-6 (Word 4 shares Week 6 with the Word Project); Word 5 removed from the course. Grading is no longer identical to the 4636 section: 4636 splits Outlook into two modules (Managing Email, Managing Calendars), so it has one more training and one more project (2100 assigned / 1975 graded vs. 1975 / 1850 here). The structure (drop rules, File Management, Canvas projects) is still shared — check both files when point values move."
 }
