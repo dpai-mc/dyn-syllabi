@@ -774,6 +774,13 @@
                 html += `<h3>${policy.title}</h3>`;
                 html += `<div class="description-box">`;
                 html += `<p>${policy.content}</p>`;
+
+                // Optional bulleted list (e.g. MONITORING policy)
+                if (Array.isArray(policy.items) && policy.items.length > 0) {
+                    html += `<ul style="list-style-type: disc; padding-left: 2rem; margin: 0.5rem 0;">`;
+                    policy.items.forEach(item => html += `<li>${item}</li>`);
+                    html += `</ul>`;
+                }
                 
                 // Render contact information with mailto links for emails
                 if (policy.contact) {
