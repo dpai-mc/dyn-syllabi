@@ -1,7 +1,7 @@
 {
   "institution": "Mendocino College",
   "academicYear": "2026-2027",
-  "_updated": "2026-08-17 — academicYear rolled to 2026-2027 for the Fall 2026 term. keyDates below were already Fall 2026 dates; verify them against the official Mendocino College academic calendar before posting. Previous version: data/old/college-policies.2026-08-17.json",
+  "_updated": "2026-12-07 — Added MONITORING (Student Progress Monitoring Policy) after LATE. Its bullet list lives in a new optional `items[]` array; renderPoliciesTab() in every syllabus HTML and the master template was updated 2026-12-07 to print `items` as a <ul> after `content`. Previous version: data/old/college-policies.2026-12-07.json. (Prior note: 2026-08-17 — academicYear rolled to 2026-2027; verify keyDates against the official academic calendar before posting.)",
   "policies": [
     {
       "code": "CANVAS",
@@ -24,6 +24,20 @@
       "title": "Assignments & Late Submissions",
       "content": "All assignments are expected to be submitted as defined in the assignment description and NO LATER THAN the provided Due Date. For major exams and major projects, NO LATE SUBMISSIONS will be accepted. For all other lab assignments, submissions will remain open however if submission is completed after we have reviewed the assignment in class (generally will review first class after due date), a 15% reduction in your score will be applied. If you are having difficulties, please communicate with the instructor before the deadline.",
       "contact": "Contact instructor before deadline if having difficulties",
+      "link": null,
+      "linkText": null
+    },
+    {
+      "code": "MONITORING",
+      "title": "Student Progress Monitoring Policy",
+      "content": "I actively review your participation and performance throughout the term. During each module, I review:",
+      "items": [
+        "Assignment, quiz, and discussion submission rates",
+        "Grades and patterns in your performance on assessments",
+        "Canvas course activity, including the quality and consistency of your participation",
+        "Your progress toward the course Student Learning Outcomes (SLOs)"
+      ],
+      "contact": null,
       "link": null,
       "linkText": null
     },

@@ -1,10 +1,10 @@
 {
-  "_updated": "2026-08-17c — studentHours restored to the documented per-entry schema (one object per block, with separate `days` and `time` fields); the interim version that packed every line into `days` as raw HTML has been reverted. The renderer in all 13 syllabus HTML files was updated instead: consecutive `online` entries that share a `link` now print under a single 'Online via Zoom' heading, and an `appointment` entry renders inline as '<method> - schedule at my calendar'. Course-specific wording (the old 'immediately before and after the Monday class session' note) removed — this file is shared by every syllabus. Previous versions: data/old/instructor-info.2026-08-17{,b,c}.json",
+  "_updated": "2026-12-07 — Tuesday 3:20-4:20 PM moved from Zoom to in person (LLRC Room 4170) as an `in-office` entry; Tuesday Zoom is now 1:00-2:00 PM only. Appointment method no longer says (M-Th). office.location updated since hours are no longer all online. Previous version: data/old/instructor-info.2026-12-07.json",
   "name": "David Pai, PhD",
   "email": "dpai@mendocino.edu",
   "phone": "(707) 468-3126",
   "office": {
-    "location": "Online via Zoom — all student hours are held online this term",
+    "location": "LLRC Room 4170 (in person Tuesdays) and online via Zoom",
     "building": "Library and Learning Resource Center (LLRC)",
     "room": 4170
   },
@@ -23,12 +23,22 @@
     {
       "type": "online",
       "days": "Tuesdays",
-      "time": "1:00 PM - 2:00 PM and 3:20 PM - 4:20 PM",
+      "time": "1:00 PM - 2:00 PM",
       "link": "https://mendocino-edu.zoom.us/my/davepai"
     },
     {
+      "type": "in-office",
+      "location": "LLRC Room 4170",
+      "schedule": [
+        {
+          "day": "Tuesdays",
+          "time": "3:20 PM - 4:20 PM"
+        }
+      ]
+    },
+    {
       "type": "appointment",
-      "method": "OR by appointment (M-Th)",
+      "method": "OR by appointment",
       "link": "https://calendly.com/dpai"
     }
   ],
