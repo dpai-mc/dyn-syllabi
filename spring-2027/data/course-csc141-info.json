@@ -1,30 +1,21 @@
 {
-  "_created": "2026-12-26 - DRAFT 1 for Spring 2027. Built from 2027-spring/source-info/csc141/syllabus.md (instructor's course plan, valid as of 2026-12-24) and the CSC 141 Course Outline of Record in the same folder.",
+  "_created": "2026-12-26 - DRAFT 3 for Spring 2027. Built from 2027-spring/source-info/csc141/syllabus.md (valid as of 2026-12-26) and the CSC 141 Course Outline of Record in the same folder. All dates come from syllabus.md; do not calculate, move or add any.",
   "_todoBeforePosting": [
-    "Add the section number to metadata.term.",
-    "Add the week-by-week topics and the weeks for the six quizzes.",
-    "Confirm the Final AI Code due date (drafted as Friday 5/21/2027).",
-    "Confirm that Week 9 stories are due Friday 3/26, before spring break.",
-    "Add this section's refund and Pass/No Pass deadlines.",
     "Student hours in data/instructor-info.json are still the December 2026 hours."
   ],
-  "_carriedFromFall": "purpose.why and aiPolicy.scopeNote are from the Fall 2026 syllabus. Everything else follows the Spring 2027 plan or the COR.",
   "_sloNote": "CSLOs are quoted verbatim from the Course Outline of Record.",
   "metadata": {
-    "code": "CSC141",
+    "code": "CSC141-5298",
     "title": "AI Literacy",
     "credits": "3",
     "creditBreakdown": "3 lecture",
     "format": "Online (Asynchronous)",
-    "term": "Spring 2027 (15-week late-start section, 2/1/2027 - 5/21/2027)",
+    "term": "Spring 2027. February 1 to May 21, 2027. This is a late-start class: 15 weeks, plus spring break.",
     "prerequisite": "None. No programming, no math beyond arithmetic, and no experience with AI needed."
   },
   "description": {
     "catalog": "This course provides students from all disciplines with essential AI literacy skills needed to navigate an AI-integrated world. Students will develop a foundational understanding of AI technologies, learn to interact responsibly with AI tools, critically evaluate ethical implications, and explore AI's societal impact across various fields. The course emphasizes hands-on experience with AI applications while fostering critical thinking about AI's role in personal, academic, and professional contexts.",
-    "expanded": "This class is <strong>fully online in Canvas, with no live meetings</strong>. You'll use AI tools almost every week and learn what they're good at, where they fail, and how to tell the difference. You'll learn to write better prompts, check what comes back, hand work to AI agents safely, and decide when AI is the wrong choice.<br><br>AI is moving faster than most subjects you'll study. Every page in this course shows the date it was last checked. If something doesn't match what you're seeing, tell me. You may be right, and it counts as an AI This Week post.<br><br><em>This syllabus is valid as of December 24, 2026.</em>"
-  },
-  "purpose": {
-    "why": "Every field you might enter is being reshaped by tools that produce confident, fluent, sometimes wrong answers. The skill that matters is not knowing which product is best this month — that changes faster than a semester does — but being able to look at any AI output and judge what it is worth. That is what this course builds, and it transfers: to your other classes, to your job, and to decisions you make about AI as a citizen."
+    "expanded": "<strong>Fully online in Canvas. There are no live meetings.</strong><br><br>You'll use AI tools almost every week and learn what they're good at, where they fail, and how to tell the difference. You'll learn to write better prompts, check what comes back, hand work to AI agents safely, and decide when AI is the wrong choice.<br><br>AI is moving faster than most subjects you'll study. Every page in this course shows the date it was last checked. If something doesn't match what you're seeing, tell me. You may be right, and it counts as an AI This Week post.<br><br><strong>Valid as of December 26, 2026.</strong> AI changes quickly, and this course will change with it. Topics and tools may be updated during the semester. I'll announce changes in Canvas."
   },
   "slos": [
     "Define AI terminology, identify types of machine learning, and explain how AI systems function.",
@@ -36,227 +27,277 @@
   ],
   "aiPolicy": {
     "title": "Using AI in This Course",
-    "approach": "<strong>Open.</strong> You're expected to use AI here.",
+    "approach": "You're expected to use AI here.",
     "summary": "Some activities will ask you to think first and use AI second. Those will say so.",
-    "scopeNote": "<strong>This policy applies to CSC 141 only.</strong> Every course sets its own AI policy, and what is expected here may be prohibited in your English, history, or math class. Always check each instructor's syllabus. Nothing in this policy gives you permission to use AI in another course.",
+    "scopeNote": "This policy is for CSC 141 only. Other classes have their own rules, and what's expected here may not be allowed there. Check each instructor's syllabus.",
     "required": [
       "<strong>Say so.</strong> When you use AI on something you turn in, tell me which tool and what for.",
       "<strong>Check it.</strong> You're responsible for everything you submit, including what the AI got wrong.",
-      "<strong>Protect people.</strong> Don't put anyone's private information into an AI tool, including yours."
+      "<strong>Protect people.</strong> Don't put anyone's private information into an AI tool, including yours. That means student IDs, passwords, grades, and medical or financial information."
     ]
   },
   "schedule": {
     "phases": [
       {
         "title": "How a Week Works",
-        "description": "This class has the same rhythm every week.</p><table class=\"grading-table\"><thead><tr><th scope=\"col\">Day</th><th scope=\"col\">What happens</th></tr></thead><tbody><tr><td>Monday</td><td>The week's AI topics open</td></tr><tr><td>Thursday</td><td>Your AI This Week post is due</td></tr><tr><td>Friday</td><td>I post a wrap-up of what the class said. If next week is your week to bring a story, it's due today</td></tr><tr><td>Sunday</td><td>Lessons, practice, and any quiz or project are due</td></tr></tbody></table><p>Everything is due at 11:59 PM. Holiday weeks are a little different, so check the calendar. <strong>If Canvas and another page disagree about a due date, go with Canvas.</strong>",
+        "description": "Plan on about 10 hours a week. This class covers a full semester of work (153 hours) in 15 weeks, so each week is a little fuller than usual.</p><table class=\"grading-table\"><thead><tr><th scope=\"col\">Day</th><th scope=\"col\">What happens</th></tr></thead><tbody><tr><td>Monday</td><td>The week's AI topics open</td></tr><tr><td>Thursday</td><td>Your AI This Week post is due</td></tr><tr><td>Friday</td><td>I post a wrap-up of what the class said. If next week is your week to bring a story, it's due today</td></tr><tr><td>Sunday</td><td>Lessons, practice, and any quiz or project are due</td></tr></tbody></table><p style=\"margin: 0.75rem 0;\">Everything is due at 11:59 pm. Three weeks are different:</p><ul style=\"list-style-type: disc; padding-left: 2rem; margin: 0.5rem 0;\"><li><strong>Week 2:</strong> everything is due Thursday, February 11.</li><li><strong>Week 3:</strong> starts Tuesday, February 16, because of the holiday.</li><li><strong>Week 15:</strong> everything is due Thursday, May 20, the day before class ends.</li></ul><p style=\"margin: 0.75rem 0;\">If Canvas and this syllabus disagree about a due date, go with Canvas.",
         "weeks": []
       },
       {
         "title": "How AI This Week Works",
-        "description": "Each Monday the week's AI topics open. For the first three weeks, everyone responds to mine. Starting in Week 4, the stories come from your classmates. You'll be on a team, and your team is assigned one student story each week. Respond to it by Thursday. Some weeks I'll post a topic too. That one is optional, unless it's the only topic that week.<br><br><strong>Bringing a story.</strong> Once during the semester, you'll bring a story yourself. I'll assign you a week at random, and you'll see your due date in Canvas by February 11. Your story is due to me the Friday before your week: a link, what happened in a sentence or two, and a question for the class. (For Week 9, that's Friday 3/26, before spring break.) I'll post it for you, and I'll leave your name off unless you tell me to include it. Turning in your story is your credit for that week, so you don't have to respond to another one.<br><br><strong>Stories can't be late.</strong> Your classmates are waiting on them. If your week won't work, message me before the story is due and I'll find you another date. If you miss it, it counts as a missed week, and your two lowest AI This Week scores are dropped.",
+        "description": "Each Monday the week's AI topics open. For the first three weeks, everyone responds to mine. Starting in week 4, the stories come from your classmates. You'll be on a team, and your team is assigned one student story each week. Respond to it by Thursday.</p><p style=\"margin: 0.75rem 0;\">Some weeks I'll post a topic too. That one is optional, unless it's the only topic that week.</p><p style=\"margin: 0.75rem 0;\"><strong>Week 15 is optional.</strong> I'll post a topic, and nobody brings a story. Skipping it won't lower your grade.</p><p style=\"margin: 0.75rem 0;\"><strong>Bringing a story.</strong> Once during the semester, you'll bring a story yourself. I'll assign you a week at random, and you'll see your due date in Canvas by February 11. Send me a link, what happened in a sentence or two, and a question for the class. I'll post it for you, and I'll leave your name off unless you tell me to include it. Turning in your story is your credit for that week, so you don't have to respond to another one.</p><table class=\"grading-table\"><thead><tr><th scope=\"col\">Your week</th><th scope=\"col\">Your story is due</th></tr></thead><tbody><tr><td>4</td><td>Fri Feb 19</td></tr><tr><td>5</td><td>Fri Feb 26</td></tr><tr><td>6</td><td>Fri Mar 5</td></tr><tr><td>7</td><td>Fri Mar 12</td></tr><tr><td>8</td><td>Fri Mar 19</td></tr><tr><td>9</td><td>Fri Mar 26 (before spring break)</td></tr><tr><td>10</td><td>Fri Apr 9</td></tr><tr><td>11</td><td>Fri Apr 16</td></tr><tr><td>12</td><td>Fri Apr 23</td></tr><tr><td>13</td><td>Fri Apr 30</td></tr><tr><td>14</td><td>Fri May 7</td></tr></tbody></table><p style=\"margin: 0.75rem 0;\"><strong>Stories can't be late.</strong> Your classmates are waiting on them. If your week won't work, message me before the story is due and I'll find you another date. If you miss it, it counts as a missed week, and your two lowest AI This Week scores are dropped.",
         "weeks": []
       },
       {
-        "title": "What We'll Cover",
-        "description": "Across the semester we cover these areas:</p><ul style=\"list-style-type: disc; padding-left: 2rem;\"><li>Introduction to AI</li><li>Machine Learning Fundamentals</li><li>Understanding Data in AI</li><li>Introduction to Generative AI</li><li>Effective Prompt Engineering</li><li>AI Tools for Learning</li><li>Academic Integrity and AI</li><li>AI Bias and Fairness</li><li>Privacy, Security, and AI</li><li>AI and Employment</li><li>AI Across Disciplines</li><li>AI Governance and Policy</li><li>Future of AI and Society</li></ul><p>AI changes quickly, and this course will change with it. Topics and tools may be updated during the semester. I'll announce changes in Canvas.",
-        "weeks": []
-      },
-      {
-        "title": "Getting Started (Weeks 1-3)",
-        "description": "Learn the weekly rhythm. Everyone responds to my AI This Week topics.",
+        "title": "How AI works (Weeks 1-3)",
+        "description": "Includes the introduction to AI.",
         "weeks": [
           {
-            "weekLabel": "Week 1 (2/1/2027 - 2/7/2027)",
+            "weekLabel": "Week 1 (Feb 1 - 7)",
             "weekNumber": 1,
-            "dates": "2/1/2027 - 2/7/2027",
-            "assignments": [
-              "<strong>AI This Week</strong>: respond to one of my topics",
-              "<strong>Lessons and weekly practice</strong>"
+            "dates": "Feb 1 - 7",
+            "topics": [
+              "Welcome, getting into Gemini, your 10 Things list"
             ],
-            "deliverableDueDate": "AI This Week by Thursday 2/4. Everything else by Sunday 2/7. All at 11:59 PM.",
-            "notes": "The class opens Monday 2/1. If you haven't done anything in the course by the end of this week, message me. I may have to drop students who haven't participated."
+            "assignments": [
+              "<strong>AI This Week</strong>: respond to one of my topics. Due Thu Feb 4",
+              "<strong>Practice 1</strong>. Due Sun Feb 7"
+            ]
           },
           {
-            "weekLabel": "Week 2 (2/8/2027 - 2/14/2027)",
+            "weekLabel": "Week 2 (Feb 8 - 11)",
             "weekNumber": 2,
-            "dates": "2/8/2027 - 2/14/2027",
-            "assignments": [
-              "<strong>AI This Week</strong>: respond to one of my topics",
-              "<strong>Lessons and weekly practice</strong>"
+            "dates": "Feb 8 - 11",
+            "topics": [
+              "Introduction to AI: what counts as AI, how it learns, and where its data comes from"
             ],
-            "deliverableDueDate": "AI This Week by Thursday 2/11. Everything else by Sunday 2/14. All at 11:59 PM.",
-            "notes": "By Thursday 2/11 you'll see in Canvas which week you'll bring a story. The campus is closed Friday 2/12 for Lincoln's Birthday, so check the Canvas calendar for any changes this week."
+            "assignments": [
+              "<strong>AI This Week</strong>: respond to one of my topics. Due Thu Feb 11",
+              "<strong>Practice 2</strong>. Due Thu Feb 11"
+            ],
+            "notes": "This is a short week. Nothing is due during the college recess, Fri Feb 12 - Mon Feb 15."
           },
           {
-            "weekLabel": "Week 3 (2/15/2027 - 2/21/2027)",
+            "weekLabel": "Week 3 (Feb 16 - 21)",
             "weekNumber": 3,
-            "dates": "2/15/2027 - 2/21/2027",
-            "assignments": [
-              "<strong>AI This Week</strong>: respond to one of my topics",
-              "<strong>Lessons and weekly practice</strong>",
-              "<strong>Only if Week 4 is your week to bring a story:</strong> send me your story by Friday 2/19"
+            "dates": "Feb 16 - 21",
+            "topics": [
+              "Generative AI",
+              "The model and the app around it"
             ],
-            "deliverableDueDate": "AI This Week by Thursday 2/18. Everything else by Sunday 2/21. All at 11:59 PM.",
-            "notes": "The campus is closed Monday 2/15 for Washington's Birthday, so check the Canvas calendar for any changes this week. Friday 2/19 is the last day to add this class, and the last day to drop it with nothing on your record."
+            "assignments": [
+              "<strong>AI This Week</strong>: respond to one of my topics. Due Thu Feb 18",
+              "<strong>Practice 3</strong>. Due Sun Feb 21",
+              "<strong>Quiz 1</strong>. Due Sun Feb 21",
+              "<strong>If Week 4 is your week to bring a story:</strong> your story is due Fri Feb 19"
+            ],
+            "notes": "This week starts Tuesday, February 16, because of the holiday. Sun Feb 21 is the last day to add, and the last day to drop without a W."
           }
         ]
       },
       {
-        "title": "Weeks 4-8",
-        "description": "Your classmates start bringing the stories, and Project 1 is due.",
+        "title": "Prompting and context (Weeks 4-7)",
+        "description": "",
         "weeks": [
           {
-            "weekLabel": "Week 4 (2/22/2027 - 2/28/2027)",
+            "weekLabel": "Week 4 (Feb 22 - 28)",
             "weekNumber": 4,
-            "dates": "2/22/2027 - 2/28/2027",
-            "assignments": [
-              "<strong>AI This Week</strong>: respond to your team's assigned story",
-              "<strong>Lessons and weekly practice</strong>",
-              "<strong>Only if Week 5 is your week to bring a story:</strong> send me your story by Friday 2/26"
+            "dates": "Feb 22 - 28",
+            "topics": [
+              "Writing a clear request",
+              "Do roles help?"
             ],
-            "deliverableDueDate": "AI This Week by Thursday 2/25. Everything else by Sunday 2/28. All at 11:59 PM.",
-            "notes": "Starting this week, the stories come from your classmates. Respond to the one your team is assigned."
+            "assignments": [
+              "<strong>AI This Week</strong>: respond to your team's assigned story. Due Thu Feb 25",
+              "<strong>Practice 4</strong>. Due Sun Feb 28",
+              "<strong>If Week 5 is your week to bring a story:</strong> your story is due Fri Feb 26"
+            ]
           },
           {
-            "weekLabel": "Week 5 (3/1/2027 - 3/7/2027)",
+            "weekLabel": "Week 5 (Mar 1 - 7)",
             "weekNumber": 5,
-            "dates": "3/1/2027 - 3/7/2027",
-            "assignments": [
-              "<strong>AI This Week</strong>: respond to your team's assigned story",
-              "<strong>Lessons and weekly practice</strong>",
-              "<strong>Only if Week 6 is your week to bring a story:</strong> send me your story by Friday 3/5"
+            "dates": "Mar 1 - 7",
+            "topics": [
+              "Giving examples, refining an answer, having AI draft the prompt"
             ],
-            "deliverableDueDate": "AI This Week by Thursday 3/4. Everything else by Sunday 3/7. All at 11:59 PM."
+            "assignments": [
+              "<strong>AI This Week</strong>: respond to your team's assigned story. Due Thu Mar 4",
+              "<strong>Practice 5</strong>. Due Sun Mar 7",
+              "<strong>If Week 6 is your week to bring a story:</strong> your story is due Fri Mar 5"
+            ]
           },
           {
-            "weekLabel": "Week 6 (3/8/2027 - 3/14/2027)",
+            "weekLabel": "Week 6 (Mar 8 - 14)",
             "weekNumber": 6,
-            "dates": "3/8/2027 - 3/14/2027",
-            "assignments": [
-              "<strong>AI This Week</strong>: respond to your team's assigned story",
-              "<strong>Lessons and weekly practice</strong>",
-              "<strong>Only if Week 7 is your week to bring a story:</strong> send me your story by Friday 3/12"
+            "dates": "Mar 8 - 14",
+            "topics": [
+              "Context: files, projects, memory, and what the AI can see"
             ],
-            "deliverableDueDate": "AI This Week by Thursday 3/11. Everything else by Sunday 3/14. All at 11:59 PM."
+            "assignments": [
+              "<strong>AI This Week</strong>: respond to your team's assigned story. Due Thu Mar 11",
+              "<strong>Practice 6</strong>. Due Sun Mar 14",
+              "<strong>Quiz 2</strong>. Due Sun Mar 14",
+              "<strong>If Week 7 is your week to bring a story:</strong> your story is due Fri Mar 12"
+            ]
           },
           {
-            "weekLabel": "Week 7 (3/15/2027 - 3/21/2027)",
+            "weekLabel": "Week 7 (Mar 15 - 21)",
             "weekNumber": 7,
-            "dates": "3/15/2027 - 3/21/2027",
-            "assignments": [
-              "<strong>AI This Week</strong>: respond to your team's assigned story",
-              "<strong>Lessons and weekly practice</strong>",
-              "<strong>Project 1: Prompt library</strong> (10% of your grade): prompts you built, tested, and would use again",
-              "<strong>Only if Week 8 is your week to bring a story:</strong> send me your story by Friday 3/19"
+            "dates": "Mar 15 - 21",
+            "topics": [
+              "Testing and reusing prompts"
             ],
-            "deliverableDueDate": "AI This Week by Thursday 3/18. Everything else by Sunday 3/21. All at 11:59 PM."
-          },
+            "assignments": [
+              "<strong>AI This Week</strong>: respond to your team's assigned story. Due Thu Mar 18",
+              "<strong>Project 1: Prompt library</strong> (10% of your grade): prompts you built, tested, and would use again. Due Sun Mar 21",
+              "<strong>If Week 8 is your week to bring a story:</strong> your story is due Fri Mar 19"
+            ],
+            "notes": "There's no separate practice this week, because the project is the practice."
+          }
+        ]
+      },
+      {
+        "title": "Checking AI and learning with it (Week 8)",
+        "description": "",
+        "weeks": [
           {
-            "weekLabel": "Week 8 (3/22/2027 - 3/28/2027)",
+            "weekLabel": "Week 8 (Mar 22 - 28)",
             "weekNumber": 8,
-            "dates": "3/22/2027 - 3/28/2027",
-            "assignments": [
-              "<strong>AI This Week</strong>: respond to your team's assigned story",
-              "<strong>Lessons and weekly practice</strong>",
-              "<strong>Only if Week 9 is your week to bring a story:</strong> send me your story by Friday 3/26"
+            "dates": "Mar 22 - 28",
+            "topics": [
+              "Checking answers and sources",
+              "Studying with AI, honesty and credit"
             ],
-            "deliverableDueDate": "AI This Week by Thursday 3/25. Everything else by Sunday 3/28. All at 11:59 PM.",
-            "notes": "Spring break follows this week (3/29 - 4/4). Week 9 begins Monday 4/5."
+            "assignments": [
+              "<strong>AI This Week</strong>: respond to your team's assigned story. Due Thu Mar 25",
+              "<strong>Practice 7</strong> (includes the first draft of your AI Code). Due Sun Mar 28",
+              "<strong>Quiz 3</strong>. Due Sun Mar 28",
+              "<strong>If Week 9 is your week to bring a story:</strong> your story is due Fri Mar 26 (before spring break)"
+            ],
+            "notes": "Spring break is next, Mon Mar 29 - Sun Apr 4. Nothing is due."
           }
         ]
       },
       {
-        "title": "Weeks 9-12",
-        "description": "Back from spring break. Projects 2 and 3 are due.",
+        "title": "Agents (Weeks 9-10)",
+        "description": "",
         "weeks": [
           {
-            "weekLabel": "Week 9 (4/5/2027 - 4/11/2027)",
+            "weekLabel": "Week 9 (Apr 5 - 11)",
             "weekNumber": 9,
-            "dates": "4/5/2027 - 4/11/2027",
-            "assignments": [
-              "<strong>AI This Week</strong>: respond to your team's assigned story",
-              "<strong>Lessons and weekly practice</strong>",
-              "<strong>Only if Week 10 is your week to bring a story:</strong> send me your story by Friday 4/9"
+            "dates": "Apr 5 - 11",
+            "topics": [
+              "What agents are, and when to use one"
             ],
-            "deliverableDueDate": "AI This Week by Thursday 4/8. Everything else by Sunday 4/11. All at 11:59 PM."
+            "assignments": [
+              "<strong>AI This Week</strong>: respond to your team's assigned story. Due Thu Apr 8",
+              "<strong>Practice 8</strong>. Due Sun Apr 11",
+              "<strong>Quiz 4</strong>. Due Sun Apr 11",
+              "<strong>If Week 10 is your week to bring a story:</strong> your story is due Fri Apr 9"
+            ]
           },
           {
-            "weekLabel": "Week 10 (4/12/2027 - 4/18/2027)",
+            "weekLabel": "Week 10 (Apr 12 - 18)",
             "weekNumber": 10,
-            "dates": "4/12/2027 - 4/18/2027",
-            "assignments": [
-              "<strong>AI This Week</strong>: respond to your team's assigned story",
-              "<strong>Lessons and weekly practice</strong>",
-              "<strong>Project 2: Agent plan and test</strong> (10% of your grade): a job you'd hand to an AI agent, the limits you'd set, and what happened when you tried it or watched it run",
-              "<strong>Only if Week 11 is your week to bring a story:</strong> send me your story by Friday 4/16"
+            "dates": "Apr 12 - 18",
+            "topics": [
+              "Supervising an agent: permissions, approval, attacks"
             ],
-            "deliverableDueDate": "AI This Week by Thursday 4/15. Everything else by Sunday 4/18. All at 11:59 PM."
-          },
-          {
-            "weekLabel": "Week 11 (4/19/2027 - 4/25/2027)",
-            "weekNumber": 11,
-            "dates": "4/19/2027 - 4/25/2027",
             "assignments": [
-              "<strong>AI This Week</strong>: respond to your team's assigned story",
-              "<strong>Lessons and weekly practice</strong>",
-              "<strong>Only if Week 12 is your week to bring a story:</strong> send me your story by Friday 4/23"
+              "<strong>AI This Week</strong>: respond to your team's assigned story. Due Thu Apr 15",
+              "<strong>Project 2: Agent plan and test</strong> (10% of your grade): a job you'd hand to an AI agent, the limits you'd set, and what happened when you tried it or watched it run. Due Sun Apr 18",
+              "<strong>If Week 11 is your week to bring a story:</strong> your story is due Fri Apr 16"
             ],
-            "deliverableDueDate": "AI This Week by Thursday 4/22. Everything else by Sunday 4/25. All at 11:59 PM.",
-            "notes": "Friday 4/23 is the last day to drop with a 'W'."
-          },
-          {
-            "weekLabel": "Week 12 (4/26/2027 - 5/2/2027)",
-            "weekNumber": 12,
-            "dates": "4/26/2027 - 5/2/2027",
-            "assignments": [
-              "<strong>AI This Week</strong>: respond to your team's assigned story",
-              "<strong>Lessons and weekly practice</strong>",
-              "<strong>Project 3: Bias and accuracy audit</strong> (10% of your grade): a close look at one AI result. What's wrong, what's unfair, and how you know",
-              "<strong>Only if Week 13 is your week to bring a story:</strong> send me your story by Friday 4/30"
-            ],
-            "deliverableDueDate": "AI This Week by Thursday 4/29. Everything else by Sunday 5/2. All at 11:59 PM."
+            "notes": "There's no separate practice this week, because the project is the practice."
           }
         ]
       },
       {
-        "title": "Weeks 13-15",
-        "description": "Project 4 and your Final AI Code are due.",
+        "title": "Bias, privacy and security (Weeks 11-12)",
+        "description": "",
         "weeks": [
           {
-            "weekLabel": "Week 13 (5/3/2027 - 5/9/2027)",
+            "weekLabel": "Week 11 (Apr 19 - 25)",
+            "weekNumber": 11,
+            "dates": "Apr 19 - 25",
+            "topics": [
+              "Where bias comes from, and what counts as fair"
+            ],
+            "assignments": [
+              "<strong>AI This Week</strong>: respond to your team's assigned story. Due Thu Apr 22",
+              "<strong>Practice 9</strong>. Due Sun Apr 25",
+              "<strong>Quiz 5</strong>. Due Sun Apr 25",
+              "<strong>If Week 12 is your week to bring a story:</strong> your story is due Fri Apr 23"
+            ],
+            "notes": "Sat Apr 24 is the last day to drop with a W."
+          },
+          {
+            "weekLabel": "Week 12 (Apr 26 - May 2)",
+            "weekNumber": 12,
+            "dates": "Apr 26 - May 2",
+            "topics": [
+              "Your data, security, and running AI locally"
+            ],
+            "assignments": [
+              "<strong>AI This Week</strong>: respond to your team's assigned story. Due Thu Apr 29",
+              "<strong>Project 3: Bias and accuracy audit</strong> (10% of your grade): a close look at one AI result. What's wrong, what's unfair, and how you know. Due Sun May 2",
+              "<strong>If Week 13 is your week to bring a story:</strong> your story is due Fri Apr 30"
+            ],
+            "notes": "There's no separate practice this week, because the project is the practice."
+          }
+        ]
+      },
+      {
+        "title": "AI in your field and the rules around it (Weeks 13-14)",
+        "description": "",
+        "weeks": [
+          {
+            "weekLabel": "Week 13 (May 3 - 9)",
             "weekNumber": 13,
-            "dates": "5/3/2027 - 5/9/2027",
-            "assignments": [
-              "<strong>AI This Week</strong>: respond to your team's assigned story",
-              "<strong>Lessons and weekly practice</strong>",
-              "<strong>Only if Week 14 is your week to bring a story:</strong> send me your story by Friday 5/7"
+            "dates": "May 3 - 9",
+            "topics": [
+              "Jobs, careers, and AI in your field"
             ],
-            "deliverableDueDate": "AI This Week by Thursday 5/6. Everything else by Sunday 5/9. All at 11:59 PM."
+            "assignments": [
+              "<strong>AI This Week</strong>: respond to your team's assigned story. Due Thu May 6",
+              "<strong>Practice 10</strong>. Due Sun May 9",
+              "<strong>Quiz 6</strong>. Due Sun May 9",
+              "<strong>If Week 14 is your week to bring a story:</strong> your story is due Fri May 7"
+            ]
           },
           {
-            "weekLabel": "Week 14 (5/10/2027 - 5/16/2027)",
+            "weekLabel": "Week 14 (May 10 - 16)",
             "weekNumber": 14,
-            "dates": "5/10/2027 - 5/16/2027",
-            "assignments": [
-              "<strong>AI This Week</strong>: respond to your team's assigned story",
-              "<strong>Lessons and weekly practice</strong>",
-              "<strong>Project 4: Field project</strong> (10% of your grade): a real problem in your field, how AI might help, and what rules should apply",
-              "<strong>Only if Week 15 is your week to bring a story:</strong> send me your story by Friday 5/14"
+            "dates": "May 10 - 16",
+            "topics": [
+              "Who makes the rules"
             ],
-            "deliverableDueDate": "AI This Week by Thursday 5/13. Everything else by Sunday 5/16. All at 11:59 PM."
-          },
+            "assignments": [
+              "<strong>AI This Week</strong>: respond to your team's assigned story. Due Thu May 13",
+              "<strong>Project 4: Field project</strong> (10% of your grade): a real problem in your field, how AI might help, and what rules should apply. Due Sun May 16"
+            ],
+            "notes": "There's no separate practice this week, because the project is the practice."
+          }
+        ]
+      },
+      {
+        "title": "AI and sustainability, and what's next (Week 15)",
+        "description": "",
+        "weeks": [
           {
-            "weekLabel": "Week 15 (5/17/2027 - 5/21/2027)",
+            "weekLabel": "Week 15 (May 17 - 21)",
             "weekNumber": 15,
-            "dates": "5/17/2027 - 5/21/2027",
-            "assignments": [
-              "<strong>AI This Week</strong>: respond to your team's assigned story",
-              "<strong>Lessons and weekly practice</strong>",
-              "<strong>Final AI Code</strong> (5% of your grade): your own rules for using AI"
+            "dates": "May 17 - 21",
+            "topics": [
+              "Energy, water, and who bears the cost",
+              "Looking ahead, and your 10 Things list again"
             ],
-            "deliverableDueDate": "AI This Week by Thursday 5/20. Everything else by Friday 5/21. All at 11:59 PM.",
-            "notes": "Short final week. The class ends Friday 5/21, and nothing can be accepted after 11:59 PM that day."
+            "assignments": [
+              "<strong>AI This Week</strong>: optional",
+              "<strong>Practice 11</strong>. Due Thu May 20",
+              "<strong>Final AI Code</strong>. Due Thu May 20"
+            ],
+            "notes": "I'll post a topic, and nobody brings a story. Class ends Fri May 21."
           }
         ]
       }
@@ -265,14 +306,14 @@
   "grading": {
     "breakdown": [
       {
-        "category": "Weekly practice",
+        "category": "Weekly practice (11)",
         "percentage": 20,
-        "description": "Full credit for doing it. <strong>I drop your lowest score.</strong>"
+        "description": "Full credit for doing it. I drop your lowest score."
       },
       {
         "category": "AI This Week",
         "percentage": 15,
-        "description": "Full credit for a real contribution. <strong>I drop your two lowest scores.</strong>"
+        "description": "Full credit for a real contribution. I drop your two lowest scores."
       },
       {
         "category": "Quizzes (6)",
@@ -282,7 +323,7 @@
       {
         "category": "Projects (4)",
         "percentage": 40,
-        "description": "10% each, graded with a short rubric: Prompt library (due 3/21), Agent plan and test (4/18), Bias and accuracy audit (5/2), and Field project (5/16)."
+        "description": "10% each, graded with a short rubric. Prompt library (Mar 21), Agent plan and test (Apr 18), Bias and accuracy audit (May 2), Field project (May 16)."
       },
       {
         "category": "Final AI Code",
@@ -312,8 +353,8 @@
         "range": "Below 60%"
       },
       {
-        "grade": "Pass/No Pass option",
-        "range": "You can take the course Pass/No Pass instead of for a letter grade. Passing is 70%."
+        "grade": "Pass/No Pass",
+        "range": "You can also take the course Pass/No Pass. Passing is 70%."
       }
     ]
   },
@@ -328,84 +369,103 @@
   },
   "importantDates": [
     {
-      "week": 1,
-      "event": "Class begins",
-      "description": "Monday 2/1/2027."
+      "event": "Mon Feb 1",
+      "description": "Class begins."
     },
     {
-      "week": 2,
-      "event": "Your story week is posted",
-      "description": "Look in Canvas by Thursday 2/11/2027."
+      "event": "Thu Feb 11",
+      "description": "Week 2 work is due. Your AI This Week story date is in Canvas."
     },
     {
-      "week": 3,
-      "event": "Last day to add, or to drop without a &lsquo;W&rsquo;",
-      "description": "Friday 2/19/2027. If you drop by this date, the course does not appear on your record. The refund deadline is earlier. These are this section&rsquo;s own dates, not the full-term dates."
+      "event": "Fri Feb 12 - Mon Feb 15",
+      "description": "College recess, nothing due."
     },
     {
-      "week": 7,
-      "event": "Project 1 due",
-      "description": "Prompt library. Sunday 3/21/2027."
+      "event": "Sun Feb 21",
+      "description": "Last day to add, and last day to drop without a W."
     },
     {
-      "week": 8,
-      "event": "Spring break (after Week 8)",
-      "description": "3/29 - 4/4/2027. Week 9 begins Monday 4/5."
+      "event": "Sun Mar 21",
+      "description": "Project 1 due."
     },
     {
-      "week": 10,
-      "event": "Project 2 due",
-      "description": "Agent plan and test. Sunday 4/18/2027."
+      "event": "Mon Mar 29 - Sun Apr 4",
+      "description": "Spring break, nothing due."
     },
     {
-      "week": 11,
-      "event": "Last day to drop with a &lsquo;W&rsquo;",
-      "description": "Friday 4/23/2027. If you drop after 2/19 and by this date, your record shows a &lsquo;W&rsquo; (withdrawal), which does not count in your GPA. Talk to me before you drop &mdash; there may be another option."
+      "event": "Sun Apr 18",
+      "description": "Project 2 due."
     },
     {
-      "week": 12,
-      "event": "Project 3 due",
-      "description": "Bias and accuracy audit. Sunday 5/2/2027."
+      "event": "Sat Apr 24",
+      "description": "Last day to drop with a W."
     },
     {
-      "week": 14,
-      "event": "Project 4 due",
-      "description": "Field project. Sunday 5/16/2027."
+      "event": "Sun May 2",
+      "description": "Project 3 due."
     },
     {
-      "week": 15,
-      "event": "Final AI Code due, and class ends",
-      "description": "Friday 5/21/2027 at 11:59 PM."
+      "event": "Sun May 16",
+      "description": "Project 4 due."
+    },
+    {
+      "event": "Thu May 20",
+      "description": "Practice 11 and Final AI Code due."
+    },
+    {
+      "event": "Fri May 21",
+      "description": "Class ends."
+    },
+    {
+      "event": "About these dates",
+      "description": "These are this section's own add and drop dates, not the ones for full-semester classes. The refund and Pass/No Pass deadlines are different. Check those with Admissions and Records."
     }
   ],
   "workload": {
     "hoursPerWeek": 10,
-    "breakdown": "Lessons, weekly practice, AI This Week, quizzes, and projects, all done online on your own schedule within each week",
-    "notes": "This class covers a full semester of work in 15 weeks, so each week is a little fuller than usual. The Course Outline of Record sets the course at 153 total student learning hours."
+    "breakdown": "Lessons, weekly practice, AI This Week, quizzes and projects",
+    "notes": "This class covers a full semester of work (153 hours) in 15 weeks, so each week is a little fuller than usual."
   },
   "policies": {
-    "attendance": "There are no live meetings, so taking part in the weekly work is how you attend. If you haven't done anything in the course by the end of the first week, message me. I may have to drop students who haven't participated.<br><br><strong>If you join late.</strong> The course starts February 1. If you add it after that, you're responsible for making up what you missed. Message me and we'll set dates for the practice and quizzes. AI This Week can't be made up, but the weeks you missed can be the two scores I drop.",
-    "lateWork": "<strong>This policy replaces the general Assignments &amp; Late Submissions statement under Policies &amp; Resources.</strong><br><br>Life happens. <strong>Projects</strong> have a three-day grace period, no explanation needed. After that, message me before you give up on it. <strong>Weekly practice and quizzes</strong> stay open one extra week, except the last practice, which closes May 21 when the class ends. <strong>AI This Week</strong> doesn't reopen, because the conversation has moved on. That's why I drop two. Nothing can be accepted after the class ends on May 21.",
-    "makeupExams": "This course has no midterm or final exam. You get two tries on each quiz, and I keep your best.",
-    "academicIntegrity": "You're expected to use AI in this course and to say when you do. See <strong>Using AI in This Course</strong> under Policies &amp; Resources. The College Academic Honesty Policy (AP 5500.2) applies to everything you turn in."
+    "attendance": "There are no live meetings, so doing the weekly work is how you attend. If you haven't done anything in the course by the end of the first week, message me. I may have to drop students who haven't participated.",
+    "lateWork": "Life happens. Here's what you can count on, without a penalty:</p><table class=\"grading-table\"><thead><tr><th scope=\"col\">Work</th><th scope=\"col\">If it's late</th></tr></thead><tbody><tr><td>Projects</td><td>Three extra days, no explanation needed. The last days are Mar 24, Apr 21, May 5 and May 19</td></tr><tr><td>Weekly practice and quizzes</td><td>Open one extra week. Practice 11 is the exception. It closes Friday, May 21, when class ends</td></tr><tr><td>AI This Week posts</td><td>Don't reopen, because the conversation has moved on. That's why I drop two</td></tr><tr><td>Your AI This Week story</td><td>Can't be late. Message me before it's due if your week won't work</td></tr><tr><td>Final AI Code</td><td>Please turn it in on time. Class ends the next day</td></tr></tbody></table><p style=\"margin: 0.75rem 0;\">If you need more time than that, message me before you give up on it.",
+    "makeupExams": "There's no midterm or final exam.",
+    "academicIntegrity": "The college's Academic Honesty Policy (AP 5500.2) applies to everything you turn in.",
+    "additional": [
+      {
+        "title": "If You Join Late",
+        "content": "The course starts February 1. If you add it after that, you're responsible for making up what you missed. Message me and we'll set dates for the practice and quizzes. AI This Week can't be made up, but the weeks you missed can be the two scores I drop."
+      },
+      {
+        "title": "When Material Opens",
+        "content": "Each section opens the Thursday before we start it, so you can look ahead. We move through the course together, so you can't finish it early."
+      },
+      {
+        "title": "If a Tool Doesn't Work for You",
+        "content": "AI tools change, and some features aren't available on every account or to students under 18. If you can't use something an assignment asks for, message me. There will be another way to do the work for full credit."
+      },
+      {
+        "title": "Staying in Touch",
+        "content": "Message me through the Canvas Inbox. I answer within 48 hours on weekdays. If I'll be away longer than that, I'll post an announcement. If you'd like to talk, come to office hours or make an appointment on my online calendar: <a href=\"https://calendly.com/dpai\" style=\"color: #1e3a8a;\" target=\"_blank\" rel=\"noopener\">calendly.com/dpai</a>."
+      }
+    ]
   },
-  "_keyDatesNote": "Colleague lists 2/21/2027 (Sunday) and 4/24/2027 (Saturday). The preceding Fridays are shown because Admissions and Records is closed on weekends.",
   "keyDates": [
     {
-      "description": "Last Day to Add w/Instructor Approval",
-      "date": "February 19, 2027"
+      "description": "Last Day to Add",
+      "date": "February 21, 2027"
     },
     {
-      "description": "Last Day to Drop w/o a Notation",
-      "date": "February 19, 2027"
+      "description": "Last Day to Drop without a W",
+      "date": "February 21, 2027"
     },
     {
-      "description": "Last Day to Drop with a W Notation",
-      "date": "April 23, 2027"
+      "description": "Last Day to Drop with a W",
+      "date": "April 24, 2027"
     },
     {
-      "description": "Fee Refund and Pass/No Pass Deadlines",
-      "date": "Confirm the dates for this section with Admissions and Records"
+      "description": "Refund and Pass/No Pass Deadlines",
+      "date": "Check with Admissions and Records"
     }
   ]
 }
