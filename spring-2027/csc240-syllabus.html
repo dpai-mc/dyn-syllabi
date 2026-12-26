@@ -601,7 +601,7 @@
                 html += `<h2>Important Course Dates</h2><div class="slo-list">`;
                 html += `<ul style="list-style-type: none; padding-left: 0;">`;
                 courseData.importantDates.forEach(date => {
-                    html += `<li style="margin: 0.75rem 0;"><strong>Week ${date.week} - ${date.event}:</strong> ${date.description}</li>`;
+                    html += `<li style="margin: 0.75rem 0;"><strong>${date.week ? `Week ${date.week} - ` : ''}${date.event}:</strong> ${date.description}</li>`;
                 });
                 html += `</ul></div>`;
             }
@@ -647,6 +647,10 @@
                 if (courseData.policies.academicIntegrity) {
                     html += `<h3>Academic Integrity</h3><p>${courseData.policies.academicIntegrity}</p>`;
                 }
+                // Optional course-specific policies: [{title, content}]
+                (courseData.policies.additional || []).forEach(p => {
+                    html += `<h3>${p.title}</h3><p>${p.content}</p>`;
+                });
                 html += `</div>`;
             }
             
