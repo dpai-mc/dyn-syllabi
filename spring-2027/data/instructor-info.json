@@ -1,0 +1,49 @@
+{
+  "_updated": "2026-12-23 — Copied unchanged from the 2026-12-07 version. Student hours to be confirmed for Spring 2027.",
+  "name": "David Pai, PhD",
+  "email": "dpai@mendocino.edu",
+  "phone": "(707) 468-3126",
+  "office": {
+    "location": "LLRC Room 4170 (in person Tuesdays) and online via Zoom",
+    "building": "Library and Learning Resource Center (LLRC)",
+    "room": 4170
+  },
+  "zoom": {
+    "url": "https://mendocino-edu.zoom.us/my/davepai",
+    "label": "Join Dr. Pai's Zoom Room",
+    "note": "Use this link during online office hours or by appointment."
+  },
+  "studentHours": [
+    {
+      "type": "online",
+      "days": "Mondays",
+      "time": "4:30 PM - 5:30 PM and 6:50 PM - 7:50 PM",
+      "link": "https://mendocino-edu.zoom.us/my/davepai"
+    },
+    {
+      "type": "online",
+      "days": "Tuesdays",
+      "time": "1:00 PM - 2:00 PM",
+      "link": "https://mendocino-edu.zoom.us/my/davepai"
+    },
+    {
+      "type": "in-office",
+      "location": "LLRC Room 4170",
+      "schedule": [
+        {
+          "day": "Tuesdays",
+          "time": "3:20 PM - 4:20 PM"
+        }
+      ]
+    },
+    {
+      "type": "appointment",
+      "method": "OR by appointment",
+      "link": "https://calendly.com/dpai"
+    }
+  ],
+  "encouragementMessage": "Don't hesitate to reach out! Student hours are YOUR time. Whether you're stuck on an assignment, want a second opinion on something a tool told you, or just want to talk through where the course is going, I'm here to help. Students who use student hours consistently do better in the course. If none of the posted times work with your job or childcare, email me and we'll find a time that does.",
+  "bio": "Dr. Pai has been teaching computer science at Mendocino College since 2014. He specializes in programming education and believes in hands-on, project-based learning. His teaching philosophy centers on building confidence through incremental challenges and supportive feedback.",
+  "preferredContact": "Canvas InBox for course-related questions; email for personal/confidential matters",
+  "responseTime": "24-48 hours on weekdays; 72 hours on weekends"
+}

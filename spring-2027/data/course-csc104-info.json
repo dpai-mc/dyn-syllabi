@@ -1,0 +1,386 @@
+{
+  "_created": "2026-12-23 — Spring 2027 version of the Fall 2026 15-week section. Content, grading, and policies unchanged at the instructor's direction; only dates, holiday notes, and term wording changed.",
+  "_todoBeforePosting": [
+    "Add the Spring 2027 section number to metadata.term.",
+    "Student hours in data/instructor-info.json are still the December 2026 hours."
+  ],
+  "_pointsMath": "Every submission is graded; the drops are applied by Canvas at the end of the term as 'drop lowest' rules on the 25-pt and 100-pt assignment groups. Assigned points total 1975: 13 x 25 = 325 (Week 1 Introductions Discussion + 12 MindTap trainings: Word 1-4, Excel 1-4, PowerPoint 1-3, Outlook), 12 x 100 = 1200 MindTap projects, 1 x 50 = 50 File Management assignment, 2 x 200 = 400 Canvas projects. One 25-pt score and one 100-pt score are dropped, so 125 points come off and the grade is computed out of 1850. Category shares on after-drop numbers: 300/1850 = 16.2%, 1100/1850 = 59.5%, 50/1850 = 2.7%, 400/1850 = 21.6%. A validator that sums the per-week 'pts' values in assignments[] will get 1975, not 1850 — expected here, not a bug.",
+  "_source": "cors/csc104-cor.pdf (CCC000368979); Fall 2026 course-csc104-info.json; 2027-spring-key-dates.txt",
+  "_courseObjectives": [
+    "Introduce students to basic fundamental computer concepts such as operating systems, hardware, networking and graphics.",
+    "Demonstrate the interface for and how to use a word processing application.",
+    "Demonstrate basic features in a spreadsheet application.",
+    "Demonstrate email and group scheduling processes.",
+    "Demonstrate tools, tips and techniques for using a presentation application."
+  ],
+  "metadata": {
+    "code": "CSC 104",
+    "title": "Computers and Computer Applications",
+    "credits": "3",
+    "creditBreakdown": "2.5 lecture + 1.5 lab hours per week",
+    "format": "Online (Asynchronous)",
+    "term": "Spring 2027 (15-week section, 2/1/2027 - 5/21/2027)",
+    "prerequisite": "None",
+    "_transferability": "Transferable to CSU only (COR, approved)",
+    "_courseControlNumber": "CCC000368979",
+    "_sectionDates": "2/1/2027 - 5/21/2027 (15 weeks)"
+  },
+  "description": {
+    "catalog": "This course will present the computer as a problem-solving tool, with a focus on word processing, spreadsheet, presentation, email and group scheduling applications. Additional topics include an introduction to fundamental computer concepts such as operating systems, hardware, networking and graphics.",
+    "expanded": "This section is delivered <strong>fully online with no required synchronous meetings</strong>. Every week releases on Monday and closes Sunday at 11:59 PM, so you can fit the work around a job or family schedule &mdash; but the weekly rhythm is real, and this course is hard to catch up on once you fall behind. <strong>Note that this section runs 15 weeks (2/1/2027 &ndash; 5/21/2027) rather than the full 17-week term</strong>, so the same amount of work is compressed into two fewer weeks."
+  },
+  "purpose": {
+    "why": "Almost every job you will apply for assumes you can already do this. Employers rarely list &ldquo;can build a formatted multi-page document&rdquo; or &ldquo;can build a working spreadsheet&rdquo; as a requirement, because they assume it &mdash; and then they find out in the first week whether it is true. This course closes that gap deliberately and with practice, so that the assumption is safe in your case.",
+    "beyond": "The habits matter more than the menus. Ribbons move and features get renamed, but the underlying skills &mdash; organizing files so you can find them again, using styles instead of manual formatting, building a spreadsheet whose numbers update themselves instead of being retyped, designing a slide that helps rather than distracts, and writing a professional email that gets a useful reply &mdash; carry across every version and every competing product you will ever be handed."
+  },
+  "slos": [
+    "Use a word-processing application to create, format edit and save a multi-page document that includes features such as tables, ClipArt, borders, shading, headers and footers, as measured by exam questions, exercises and/or projects.",
+    "Use a presentation application to create, format, edit and save a presentation that includes features such as multiple slide layouts, consistent slide design, ClipArt, slide master, headers, footers, transitions and animations, as measured by exam questions, exercises and/or projects.",
+    "Use a spreadsheet application to create, format, edit and save a workbook that includes features such as formulas, functions, ClipArt, borders, shading, charts, headers and footers, as measured by exam questions, exercises, and/or projects.",
+    "Use an email and scheduling application to compose, reply and manage email as well as to create and schedule meetings using an integrated scheduler."
+  ],
+  "schedule": {
+    "phases": [
+      {
+        "title": "How Each Week Works",
+        "description": "Almost every week has the same two assignments, so once you learn the rhythm you can stop wondering what is due. The one exception is <strong>Week 2, File Management</strong>, which is a single 50-point assignment.<br><br><strong>1. MindTap Training &mdash; 25 points.</strong> I record a walkthrough of each training. Watch it, follow along in the application, and submit the training in MindTap. This is guided practice, not a test.<br><br><strong>2. MindTap Project &mdash; 100 points.</strong> Download the starter file, make the changes the instructions ask for, and submit it through MindTap.<br><br>On top of that there are <strong>two standalone projects</strong>, one for Word (Week 6) and one for Excel (Week 11), worth <strong>200 points each</strong>. Those work the same way &mdash; I give you a starter file and instructions &mdash; but you submit them to <strong>Canvas</strong> rather than MindTap, and I grade them individually. Together they are about a fifth of your grade, so give them room.<br><br><strong>Two scores get dropped.</strong> Every assignment you submit gets graded &mdash; then, at the end of the term, Canvas drops your lowest 25-point score and your lowest 100-point project score automatically. That is a real safety net for one bad week &mdash; a sick kid, a dead laptop, a week that got away from you. Use it when you need it rather than spending it in Week 2.<br><br>Everything is due <strong>Sunday at 11:59 PM</strong> of its week, except Week 15, which closes Friday 5/21.",
+        "weeks": []
+      },
+      {
+        "title": "Getting Started (Week 1)",
+        "description": "Set up your tools and get oriented.",
+        "weeks": [
+          {
+            "weekLabel": "Week 1 (2/1/2027 - 2/7/2027)",
+            "weekNumber": 1,
+            "dates": "2/1/2027 - 2/7/2027 &mdash; <strong>Intro and Online Environment</strong>",
+            "assignments": [
+              "<strong>Introductions Discussion</strong> &mdash; introduce yourself to me and to the class, and reply to a couple of your classmates (25 pts)"
+            ],
+            "deliverableDueDate": "Sunday 2/7/2027 11:59 PM",
+            "notes": "Also this week, not graded but do not put it off: install the desktop version of Microsoft 365 and get into MindTap. If either one gives you trouble, contact me and the IT Help Desk <strong>this week</strong>, not in Week 3."
+          }
+        ]
+      },
+      {
+        "title": "Microsoft Word (Weeks 2-6)",
+        "description": "File Management first, then four Word modules, closing with the Word Project.",
+        "weeks": [
+          {
+            "weekLabel": "Week 2 (2/8/2027 - 2/14/2027)",
+            "weekNumber": 2,
+            "dates": "2/8/2027 - 2/14/2027 &mdash; <strong>File Management</strong>",
+            "assignments": [
+              "<strong>File Management</strong> &mdash; one assignment (50 pts)"
+            ],
+            "deliverableDueDate": "Sunday 2/14/2027 11:59 PM",
+            "notes": "The campus is closed Friday 2/12 for Lincoln&rsquo;s Birthday. This is an asynchronous course, so the week runs as scheduled &mdash; but replies will be slower over the long weekend."
+          },
+          {
+            "weekLabel": "Week 3 (2/15/2027 - 2/21/2027)",
+            "weekNumber": 3,
+            "dates": "2/15/2027 - 2/21/2027 &mdash; <strong>Word 1</strong>",
+            "assignments": [
+              "MindTap Training (25 pts)",
+              "MindTap Project (100 pts)"
+            ],
+            "deliverableDueDate": "Sunday 2/21/2027 11:59 PM",
+            "notes": "The campus is closed Monday 2/15 for Washington&rsquo;s Birthday. Coursework is unaffected. Friday 2/19 is the last day to add this section, and the last day to drop it with nothing on your record."
+          },
+          {
+            "weekLabel": "Week 4 (2/22/2027 - 2/28/2027)",
+            "weekNumber": 4,
+            "dates": "2/22/2027 - 2/28/2027 &mdash; <strong>Word 2</strong>",
+            "assignments": [
+              "MindTap Training (25 pts)",
+              "MindTap Project (100 pts)"
+            ],
+            "deliverableDueDate": "Sunday 2/28/2027 11:59 PM"
+          },
+          {
+            "weekLabel": "Week 5 (3/1/2027 - 3/7/2027)",
+            "weekNumber": 5,
+            "dates": "3/1/2027 - 3/7/2027 &mdash; <strong>Word 3</strong>",
+            "assignments": [
+              "MindTap Training (25 pts)",
+              "MindTap Project (100 pts)"
+            ],
+            "deliverableDueDate": "Sunday 3/7/2027 11:59 PM"
+          },
+          {
+            "weekLabel": "Week 6 (3/8/2027 - 3/14/2027)",
+            "weekNumber": 6,
+            "dates": "3/8/2027 - 3/14/2027 &mdash; <strong>Word 4 + Word Project</strong>",
+            "assignments": [
+              "MindTap Training (25 pts)",
+              "MindTap Project (100 pts)",
+              "<strong>Word Project</strong> &mdash; starter file and instructions provided; <strong>submit to Canvas</strong> (200 pts)"
+            ],
+            "deliverableDueDate": "Sunday 3/14/2027 11:59 PM",
+            "notes": "Three assignments this week, and the Word Project alone is worth more than 10% of your grade. It is not accepted late without an arrangement made <em>before</em> the due date, and it is not one of the droppable scores &mdash; start it early."
+          }
+        ]
+      },
+      {
+        "title": "Microsoft Excel (Weeks 7-11)",
+        "description": "Four Excel modules, then the Excel Project.",
+        "weeks": [
+          {
+            "weekLabel": "Week 7 (3/15/2027 - 3/21/2027)",
+            "weekNumber": 7,
+            "dates": "3/15/2027 - 3/21/2027 &mdash; <strong>Excel 1</strong>",
+            "assignments": [
+              "MindTap Training (25 pts)",
+              "MindTap Project (100 pts)"
+            ],
+            "deliverableDueDate": "Sunday 3/21/2027 11:59 PM"
+          },
+          {
+            "weekLabel": "Week 8 (3/22/2027 - 3/28/2027)",
+            "weekNumber": 8,
+            "dates": "3/22/2027 - 3/28/2027 &mdash; <strong>Excel 2</strong>",
+            "assignments": [
+              "MindTap Training (25 pts)",
+              "MindTap Project (100 pts)"
+            ],
+            "deliverableDueDate": "Sunday 3/28/2027 11:59 PM",
+            "notes": "Spring break follows this week (3/29 - 4/4). No new work is assigned and nothing is due that week. Week 9 begins Monday 4/5."
+          },
+          {
+            "weekLabel": "Week 9 (4/5/2027 - 4/11/2027)",
+            "weekNumber": 9,
+            "dates": "4/5/2027 - 4/11/2027 &mdash; <strong>Excel 3</strong>",
+            "assignments": [
+              "MindTap Training (25 pts)",
+              "MindTap Project (100 pts)"
+            ],
+            "deliverableDueDate": "Sunday 4/11/2027 11:59 PM"
+          },
+          {
+            "weekLabel": "Week 10 (4/12/2027 - 4/18/2027)",
+            "weekNumber": 10,
+            "dates": "4/12/2027 - 4/18/2027 &mdash; <strong>Excel 4</strong>",
+            "assignments": [
+              "MindTap Training (25 pts)",
+              "MindTap Project (100 pts)"
+            ],
+            "deliverableDueDate": "Sunday 4/18/2027 11:59 PM"
+          },
+          {
+            "weekLabel": "Week 11 (4/19/2027 - 4/25/2027)",
+            "weekNumber": 11,
+            "dates": "4/19/2027 - 4/25/2027 &mdash; <strong>Excel Project</strong>",
+            "assignments": [
+              "<strong>Excel Project</strong> &mdash; starter file and instructions provided; <strong>submit to Canvas</strong> (200 pts)"
+            ],
+            "deliverableDueDate": "Sunday 4/25/2027 11:59 PM",
+            "notes": "No MindTap module this week &mdash; the whole week is the Excel Project, and it is worth more than 10% of your grade. Not accepted late without a prior arrangement, and not one of the droppable scores. The last day to drop with a &lsquo;W&rsquo; is Friday 4/23."
+          }
+        ]
+      },
+      {
+        "title": "PowerPoint and Outlook (Weeks 12-15)",
+        "description": "Three PowerPoint modules, then email and scheduling.",
+        "weeks": [
+          {
+            "weekLabel": "Week 12 (4/26/2027 - 5/2/2027)",
+            "weekNumber": 12,
+            "dates": "4/26/2027 - 5/2/2027 &mdash; <strong>PowerPoint 1</strong>",
+            "assignments": [
+              "MindTap Training (25 pts)",
+              "MindTap Project (100 pts)"
+            ],
+            "deliverableDueDate": "Sunday 5/2/2027 11:59 PM"
+          },
+          {
+            "weekLabel": "Week 13 (5/3/2027 - 5/9/2027)",
+            "weekNumber": 13,
+            "dates": "5/3/2027 - 5/9/2027 &mdash; <strong>PowerPoint 2</strong>",
+            "assignments": [
+              "MindTap Training (25 pts)",
+              "MindTap Project (100 pts)"
+            ],
+            "deliverableDueDate": "Sunday 5/9/2027 11:59 PM"
+          },
+          {
+            "weekLabel": "Week 14 (5/10/2027 - 5/16/2027)",
+            "weekNumber": 14,
+            "dates": "5/10/2027 - 5/16/2027 &mdash; <strong>PowerPoint 3</strong>",
+            "assignments": [
+              "MindTap Training (25 pts)",
+              "MindTap Project (100 pts)"
+            ],
+            "deliverableDueDate": "Sunday 5/16/2027 11:59 PM"
+          },
+          {
+            "weekLabel": "Week 15 (5/17/2027 - 5/21/2027)",
+            "weekNumber": 15,
+            "dates": "5/17/2027 - 5/21/2027 &mdash; <strong>Outlook</strong>",
+            "assignments": [
+              "MindTap Training (25 pts)",
+              "MindTap Project (100 pts)"
+            ],
+            "deliverableDueDate": "Friday 5/21/2027 11:59 PM",
+            "notes": "Short final week &mdash; the section ends Friday 5/21. <strong>Everything in the course closes at 11:59 PM on 5/21/2027.</strong> No work of any kind is accepted after that time, so do not save late submissions for this week."
+          }
+        ]
+      }
+    ]
+  },
+  "grading": {
+    "breakdown": [
+      {
+        "category": "MindTap Trainings (25 pts each)",
+        "percentage": 16.2,
+        "description": "13 assignments &mdash; the Week 1 Introductions Discussion plus one recorded follow-along training per module week. <strong>Your lowest score in this category is dropped</strong>, so 12 of the 13 count: 300 points."
+      },
+      {
+        "category": "MindTap Projects (100 pts each)",
+        "percentage": 59.5,
+        "description": "12 projects &mdash; download the starter file, make the requested changes, submit through MindTap. <strong>Your lowest score in this category is dropped</strong>, so 11 of the 12 count: 1100 points."
+      },
+      {
+        "category": "File Management Assignment (50 pts)",
+        "percentage": 2.7,
+        "description": "1 assignment in Week 2, 50 points. <strong>Not droppable.</strong>"
+      },
+      {
+        "category": "Word and Excel Projects (200 pts each)",
+        "percentage": 21.6,
+        "description": "2 projects, 400 points total &mdash; starter file and instructions provided, submitted to <strong>Canvas</strong> and graded individually by me. Word is due Week 6, Excel is due Week 11. <strong>Neither is droppable</strong>, and together they are more than a fifth of your grade. &mdash;&mdash; <strong>Course total: 300 + 1100 + 50 + 400 = 1850 points.</strong> About 1975 points are assigned across the term; the two dropped scores are why your grade is figured out of 1850."
+      }
+    ],
+    "scale": [
+      {
+        "grade": "A",
+        "range": "90-100%"
+      },
+      {
+        "grade": "B",
+        "range": "80-89%"
+      },
+      {
+        "grade": "C",
+        "range": "70-79%"
+      },
+      {
+        "grade": "D",
+        "range": "60-69%"
+      },
+      {
+        "grade": "F",
+        "range": "Below 60%"
+      }
+    ],
+    "totalPoints": 1850
+  },
+  "materials": {
+    "required": [
+      "<strong>Textbook:</strong> <em>The Shelly Cashman Series&reg; Collection, Microsoft&reg; 365&reg; &amp; Office&reg;</em> by Steven M. Freund, Corinne Hoisington, Rob Wilson, Karen Porter, Susan Sebok, Misty E. Vermaat, Jill West. 1st Edition, Cengage, &copy;2025. <strong>ISBN 9780357881309</strong> (6-month rental).",
+      "<strong>Alternate option &mdash; Cengage Unlimited:</strong> if you are taking other courses that use Cengage books, a Cengage Unlimited subscription is much less expensive. Both the eBook <em>and</em> the MindTap access required for this course are included in Cengage Unlimited.",
+      "<strong>MindTap access is required</strong> &mdash; nearly every graded assignment in this course is submitted through it. It is included with either purchase option above.",
+      "<strong>Microsoft 365 &mdash; free for all Mendocino College students.</strong> Install the <strong>desktop</strong> version (Windows or Mac). The web-based apps do not include every feature used in this course. Contact <a href=\"mailto:helpdesk@mendocino.edu\" style=\"color: #1e3a8a;\">helpdesk@mendocino.edu</a> if you need help installing it.",
+      "A computer running Windows 10/11 or macOS 10.14 or newer on which you can install applications. A tablet or phone is not sufficient for this course.",
+      "A reliable internet connection. If yours is limited, the Ukiah campus and the college centers have open lab computers and WiFi &mdash; plan for that rather than around it."
+    ],
+    "optional": [
+      "A USB drive or a cloud folder (OneDrive is included with your college Microsoft 365 account) for keeping a second copy of your work. Losing a project the night before it is due is the single most preventable disaster in this course.",
+      "Headphones, for the recorded training walkthroughs."
+    ]
+  },
+  "importantDates": [
+    {
+      "week": 1,
+      "event": "Section begins",
+      "description": "Monday 2/1/2027. This section runs 15 weeks, two weeks shorter than the full Spring 2027 term."
+    },
+    {
+      "week": 3,
+      "event": "Last day to add, or to drop without a &lsquo;W&rsquo;",
+      "description": "Friday 2/19/2027. If you drop by this date, the course does not appear on your record. The refund deadline is earlier. These are this section&rsquo;s own dates, not the full-term dates."
+    },
+    {
+      "week": 6,
+      "event": "Word Project due (Canvas)",
+      "description": "Sunday 3/14/2027 11:59 PM. <strong>200 points</strong> — over 10% of your grade, and not droppable. Submitted to Canvas, not MindTap."
+    },
+    {
+      "week": 8,
+      "event": "Spring break (after Week 8)",
+      "description": "3/29 - 4/4/2027. No new work is assigned and nothing is due. Week 9 begins Monday 4/5."
+    },
+    {
+      "week": 11,
+      "event": "Last day to drop with a &lsquo;W&rsquo;",
+      "description": "Friday 4/23/2027. If you drop after 2/19 and by this date, your record shows a &lsquo;W&rsquo; (withdrawal), which does not count in your GPA. Talk to me before you drop &mdash; there may be another option."
+    },
+    {
+      "week": 11,
+      "event": "Excel Project due (Canvas)",
+      "description": "Sunday 4/25/2027 11:59 PM. <strong>200 points</strong> — over 10% of your grade, and not droppable. Submitted to Canvas, not MindTap."
+    },
+    {
+      "week": 15,
+      "event": "Section ends &mdash; hard close",
+      "description": "Friday 5/21/2027 11:59 PM. All work in the course closes at this time; nothing is accepted afterward."
+    }
+  ],
+  "workload": {
+    "hoursPerWeek": 10,
+    "breakdown": "2.5 hrs lecture-equivalent + 1.5 hrs lab-equivalent + 5 hrs out-of-class per week at full-term pace, compressed",
+    "notes": "The Course Outline of Record sets this course at 68 in-class hours (42.5 lecture + 25.5 lab) and 85 out-of-class hours &mdash; 153 total student learning hours &mdash; which is 9 hours per week across a 17-week term. This section covers the same 153 hours in 15 weeks, so plan on roughly <strong>10 hours per week</strong>. In an asynchronous course the &ldquo;in-class&rdquo; hours are the recorded trainings and eBook reading; the &ldquo;lab&rdquo; hours are the time in the applications themselves. If you are consistently spending far more than 10 hours, come to student hours &mdash; that usually means a habit is costing you time, and it is fixable."
+  },
+  "policies": {
+    "attendance": "There are no synchronous meetings, but this is not a self-paced course. Attendance in an online course is measured by academic activity, not by logging in. You are expected to be active each week and to submit work every week. A student who submits nothing for two consecutive weeks and does not respond to contact may be dropped for non-participation. If something in your life makes a week impossible, message me through the Canvas Inbox before the week ends &mdash; that is not an imposition, it is the whole reason I have an inbox.",
+    "lateWork": "<strong>This policy replaces the general Assignments &amp; Late Submissions statement in the college policies below for this course.</strong> MindTap trainings and MindTap projects are accepted up to <strong>7 days</strong> after the due date with a 15% deduction; after 7 days they close. The <strong>Word Project and Excel Project</strong> are <strong>not accepted late</strong> unless you arrange it with me <em>before</em> the due date, in which case there is no penalty. Ask early and the answer is usually yes; ask afterward and it is usually no. Regardless of any arrangement, <strong>everything in the course closes at 11:59 PM on Friday 5/21/2027</strong> and nothing can be accepted after that.<br><br><strong>Dropped scores.</strong> Every submission is graded. At the end of the term Canvas drops your lowest 25-point score and your lowest 100-point project score automatically &mdash; you do not need to ask for it. A missed assignment scores zero and can be the dropped score, so one bad week does not follow you around. The Word and Excel Projects are <em>not</em> droppable. This is a safety net for the week that goes wrong, not a week off you should plan on.",
+    "makeupExams": "This course has no proctored exams and no final exam. Your grade comes entirely from the weekly MindTap trainings and projects and the two Canvas projects. MindTap training activities may be attempted more than once; projects follow the attempt limits shown in MindTap.",
+    "academicIntegrity": "All work you submit must be your own. Do not share your assignment files with other students and do not submit a file someone else built &mdash; including a file built by an AI tool. Because this course is about tool use, the AI rules are specific enough to need their own section: see <strong>AI Policy for CSC 104</strong> at the top of this page. The college's Academic Honesty policy (AP 5500.2) applies in full."
+  },
+  "aiPolicy": {
+    "title": "AI Policy for CSC 104",
+    "approach": "<strong>Limited.</strong> AI is a legitimate way to <em>learn</em> a feature. It is not a legitimate way to <em>produce</em> the file you hand in.",
+    "summary": "The outcomes for this course are performance outcomes &mdash; every one of them starts with the word <em>Use</em>. The evidence that you can use Word, Excel, PowerPoint, and Outlook is the file you built. If a tool built it, there is no evidence, and the grade measures nothing. So: ask AI anything you want about <em>how</em> something works, and then go do it yourself in the application.",
+    "scopeNote": "This policy covers CSC 104 only. Other instructors &mdash; including me, in other courses &mdash; set different rules, some far more permissive. Do not carry this policy into another class, and do not carry another class's policy into this one.",
+    "permitted": [
+      "Ask an AI assistant to explain what a feature does, what a menu is for, or what an error message means.",
+      "Ask it to translate between Windows and Mac, or between the desktop and web versions, when the steps do not match what is on your screen.",
+      "Ask it to help you troubleshoot &mdash; why a formula returns <code>#REF!</code>, why your header appears on the wrong page, why a slide layout will not stay put.",
+      "Ask it to quiz you, or to explain something from the reading a different way when the book's explanation is not landing.",
+      "Use spell check, grammar check, autocorrect, and design suggestions &mdash; these are ordinary application features, not what this policy is about."
+    ],
+    "required": [
+      "Build every file you submit yourself, in the application, with your own hands on the keyboard.",
+      "Be able to reproduce any technique in your submitted work on request. If I ask you in student hours to show me how you did something, you should be able to show me.",
+      "If AI helped you understand something, say so briefly in the submission comment. There is no penalty for this &mdash; it is a good habit and I would rather know."
+    ],
+    "notPermittedHeading": "What you may not do",
+    "notPermitted": [
+      "Have an AI tool make the changes to a starter file for you, in whole or in part, on any MindTap project or on the Word or Excel Project.",
+      "Use <strong>Microsoft 365 Copilot</strong> or any other AI feature built into the Office applications to produce graded work. Copilot ships inside the applications you are required to install, and it will happily write your document, build your formulas, or generate your slides. Turn to it after this course, not during it.",
+      "Paste a project's instructions into an AI tool and submit what comes back.",
+      "Use AI to complete a MindTap training on your behalf."
+    ],
+    "whyThisLine": "Every SLO in this course is a performance outcome: <em>use</em> a word processor, <em>use</em> a spreadsheet, <em>use</em> a presentation application, <em>use</em> an email and scheduling application. The file is not a description of the skill &mdash; it <em>is</em> the skill. There is also a practical reason. The employer who assumes you can build a working spreadsheet will find out in your first week whether that is true, and an AI tool will not be sitting beside you explaining why your absolute references broke. The point of these fifteen weeks is that you can do it.",
+    "consequences": "A submission that was produced by an AI tool rather than by you earns no credit for that assignment, and I will ask you to meet with me. A second instance is referred under the college's Academic Honesty policy (AP 5500.2). I would much rather have the conversation in Week 3 than the referral in Week 12.",
+    "uncertainty": "<strong>Not sure whether something crosses the line?</strong> Ask me <em>before</em> you submit &mdash; Canvas Inbox, student hours, or by appointment. Asking is always free and has never once counted against a student. Guessing wrong is the expensive option."
+  },
+  "_keyDatesNote": "Colleague lists 2/21/2027 (Sunday) and 4/24/2027 (Saturday). The preceding Fridays are shown because Admissions and Records is closed on weekends.",
+  "keyDates": [
+    {
+      "description": "Last Day to Add w/Instructor Approval",
+      "date": "February 19, 2027"
+    },
+    {
+      "description": "Last Day to Drop w/o a Notation",
+      "date": "February 19, 2027"
+    },
+    {
+      "description": "Last Day to Drop with a W Notation",
+      "date": "April 23, 2027"
+    },
+    {
+      "description": "Fee Refund and Pass/No Pass Deadlines",
+      "date": "Confirm the dates for this section with Admissions and Records"
+    }
+  ]
+}
