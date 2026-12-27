@@ -407,6 +407,19 @@
                 border-bottom: 2px solid #000;
             }
             
+            /* Browsers drop background colors when printing, so table headings need dark text */
+            .grading-table th {
+                background-color: #fff !important;
+                color: #000 !important;
+                border-bottom: 2px solid #000;
+            }
+            
+            /* Keep every heading on the same page as the text that follows it */
+            h1, h2, h3, h4, .week-header {
+                break-after: avoid;
+                page-break-after: avoid;
+            }
+            
             .page-break {
                 page-break-before: always;
             }
@@ -509,10 +522,13 @@
         }
 
         function renderSyllabus() {
+            // Term name is set once per term in data/college-policies.json (termName)
+            const fullTitle = `${courseData.metadata.code}: ${courseData.metadata.title}` +
+                (policiesData.termName ? ` – ${policiesData.termName}` : '');
             document.getElementById('page-title').textContent = 
-                `${courseData.metadata.code}: ${courseData.metadata.title}`;
+                fullTitle;
             document.getElementById('course-title').textContent = 
-                `${courseData.metadata.code}: ${courseData.metadata.title}`;
+                fullTitle;
             document.getElementById('course-subtitle').textContent = 
                 `${courseData.metadata.credits}-Credit ${courseData.metadata.format} Course (${courseData.metadata.creditBreakdown})`;
 
@@ -620,12 +636,18 @@
             // Grading
             html += `<h2>Grading Breakdown</h2><div class="phase-container">`;
             html += `<table class="grading-table">`;
-            html += `<thead><tr><th>Category</th><th>Percentage</th><th>Description</th></tr></thead>`;
+            // grading.basis 'points' shows a Points column and total row instead of Percentage
+            const byPoints = courseData.grading.basis === 'points';
+            html += `<thead><tr><th scope="col">Category</th><th scope="col">${byPoints ? 'Points' : 'Percentage'}</th><th scope="col">Description</th></tr></thead>`;
             html += `<tbody>`;
             courseData.grading.breakdown.forEach(item => {
-                html += `<tr><td>${item.category}</td><td>${item.percentage}%</td><td>${item.description}</td></tr>`;
+                html += `<tr><td>${item.category}</td><td>${byPoints ? item.points : `${item.percentage}%`}</td><td>${item.description}</td></tr>`;
             });
+            if (byPoints) {
+                html += `<tr><td><strong>Total</strong></td><td><strong>${courseData.grading.totalPoints.toLocaleString('en-US')}</strong></td><td></td></tr>`;
+            }
             html += `</tbody></table>`;
+            if (courseData.grading.note) html += `<p style="margin-top: 1rem;">${courseData.grading.note}</p>`;
             html += `<h3>Grade Scale</h3><ul style="list-style-type: none; padding-left: 0;">`;
             courseData.grading.scale.forEach(grade => {
                 html += `<li style="margin: 0.5rem 0;"><strong>${grade.grade}:</strong> ${grade.range}</li>`;
@@ -772,10 +794,13 @@
             let html = renderAIPolicySection();
             html += `<section><h2>Course Policies & Student Support</h2>`;
             
-            policiesData.policies.forEach(policy => {
+            // A course JSON may adjust a shared policy by code:
+            // policyOverrides: { CODE: { any field to replace, extraContent: "sentence to add" } }
+            const overrides = courseData.policyOverrides || {};
+            policiesData.policies.map(p => ({ ...p, ...(overrides[p.code] || {}) })).forEach(policy => {
                 html += `<h3>${policy.title}</h3>`;
                 html += `<div class="description-box">`;
-                html += `<p>${policy.content}</p>`;
+                html += `<p>${policy.content}${policy.extraContent ? ` ${policy.extraContent}` : ''}</p>`;
 
                 // Optional bulleted list (e.g. MONITORING policy)
                 if (Array.isArray(policy.items) && policy.items.length > 0) {
