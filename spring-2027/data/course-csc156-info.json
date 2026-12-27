@@ -1,5 +1,5 @@
 {
-  "_created": "2026-12-26 - DRAFT 2 for Spring 2027. Built from 2027-spring/source-info/csc156/syllabus.md (valid as of 2026-12-26) and the CSC 156 Course Outline of Record approved February 6, 2026, in the same folder. All dates come from syllabus.md; do not calculate, move or add any.",
+  "_created": "2026-12-26 - DRAFT 3 for Spring 2027. Built from 2027-spring/source-info/csc156/syllabus.md (valid as of 2026-12-26) and the CSC 156 Course Outline of Record approved February 6, 2026, in the same folder. All dates come from syllabus.md; do not calculate, move or add any.",
   "_sloNote": "CSLOs are quoted verbatim from the Course Outline of Record. Outcome 3 ends in a comma there.",
   "metadata": {
     "code": "CSC156-2126",
@@ -12,7 +12,7 @@
   },
   "description": {
     "catalog": "This course will introduce the methods used to properly conduct a digital forensics investigation including device, network and cloud forensics. As part of this course, the core competencies of the International Association of Computer Investigative Specialists (IACIS) Certified Forensic Computer Examiner (CFCE) program are covered. Topics covered include an overview of computer forensics as a profession; the computer investigation process; understanding operating systems boot processes and disk structures; network forensics; malware forensics; and technical report writing. Students successfully completing this course will also qualify for EC-Council's Computer Hacking Forensic Investigator (CHFI) certification exam.",
-    "expanded": "<strong>Fully online in Canvas. There are no live meetings.</strong><br><br>You'll spend the semester as a junior examiner for one fictional company, Tanoak Outfitters, a small outdoor-gear store with an office and a website. A former employee returns a USB drive with files missing. From there you'll work through five connected cases, using real forensic tools on evidence built for this class.<br><br>You'll learn to copy evidence without changing it, recover what was deleted, work out what happened and when, and write reports that someone else can check. The first answer isn't always the whole answer, so you'll also learn to test your own conclusions.<br><br>The course covers the core competencies of the Certified Forensic Computer Examiner (CFCE) program from the International Association of Computer Investigative Specialists.<br><br><strong>Valid as of December 26, 2026.</strong> Tools and details may be updated during the semester. I'll announce changes in Canvas."
+    "expanded": "<strong>Fully online in Canvas. There are no live meetings.</strong><br><br>You'll spend the semester as a junior examiner for one fictional company, Tanoak Outfitters, a small outdoor-gear store with an office and a website. A former employee returns a USB drive with files missing. From there you'll work through five connected cases, using real forensic tools on evidence built for this class.<br><br>You'll learn to copy evidence without changing it, recover what was deleted, work out what happened and when, and write reports that someone else can check. The first answer isn't always the whole answer, so you'll also learn to test your own conclusions.<br><br><strong>Valid as of December 26, 2026.</strong> Tools and details may be updated during the semester. I'll announce changes in Canvas."
   },
   "slos": [
     "Describe the fundamental concepts of incident response and forensic investigation.",
@@ -398,7 +398,7 @@
       },
       {
         "grade": "Pass/No Pass",
-        "range": "You can also take the course Pass/No Pass. Passing is 700 points."
+        "range": "You can also take the course Pass/No Pass. Passing is 700 points. If you plan to use this course toward a major for an associate degree, choose a letter grade. The college doesn't count Pass/No Pass courses toward a major."
       }
     ]
   },
@@ -479,6 +479,19 @@
   "workload": {
     "hoursPerWeek": 9,
     "breakdown": "About 2 hours of lessons, 3 hours of lab, and 4 hours of reading, practice and report work"
+  },
+  "policyOverrides": {
+    "PRIVACY": {
+      "extraContent": "The college lab machines save your lab files and notes during the semester."
+    },
+    "MONITORING": {
+      "items": [
+        "Assignment and quiz submission rates",
+        "Grades and patterns in your performance on assessments",
+        "Canvas course activity, including the quality and consistency of your participation",
+        "Your progress toward the course Student Learning Outcomes (SLOs)"
+      ]
+    }
   },
   "policies": {
     "attendance": "There are no live meetings, so doing the weekly work is how you attend. If you haven't done anything in the course by the end of the first week, message me. I may have to drop students who haven't participated.",
