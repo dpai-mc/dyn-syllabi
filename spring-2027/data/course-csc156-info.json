@@ -1,0 +1,507 @@
+{
+  "_created": "2026-12-26 - DRAFT 2 for Spring 2027. Built from 2027-spring/source-info/csc156/syllabus.md (valid as of 2026-12-26) and the CSC 156 Course Outline of Record approved February 6, 2026, in the same folder. All dates come from syllabus.md; do not calculate, move or add any.",
+  "_sloNote": "CSLOs are quoted verbatim from the Course Outline of Record. Outcome 3 ends in a comma there.",
+  "metadata": {
+    "code": "CSC156-2126",
+    "title": "Digital Forensics Fundamentals",
+    "credits": "3",
+    "creditBreakdown": "2 lecture + 3 lab hours per week",
+    "format": "Online (Asynchronous)",
+    "term": "Spring 2027. January 19 to May 21, 2027. This is a full-semester class: 17 weeks, plus spring break.",
+    "prerequisite": "None. CSC 116, Information &amp; Communication Technology Essentials, is recommended but not required."
+  },
+  "description": {
+    "catalog": "This course will introduce the methods used to properly conduct a digital forensics investigation including device, network and cloud forensics. As part of this course, the core competencies of the International Association of Computer Investigative Specialists (IACIS) Certified Forensic Computer Examiner (CFCE) program are covered. Topics covered include an overview of computer forensics as a profession; the computer investigation process; understanding operating systems boot processes and disk structures; network forensics; malware forensics; and technical report writing. Students successfully completing this course will also qualify for EC-Council's Computer Hacking Forensic Investigator (CHFI) certification exam.",
+    "expanded": "<strong>Fully online in Canvas. There are no live meetings.</strong><br><br>You'll spend the semester as a junior examiner for one fictional company, Tanoak Outfitters, a small outdoor-gear store with an office and a website. A former employee returns a USB drive with files missing. From there you'll work through five connected cases, using real forensic tools on evidence built for this class.<br><br>You'll learn to copy evidence without changing it, recover what was deleted, work out what happened and when, and write reports that someone else can check. The first answer isn't always the whole answer, so you'll also learn to test your own conclusions.<br><br>The course covers the core competencies of the Certified Forensic Computer Examiner (CFCE) program from the International Association of Computer Investigative Specialists.<br><br><strong>Valid as of December 26, 2026.</strong> Tools and details may be updated during the semester. I'll announce changes in Canvas."
+  },
+  "slos": [
+    "Describe the fundamental concepts of incident response and forensic investigation.",
+    "Conduct thorough examinations of computer hard disk drives, and other electronic data storage media to recover information and electronic data.",
+    "Perform data collection using forensic technology methods in accordance with evidence handling procedures,",
+    "Be able to generate reports which detail the approach and provide an audit trail that supports the integrity of the investigation process and any actions taken."
+  ],
+  "aiPolicy": {
+    "title": "Using AI in This Course",
+    "approach": "You may use AI tools.",
+    "scopeNote": "This policy is for CSC 156 only. Other classes have their own rules. Check each instructor's syllabus.",
+    "required": [
+      "<strong>Say so.</strong> When you use AI on something you turn in, tell me which tool and what for.",
+      "<strong>Point to the evidence.</strong> Every claim in a report must point to evidence you found yourself. You're responsible for anything the AI got wrong.",
+      "<strong>Protect people.</strong> Don't put anyone's private information into an AI tool, including your classmates' work."
+    ]
+  },
+  "schedule": {
+    "phases": [
+      {
+        "title": "How a Week Works",
+        "description": "Plan on about 9 hours a week: about 2 hours of lessons, 3 hours of lab, and 4 hours of reading, practice and report work.</p><table class=\"grading-table\"><thead><tr><th scope=\"col\">Day</th><th scope=\"col\">What happens</th></tr></thead><tbody><tr><td>Monday</td><td>The week opens, and I post a short tip about the lab</td></tr><tr><td>Wednesday</td><td>I answer open questions on the help forum</td></tr><tr><td>Sunday</td><td>The lab, the quiz, and any report or peer review are due</td></tr></tbody></table><p style=\"margin: 0.75rem 0;\">Everything is due at 11:59 pm. Five weeks are different:</p><ul style=\"list-style-type: disc; padding-left: 2rem; margin: 0.5rem 0;\"><li><strong>Week 1:</strong> starts Tuesday, January 19.</li><li><strong>Week 4:</strong> everything is due Thursday, February 11, because of the college recess.</li><li><strong>Week 5:</strong> starts Tuesday, February 16, because of the holiday.</li><li><strong>Week 16:</strong> your report draft is due Thursday, May 13, so a classmate can review it by Sunday, May 16.</li><li><strong>Week 17:</strong> everything is due Thursday, May 20, the day before class ends.</li></ul><p style=\"margin: 0.75rem 0;\">If Canvas and this syllabus disagree about a due date, go with Canvas.",
+        "weeks": []
+      },
+      {
+        "title": "Labs",
+        "description": "Every lab tells you how many findings to look for, so you know when you're done. Each has three levels:</p><ol style=\"list-style-type: decimal; padding-left: 2rem; margin: 0.5rem 0;\"><li><strong>Guided:</strong> exact steps, with pictures of what you should see.</li><li><strong>Supported:</strong> a question, the tool to use, and hints you can open.</li><li><strong>Challenge:</strong> a question only. This part is optional.</li></ol><p>",
+        "weeks": []
+      },
+      {
+        "title": "Reports",
+        "description": "Case reports use a two-page template: what you were asked, what you found, the evidence for it, how you handled that evidence, and what you still don't know. The final report is about five pages, builds on your earlier four, and comes with a 3-5 minute recording of you explaining it. Only I watch the recording.</p><p style=\"margin: 0.75rem 0;\">I grade reports on four things: accurate findings, evidence cited, careful handling, and clear writing. You'll get a score and a comment from me on these two reports:</p><table class=\"grading-table\"><thead><tr><th scope=\"col\">Report</th><th scope=\"col\">Due</th><th scope=\"col\">You'll hear back by</th></tr></thead><tbody><tr><td>Case 2</td><td>Sun Mar 14, with an optional revision by Wed Mar 24</td><td>Fri Apr 9, a week before the last day to drop with a W</td></tr><tr><td>Case 4</td><td>Sun May 2</td><td>Mon May 10, so you can use my comments in your final report</td></tr></tbody></table><p style=\"margin: 0.75rem 0;\">Reports turned in late may come back later than this.",
+        "weeks": []
+      },
+      {
+        "title": "Peer reviews",
+        "description": "You'll review a classmate's report four times: after Cases 1, 2 and 3, and on the final report draft. You'll answer three questions:</p><ol style=\"list-style-type: decimal; padding-left: 2rem; margin: 0.5rem 0;\"><li>Which finding is best supported?</li><li>Which claim needs more evidence?</li><li>What would confuse a reader who wasn't there?</li></ol><p style=\"margin: 0.75rem 0;\">You can use what you hear to improve your Case 2 report and your final report before I grade them. If there's no classmate's report for you to review, you'll get a practice report for the same credit.",
+        "weeks": []
+      },
+      {
+        "title": "Help forum",
+        "description": "One forum stays open all semester for questions about tools, setup and methods. The one rule: give hints, not answers.</p><p style=\"margin: 0.75rem 0;\">Helping a classmate earns extra credit, up to 6 points per case. At the end of each case, send me links to two posts where you helped someone.</p><table class=\"grading-table\"><thead><tr><th scope=\"col\">For helping during</th><th scope=\"col\">Send your links by</th></tr></thead><tbody><tr><td>Weeks 1-5</td><td>Sun Feb 21</td></tr><tr><td>Weeks 6-8</td><td>Sun Mar 14</td></tr><tr><td>Weeks 9-12</td><td>Sun Apr 18</td></tr><tr><td>Weeks 13-14</td><td>Sun May 2</td></tr><tr><td>Weeks 15-17</td><td>Thu May 20</td></tr></tbody></table><p>",
+        "weeks": []
+      },
+      {
+        "title": "The Cases",
+        "description": "Every case opens with a one-page \"case so far,\" so you can start fresh even if the last case didn't go well.",
+        "weeks": []
+      },
+      {
+        "title": "Getting started at Tanoak (Weeks 1-2)",
+        "description": "<strong>How do examiners work, and what are the rules?</strong>",
+        "weeks": [
+          {
+            "weekLabel": "Week 1 (Jan 19 - 24)",
+            "weekNumber": 1,
+            "dates": "Jan 19 - 24",
+            "topics": [
+              "Welcome to Tanoak: what forensic examiners do"
+            ],
+            "assignments": [
+              "<strong>Introduction post</strong>. Due Sun Jan 24",
+              "<strong>Lab 1:</strong> Connect and make your first finding. Due Sun Jan 24",
+              "<strong>Quiz 1</strong>. Due Sun Jan 24"
+            ]
+          },
+          {
+            "weekLabel": "Week 2 (Jan 25 - 31)",
+            "weekNumber": 2,
+            "dates": "Jan 25 - 31",
+            "topics": [
+              "The investigation process, being ready, custody, law and ethics"
+            ],
+            "assignments": [
+              "<strong>Lab 2:</strong> Log evidence and complete a custody form. Due Sun Jan 31",
+              "<strong>Quiz 2</strong>. Due Sun Jan 31"
+            ],
+            "notes": "Fri Jan 29 is the last day to add, to get a refund, and to drop without a W."
+          }
+        ]
+      },
+      {
+        "title": "Case 1: The returned USB drive (Weeks 3-5)",
+        "description": "<strong>What was on the drive, and what was deleted?</strong>",
+        "weeks": [
+          {
+            "weekLabel": "Week 3 (Feb 1 - 7)",
+            "weekNumber": 3,
+            "dates": "Feb 1 - 7",
+            "topics": [
+              "Case 1 begins: copying evidence safely"
+            ],
+            "assignments": [
+              "<strong>Lab 3:</strong> Image a drive and prove the copy matches. Due Sun Feb 7",
+              "<strong>Quiz 3</strong>. Due Sun Feb 7"
+            ]
+          },
+          {
+            "weekLabel": "Week 4 (Feb 8 - 11)",
+            "weekNumber": 4,
+            "dates": "Feb 8 - 11",
+            "topics": [
+              "Disks, partitions, how computers start up, and file systems"
+            ],
+            "assignments": [
+              "<strong>Lab 4:</strong> Map the drive and read file dates. Due Thu Feb 11",
+              "<strong>Quiz 4</strong>. Due Thu Feb 11"
+            ],
+            "notes": "This is a short week. Nothing is due during the college recess, Fri Feb 12 - Mon Feb 15."
+          },
+          {
+            "weekLabel": "Week 5 (Feb 16 - 21)",
+            "weekNumber": 5,
+            "dates": "Feb 16 - 21",
+            "topics": [
+              "Deleted files and how to recover them"
+            ],
+            "assignments": [
+              "<strong>Lab 5:</strong> Recover the missing files. Due Sun Feb 21",
+              "<strong>Quiz 5</strong>. Due Sun Feb 21",
+              "<strong>Case 1 report</strong>. Due Sun Feb 21"
+            ],
+            "notes": "This week starts Tuesday, February 16, because of the holiday."
+          }
+        ]
+      },
+      {
+        "title": "Case 2: The laptop (Weeks 6-8)",
+        "description": "<strong>What happened on the laptop, and when?</strong>",
+        "weeks": [
+          {
+            "weekLabel": "Week 6 (Feb 22 - 28)",
+            "weekNumber": 6,
+            "dates": "Feb 22 - 28",
+            "topics": [
+              "Case 2 begins: the Windows Registry and user activity"
+            ],
+            "assignments": [
+              "<strong>Lab 6:</strong> Show which files and USB drives were used. Due Sun Feb 28",
+              "<strong>Quiz 6</strong>. Due Sun Feb 28",
+              "<strong>Case 1 peer review</strong>. Due Sun Feb 28"
+            ]
+          },
+          {
+            "weekLabel": "Week 7 (Mar 1 - 7)",
+            "weekNumber": 7,
+            "dates": "Mar 1 - 7",
+            "topics": [
+              "Which programs ran, and Windows event logs"
+            ],
+            "assignments": [
+              "<strong>Lab 7:</strong> Read the login records. Due Sun Mar 7",
+              "<strong>Quiz 7</strong>. Due Sun Mar 7"
+            ]
+          },
+          {
+            "weekLabel": "Week 8 (Mar 8 - 14)",
+            "weekNumber": 8,
+            "dates": "Mar 8 - 14",
+            "topics": [
+              "Timelines, and how people try to hide evidence"
+            ],
+            "assignments": [
+              "<strong>Lab 8:</strong> Build the laptop timeline. Due Sun Mar 14",
+              "<strong>Quiz 8</strong>. Due Sun Mar 14",
+              "<strong>Case 2 report</strong>. Due Sun Mar 14"
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Catch-up week (Week 9)",
+        "description": "",
+        "weeks": [
+          {
+            "weekLabel": "Week 9 (Mar 15 - 21)",
+            "weekNumber": 9,
+            "dates": "Mar 15 - 21",
+            "topics": [
+              "Catch-up week, nothing new"
+            ],
+            "assignments": [
+              "<strong>Skills check 1</strong>. Due Sun Mar 21",
+              "<strong>Case 2 peer review</strong>. Due Sun Mar 21"
+            ],
+            "notes": "This is a catch-up week, so there's no lab or quiz."
+          }
+        ]
+      },
+      {
+        "title": "Case 3: The email (Weeks 10-12)",
+        "description": "<strong>Where did a suspicious email come from, and what did it do?</strong>",
+        "weeks": [
+          {
+            "weekLabel": "Week 10 (Mar 22 - 28)",
+            "weekNumber": 10,
+            "dates": "Mar 22 - 28",
+            "topics": [
+              "Case 3 begins: email crimes and cloud login records"
+            ],
+            "assignments": [
+              "<strong>Revised Case 2 report (optional)</strong>. Due Wed Mar 24",
+              "<strong>Lab 9:</strong> Trace a suspicious email. Due Sun Mar 28",
+              "<strong>Quiz 9</strong>. Due Sun Mar 28"
+            ],
+            "notes": "Spring break is next, Mon Mar 29 - Sun Apr 4. Nothing is due."
+          },
+          {
+            "weekLabel": "Week 11 (Apr 5 - 11)",
+            "weekNumber": 11,
+            "dates": "Apr 5 - 11",
+            "topics": [
+              "Malware basics"
+            ],
+            "assignments": [
+              "<strong>Lab 10:</strong> Examine a suspicious file without running it. Due Sun Apr 11",
+              "<strong>Quiz 10</strong>. Due Sun Apr 11"
+            ],
+            "notes": "You'll have your Case 2 score and comments by Fri Apr 9."
+          },
+          {
+            "weekLabel": "Week 12 (Apr 12 - 18)",
+            "weekNumber": 12,
+            "dates": "Apr 12 - 18",
+            "topics": [
+              "Memory forensics"
+            ],
+            "assignments": [
+              "<strong>Lab 11:</strong> Find a program running in memory. Due Sun Apr 18",
+              "<strong>Quiz 11</strong>. Due Sun Apr 18",
+              "<strong>Case 3 report</strong>. Due Sun Apr 18"
+            ],
+            "notes": "Fri Apr 16 is the last day to drop with a W."
+          }
+        ]
+      },
+      {
+        "title": "Case 4: The web store (Weeks 13-14)",
+        "description": "<strong>What happened to the store's website and data?</strong>",
+        "weeks": [
+          {
+            "weekLabel": "Week 13 (Apr 19 - 25)",
+            "weekNumber": 13,
+            "dates": "Apr 19 - 25",
+            "topics": [
+              "Case 4 begins: network traffic and web attacks"
+            ],
+            "assignments": [
+              "<strong>Lab 12:</strong> Follow the activity in Wireshark and web logs. Due Sun Apr 25",
+              "<strong>Quiz 12</strong>. Due Sun Apr 25",
+              "<strong>Case 3 peer review</strong>. Due Sun Apr 25"
+            ]
+          },
+          {
+            "weekLabel": "Week 14 (Apr 26 - May 2)",
+            "weekNumber": 14,
+            "dates": "Apr 26 - May 2",
+            "topics": [
+              "Linux servers and databases"
+            ],
+            "assignments": [
+              "<strong>Lab 13:</strong> Find what changed on the server. Due Sun May 2",
+              "<strong>Quiz 13</strong>. Due Sun May 2",
+              "<strong>Case 4 report</strong>. Due Sun May 2"
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Case 5: The phone and the full story (Weeks 15-17)",
+        "description": "<strong>Who did what?</strong>",
+        "weeks": [
+          {
+            "weekLabel": "Week 15 (May 3 - 9)",
+            "weekNumber": 15,
+            "dates": "May 3 - 9",
+            "topics": [
+              "Case 5 begins: mobile forensics"
+            ],
+            "assignments": [
+              "<strong>Lab 14:</strong> Read messages and app data from a phone. Due Sun May 9",
+              "<strong>Quiz 14</strong>. Due Sun May 9"
+            ]
+          },
+          {
+            "weekLabel": "Week 16 (May 10 - 16)",
+            "weekNumber": 16,
+            "dates": "May 10 - 16",
+            "topics": [
+              "Writing and presenting the full report"
+            ],
+            "assignments": [
+              "<strong>Final report draft</strong>. Due Thu May 13",
+              "<strong>Peer review</strong>. Due Sun May 16"
+            ],
+            "notes": "You'll have your Case 4 score and comments by Mon May 10. There's no lab or quiz this week. Your draft is due Thursday so a classmate can review it by Sunday."
+          },
+          {
+            "weekLabel": "Week 17 (May 17 - 21)",
+            "weekNumber": 17,
+            "dates": "May 17 - 21",
+            "topics": [
+              "Finishing up"
+            ],
+            "assignments": [
+              "<strong>Final report with recording</strong>. Due Thu May 20",
+              "<strong>Skills check 2</strong>. Due Thu May 20"
+            ],
+            "notes": "There's no lab or quiz this week. Class ends Fri May 21."
+          }
+        ]
+      }
+    ]
+  },
+  "grading": {
+    "basis": "points",
+    "totalPoints": 1000,
+    "breakdown": [
+      {
+        "category": "Labs (14)",
+        "points": 420,
+        "percentage": 42.0,
+        "description": "30 points each. Canvas checks each finding right away, and you can try again."
+      },
+      {
+        "category": "Quizzes (14)",
+        "points": 70,
+        "percentage": 7.0,
+        "description": "5 points each. Two tries, and I keep your best."
+      },
+      {
+        "category": "Skills checks (2)",
+        "points": 160,
+        "percentage": 16.0,
+        "description": "80 points each. A small new piece of evidence, with questions scored by Canvas."
+      },
+      {
+        "category": "Peer reviews (4)",
+        "points": 60,
+        "percentage": 6.0,
+        "description": "15 points each. Full credit for a completed review."
+      },
+      {
+        "category": "Case 1 and Case 3 reports",
+        "points": 60,
+        "percentage": 6.0,
+        "description": "30 points each. Full credit for a complete report."
+      },
+      {
+        "category": "Case 2 and Case 4 reports",
+        "points": 140,
+        "percentage": 14.0,
+        "description": "70 points each, graded with a short rubric."
+      },
+      {
+        "category": "Final report with recording",
+        "points": 90,
+        "percentage": 9.0,
+        "description": "Graded with the same rubric."
+      }
+    ],
+    "note": "Helping classmates on the forum can earn up to 30 points of extra credit.<br><br>The Introduction post in week 1 and the final report draft have no points of their own. The post shows me you're taking part, and the draft gets you a classmate's review before I grade the final report.",
+    "scale": [
+      {
+        "grade": "A",
+        "range": "900 points or more"
+      },
+      {
+        "grade": "B",
+        "range": "800-899 points"
+      },
+      {
+        "grade": "C",
+        "range": "700-799 points"
+      },
+      {
+        "grade": "D",
+        "range": "600-699 points"
+      },
+      {
+        "grade": "F",
+        "range": "Below 600 points"
+      },
+      {
+        "grade": "Pass/No Pass",
+        "range": "You can also take the course Pass/No Pass. Passing is 700 points."
+      }
+    ]
+  },
+  "materials": {
+    "required": [
+      "A computer, a web browser and an internet connection. A phone or tablet isn't enough for the labs.",
+      "Your college account (<code>@student.mendocino.edu</code>).",
+      "There's no textbook and nothing to buy. The Canvas lessons are the course text. Each week's reading is that week's lesson, on the topic shown in the weekly schedule.",
+      "<strong>A way to run the labs.</strong> Labs run on a ready-made Linux machine with every tool already installed. You don't need to know Linux. Choose where to run it:</p><table class=\"grading-table\"><thead><tr><th scope=\"col\">Option</th><th scope=\"col\">Good choice if</th><th scope=\"col\">What it takes</th></tr></thead><tbody><tr><td>On the college lab servers</td><td>You want the simplest start, or your computer is older</td><td>A free VPN app and a remote desktop app</td></tr><tr><td>On your own Windows PC or Intel Mac</td><td>Your internet is slow or unreliable</td><td>Free VirtualBox software, 8 GB of memory (16 GB is better) and about 60 GB of free disk space</td></tr><tr><td>On a Mac with an Apple M-series chip</td><td>Start on the college lab servers</td><td>I'll announce in Canvas when the Mac version is ready</td></tr></tbody></table><p style=\"margin: 0.75rem 0;\">The lab steps are the same either way, and you can switch at any time. Week 1 walks you through both."
+    ]
+  },
+  "importantDates": [
+    {
+      "event": "Tue Jan 19",
+      "description": "Class begins."
+    },
+    {
+      "event": "Fri Jan 29",
+      "description": "Last day to add, to get a refund, and to drop without a W."
+    },
+    {
+      "event": "Thu Feb 11",
+      "description": "Week 4 work is due."
+    },
+    {
+      "event": "Fri Feb 12 - Mon Feb 15",
+      "description": "College recess, nothing due."
+    },
+    {
+      "event": "Sun Feb 21",
+      "description": "Case 1 report due."
+    },
+    {
+      "event": "Sun Mar 14",
+      "description": "Case 2 report due."
+    },
+    {
+      "event": "Sun Mar 21",
+      "description": "Skills check 1 due."
+    },
+    {
+      "event": "Mon Mar 29 - Sun Apr 4",
+      "description": "Spring break, nothing due."
+    },
+    {
+      "event": "Fri Apr 9",
+      "description": "You'll have your Case 2 score and comments by today."
+    },
+    {
+      "event": "Fri Apr 16",
+      "description": "Last day to drop with a W."
+    },
+    {
+      "event": "Sun Apr 18",
+      "description": "Case 3 report due."
+    },
+    {
+      "event": "Sun May 2",
+      "description": "Case 4 report due."
+    },
+    {
+      "event": "Mon May 10",
+      "description": "You'll have your Case 4 score and comments by today."
+    },
+    {
+      "event": "Thu May 13",
+      "description": "Final report draft due."
+    },
+    {
+      "event": "Thu May 20",
+      "description": "Final report, recording and Skills check 2 due."
+    },
+    {
+      "event": "Fri May 21",
+      "description": "Class ends."
+    }
+  ],
+  "workload": {
+    "hoursPerWeek": 9,
+    "breakdown": "About 2 hours of lessons, 3 hours of lab, and 4 hours of reading, practice and report work"
+  },
+  "policies": {
+    "attendance": "There are no live meetings, so doing the weekly work is how you attend. If you haven't done anything in the course by the end of the first week, message me. I may have to drop students who haven't participated.",
+    "lateWork": "Life happens. Here's what you can count on, without a penalty:</p><table class=\"grading-table\"><thead><tr><th scope=\"col\">Work</th><th scope=\"col\">Stays open until</th></tr></thead><tbody><tr><td>Introduction post, and labs and quizzes for weeks 1-2</td><td>Sun Feb 7</td></tr><tr><td>Case 1 labs, quizzes and report</td><td>Sun Feb 28</td></tr><tr><td>Case 2 labs, quizzes and report</td><td>Sun Mar 21</td></tr><tr><td>Case 3 labs, quizzes and report</td><td>Sun Apr 25</td></tr><tr><td>Case 4 labs, quizzes and report</td><td>Sun May 9</td></tr><tr><td>Case 5 lab and quiz</td><td>Fri May 21</td></tr><tr><td>Skills check 1</td><td>Sun Mar 28</td></tr><tr><td>Peer reviews</td><td>One extra week, using a practice report. The last one closes Fri May 21</td></tr><tr><td>Final report draft</td><td>Please turn it in on time, because a classmate reviews it that weekend. If you miss it, you can still turn in the final report for full credit</td></tr><tr><td>Final report, recording and Skills check 2</td><td>Fri May 21, when class ends</td></tr></tbody></table><p style=\"margin: 0.75rem 0;\">A report that comes in late may miss its peer review. If you need more time than this, message me before you give up on it.",
+    "makeupExams": "There's no midterm or final exam.",
+    "academicIntegrity": "The college's Academic Honesty Policy (AP 5500.2) applies to everything you turn in.",
+    "additional": [
+      {
+        "title": "Using These Skills Responsibly",
+        "content": "What you learn here can expose people's private information. Use these tools only on the evidence I give you, or on devices and accounts you own or have written permission to examine. The people and companies in our cases are fictional, and the practice \"malware\" is a harmless program written for this class."
+      },
+      {
+        "title": "If You Join Late",
+        "content": "The last day to add is January 29. If you add after the first day, the work from weeks 1 and 2 stays open until February 7. Do Lab 1 first, because every other lab depends on being connected."
+      },
+      {
+        "title": "If a Tool Doesn't Work for You",
+        "content": "If you can't connect, or something an assignment asks for doesn't work on your computer, message me early. We can switch you to the other way of running the labs.</p><p style=\"margin: 0.75rem 0;\">If you use a screen reader, work with only a keyboard, or need another change to do the labs, message me in week 1. There will be another way to do the work for full credit."
+      },
+      {
+        "title": "Staying in Touch",
+        "content": "Message me through the Canvas Inbox. I answer within 48 hours on weekdays. If I'll be away longer than that, I'll post an announcement. If you'd like to talk, come to office hours or make an appointment on my online calendar: <a href=\"https://calendly.com/dpai\" style=\"color: #1e3a8a;\" target=\"_blank\" rel=\"noopener\">calendly.com/dpai</a>."
+      }
+    ]
+  }
+}
