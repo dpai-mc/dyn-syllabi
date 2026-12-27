@@ -142,12 +142,12 @@
     {
       "service": "For emergencies",
       "phone": "Call 911 first",
-      "available": "24/7"
+      "available": null
     },
     {
       "service": "Then call Campus Security",
       "phone": "(707) 489-8404 (call or text)",
-      "available": "24/7"
+      "available": "seven days a week"
     },
     {
       "service": "988 Suicide & Crisis Lifeline",
