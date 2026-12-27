@@ -839,10 +839,10 @@
             if (policiesData.emergencyContacts && policiesData.emergencyContacts.length > 0) {
                 html += `<h2 style="margin-top: 3rem;">Emergency Contacts</h2>`;
                 html += `<div class="slo-list">`;
-                html += `<p><strong>Available 24/7:</strong></p><ul style="list-style-type: disc; padding-left: 2rem;">`;
+                html += `<ul style="list-style-type: disc; padding-left: 2rem;">`;
                 
                 policiesData.emergencyContacts.forEach(contact => {
-                    html += `<li><strong>${contact.service}:</strong> ${contact.phone}</li>`;
+                    html += `<li><strong>${contact.service}:</strong> ${contact.phone}${contact.available ? `, available ${contact.available}` : ''}</li>`;
                 });
                 
                 html += `</ul></div>`;
