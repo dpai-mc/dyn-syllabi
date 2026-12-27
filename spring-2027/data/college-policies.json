@@ -1,7 +1,8 @@
 {
   "institution": "Mendocino College",
   "academicYear": "2026-2027",
-  "_updated": "2026-12-23 — Copied from Fall 2026 for Spring 2027; keyDates set to the full-term dates on the college Dates & Deadlines page. Late-start courses carry their own keyDates in their course JSON. 2026-12-26: removed the shared LATE policy; each course JSON now carries its own policies.lateWork.",
+  "termName": "Spring 2027",
+  "_updated": "2026-12-23 — Copied from Fall 2026 for Spring 2027; keyDates set to the full-term dates on the college Dates & Deadlines page. Late-start courses carry their own keyDates in their course JSON. 2026-12-26: removed the shared LATE policy; each course JSON now carries its own policies.lateWork. 2026-12-26: IT Help Desk and Campus Security contacts corrected by the instructor.",
   "policies": [
     {
       "code": "CANVAS",
@@ -14,7 +15,7 @@
     {
       "code": "COMMUNICATION",
       "title": "Course Communication Policy",
-      "content": "I prefer all course-related communication through the Canvas Inbox. This keeps all course correspondence organized within the Canvas shell where it's easily accessible and associated with the course. I will make every effort to respond to your messages within 24-48 hours during the week (Monday-Friday). Messages sent on weekends may take up to 72 hours for a response. For urgent matters requiring immediate attention, please contact the appropriate campus office listed in the emergency contacts section.",
+      "content": "I prefer all course-related communication through the Canvas Inbox. This keeps all course correspondence organized within the Canvas shell where it's easily accessible and associated with the course. For urgent matters requiring immediate attention, please contact the appropriate campus office listed in the emergency contacts section.",
       "contact": "Use Canvas Inbox for all course-related questions",
       "link": null,
       "linkText": null
@@ -46,7 +47,7 @@
       "code": "CONDUCT",
       "title": "Student Conduct",
       "content": "Students are expected to behave in a courteous and respectful manner which is conducive to learning. Students should not engage in academic misconduct. These standards will be the expectation in this class.",
-      "contact": "Dean of Student Services: (707) 468-3100",
+      "contact": "Vice President of Student Services: (707) 467-1037",
       "link": "https://www.mendocino.edu/sites/default/files/docs/BOT/Procedures/ap5500.1_.pdf",
       "linkText": "Student Conduct Guidelines (AP 5500.1)"
     },
@@ -70,7 +71,7 @@
     {
       "code": "PRIVACY",
       "title": "Privacy & Session Tracking",
-      "content": "This course uses interactive web-based learning modules to enhance your educational experience. These modules track your progress during each session to provide personalized feedback and ensure you complete required activities. Session-Only Tracking: All progress tracking is limited to your current browser session only. No data persists after you close your browser, and no information is stored on external servers. No Personal Data Collection: The learning modules do not collect, store, or transmit any personally identifiable information. Progress tracking is anonymous and used solely to enhance your learning experience during each session. Your privacy is protected - no tracking data is shared with third parties, and no permanent records of your session activity are maintained outside of work you voluntarily submit through Canvas assignments.",
+      "content": "Some courses include interactive web pages. These pages may track your progress within a session, so they can give you feedback and show what you've completed. To protect your privacy, we never track your progress across sessions. Canvas is separate: it keeps a record of your course activity and the work you submit.",
       "contact": "Contact instructor with privacy questions",
       "link": null,
       "linkText": null
@@ -113,7 +114,7 @@
     {
       "code": "MENTAL",
       "title": "Mental Health and Wellness",
-      "content": "Your well-being matters. Mental health support is available through Student Health Services. Crisis resources: National Suicide Prevention Lifeline (988), Crisis Text Line (text HOME to 741741).",
+      "content": "Your well-being matters. Mental health support is available through Student Health Services. Crisis resources: 988 Suicide & Crisis Lifeline (call or text 988), Crisis Text Line (text HOME to 741741).",
       "contact": null,
       "link": "https://www.mendocino.edu/support-services/health-and-wellness",
       "linkText": "Health and Wellness Services"
@@ -130,22 +131,27 @@
     {
       "code": "TECH",
       "title": "Technology Support",
-      "content": "IT Help Desk provides support for Canvas, email, and college technology. Laptop loaners and computer labs available for students needing technology access.",
-      "contact": "IT Help Desk: (707) 468-3155",
-      "contactEmail": "helpdesk@mendocino.edu",
-      "link": "https://www.mendocino.edu/it-support",
-      "linkText": "IT Support Services"
+      "content": "The IT Help Desk provides support for Canvas, email, and college technology. When the IT team isn't available, the AlterEgo AI Bot offers basic technology support 24/7. Call (707) 468-3210 or email <a href=\"mailto:askit@mendocino.edu\" style=\"color: #1e3a8a;\">askit@mendocino.edu</a>. Laptop loaners and computer labs are available for students needing technology access.",
+      "contact": "IT Help Desk: (707) 468-3210",
+      "contactEmail": "IT-Help@mendocino.edu",
+      "link": "https://it-help.mendocino.edu",
+      "linkText": "IT Help website"
     }
   ],
   "emergencyContacts": [
     {
-      "service": "Campus Security",
-      "phone": "(707) 468-3100",
+      "service": "For emergencies",
+      "phone": "Call 911 first",
       "available": "24/7"
     },
     {
-      "service": "National Suicide Prevention Lifeline",
-      "phone": "988",
+      "service": "Then call Campus Security",
+      "phone": "(707) 489-8404 (call or text)",
+      "available": "24/7"
+    },
+    {
+      "service": "988 Suicide & Crisis Lifeline",
+      "phone": "Call or text 988",
       "available": "24/7"
     },
     {

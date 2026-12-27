@@ -1,10 +1,10 @@
 {
-  "_updated": "2026-12-23 — Copied unchanged from the 2026-12-07 version. Student hours to be confirmed for Spring 2027.",
+  "_updated": "2026-12-26 - Spring 2027 student hours not set yet; placeholder shown. Fall 2026 hours kept in _fall2026StudentHours for reference (not displayed).",
   "name": "David Pai, PhD",
   "email": "dpai@mendocino.edu",
   "phone": "(707) 468-3126",
   "office": {
-    "location": "LLRC Room 4170 (in person Tuesdays) and online via Zoom",
+    "location": "LLRC Room 4170",
     "building": "Library and Learning Resource Center (LLRC)",
     "room": 4170
   },
@@ -14,6 +14,17 @@
     "note": "Use this link during online office hours or by appointment."
   },
   "studentHours": [
+    {
+      "type": "appointment",
+      "method": "<strong>Spring 2027 student hours will be posted here.</strong> Until then, meet with me by appointment",
+      "link": "https://calendly.com/dpai"
+    }
+  ],
+  "encouragementMessage": "Don't hesitate to reach out! Student hours are YOUR time. Whether you're stuck on an assignment, want a second opinion on something a tool told you, or just want to talk through where the course is going, I'm here to help. Students who use student hours consistently do better in the course. If none of the posted times work with your job or childcare, email me and we'll find a time that does.",
+  "bio": "Dr. Pai has been teaching computer science at Mendocino College since 2014. He specializes in programming education and believes in hands-on, project-based learning. His teaching philosophy centers on building confidence through incremental challenges and supportive feedback.",
+  "preferredContact": "Canvas InBox for course-related questions; email for personal/confidential matters",
+  "responseTime": "Stated in each course syllabus",
+  "_fall2026StudentHours": [
     {
       "type": "online",
       "days": "Mondays",
@@ -41,9 +52,5 @@
       "method": "OR by appointment",
       "link": "https://calendly.com/dpai"
     }
-  ],
-  "encouragementMessage": "Don't hesitate to reach out! Student hours are YOUR time. Whether you're stuck on an assignment, want a second opinion on something a tool told you, or just want to talk through where the course is going, I'm here to help. Students who use student hours consistently do better in the course. If none of the posted times work with your job or childcare, email me and we'll find a time that does.",
-  "bio": "Dr. Pai has been teaching computer science at Mendocino College since 2014. He specializes in programming education and believes in hands-on, project-based learning. His teaching philosophy centers on building confidence through incremental challenges and supportive feedback.",
-  "preferredContact": "Canvas InBox for course-related questions; email for personal/confidential matters",
-  "responseTime": "24-48 hours on weekdays; 72 hours on weekends"
+  ]
 }
