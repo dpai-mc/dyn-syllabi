@@ -1,0 +1,512 @@
+{
+  "_created": "2026-12-28 - DRAFT 4 for Spring 2027. Built from 2027-spring/source-info/csc152/syllabus-v3.md (draft 3 of 2026-12-28) and the CSC 152 Course Outline of Record approved February 6, 2026, in the same folder. All dates come from syllabus.md.",
+  "_todoBeforePosting": [
+    "Spring student hours (shared file)."
+  ],
+  "_sloNote": "CSLOs are quoted verbatim from the Course Outline of Record.",
+  "metadata": {
+    "code": "CSC152-2425",
+    "title": "Network OS and Administration",
+    "credits": "3",
+    "creditBreakdown": "2 lecture + 3 lab hours per week",
+    "format": "Online (Asynchronous)",
+    "term": "Spring 2027. Tuesday, January 19 to Friday, May 21, 2027 (17 weeks plus spring break)",
+    "prerequisite": "None. <strong>Advisory:</strong> CSC 117, Computer Network Fundamentals, <strong>and</strong> CSC 116, Information &amp; Communication Technology Essentials. An advisory is recommended preparation, not a requirement."
+  },
+  "description": {
+    "catalog": "This course will provide students with the knowledge and skills required to maintain reliable computer systems in a multi-user environment. The student will learn about system hardware, software, storage, best practices, disaster recovery, and troubleshooting, with additional coverage of virtualization, cloud technologies, security, and scalability.",
+    "expanded": "<strong>Online, asynchronous. There are no scheduled class meetings.</strong><br><br>You are the new system administrator at <strong>TechStart Solutions</strong>, a fictional consulting firm with 15 employees in four departments: Executive, Engineering, Sales and Operations. The company has outgrown its informal setup. Over the semester you build its servers and network, secure them, and prove you can recover them. Each week adds to what you built the week before.<br><br>This course transfers to CSU.<br><br><strong>Course objectives</strong></p><ul style=\"list-style-type: disc; padding-left: 2rem; margin: 0.5rem 0;\"><li>Install and configure server Operating Systems and components.</li><li>Develop and Implement Access Control Lists</li><li>Implement storage technologies, including capacity and growth planning.</li><li>Implement directory services, such as Active Directory and OpenLDAP, used to manage an organization's computers and users.</li><li>Diagnose and resolve system hardware, software, connectivity, storage and security issues.</li></ul><p>"
+  },
+  "slos": [
+    "Manage and maintain servers, including operating system (OS) configuration, access control and virtualization.",
+    "Apply physical and network data security techniques.",
+    "Configure systems for network connectivity, including physical and logical elements.",
+    "Describe disaster recovery and implement backup techniques."
+  ],
+  "schedule": {
+    "phases": [
+      {
+        "title": "Schedule at a Glance",
+        "description": "All work is due at 11:59 PM.</p><div class=\"table-scroll\" role=\"region\" aria-label=\"Schedule at a glance\" tabindex=\"0\"><table class=\"grading-table schedule-table\"><thead><tr><th scope=\"col\">Week</th><th scope=\"col\">Dates</th><th scope=\"col\">Topic</th><th scope=\"col\">Submit</th><th scope=\"col\">Due</th><th scope=\"col\">CSLO</th></tr></thead><tbody><tr><td>1</td><td>Jan 19–24</td><td>Servers and virtualization</td><td>Homework 1; introductions</td><td>Tue, Jan 26</td><td>1</td></tr><tr><td>2</td><td>Jan 25–31</td><td>Server hardware, data centers and cloud</td><td>Homework 2</td><td>Tue, Feb 2</td><td>1, 2, 3</td></tr><tr><td>3</td><td>Feb 1–7</td><td>Installing and managing Linux</td><td>Homework 3</td><td>Tue, Feb 9</td><td>1</td></tr><tr><td>4</td><td>Feb 8–14</td><td>Installing and managing Windows Server</td><td>Homework 4</td><td>Tue, Feb 16</td><td>1</td></tr><tr><td>5</td><td>Feb 16–21</td><td>Command line, scripts and remote access</td><td>Homework 5; script swap post</td><td>Tue, Feb 23</td><td>1</td></tr><tr><td>6</td><td>Feb 22–28</td><td>Users, groups and passwords</td><td>Homework 6; script swap review</td><td>Tue, Mar 2</td><td>1, 2</td></tr><tr><td>7</td><td>Mar 1–7</td><td>Permissions and access control lists</td><td>Homework 7</td><td>Tue, Mar 9</td><td>1, 2</td></tr><tr><td>8</td><td>Mar 8–14</td><td>Network setup and diagnosis</td><td>Homework 8</td><td>Tue, Mar 16</td><td>3</td></tr><tr><td>9</td><td>Mar 15–21</td><td>DNS, DHCP and firewalls</td><td>Homework 9</td><td>Tue, Mar 23</td><td>2, 3</td></tr><tr><td>10</td><td>Mar 22–28</td><td>Project 1</td><td>Project 1</td><td>Tue, Apr 6</td><td>1, 2, 3</td></tr><tr><td></td><td>Mar 29–Apr 4</td><td><strong>Spring break: nothing is due</strong></td><td></td><td></td><td></td></tr><tr><td>11</td><td>Apr 5–11</td><td>Storage, RAID and growth planning</td><td>Homework 11; Project 1 review</td><td>Tue, Apr 13</td><td>1</td></tr><tr><td>12</td><td>Apr 12–18</td><td>Active Directory and Group Policy</td><td>Homework 12</td><td>Tue, Apr 20</td><td>1, 2</td></tr><tr><td>13</td><td>Apr 19–25</td><td>OpenLDAP</td><td>Homework 13</td><td>Tue, Apr 27</td><td>1, 2</td></tr><tr><td>14</td><td>Apr 26–May 2</td><td>Security and hardening</td><td>Homework 14</td><td>Tue, May 4</td><td>2</td></tr><tr><td>15</td><td>May 3–9</td><td>Backup and disaster recovery</td><td>Homework 15; recovery plan draft</td><td>Tue, May 11</td><td>4</td></tr><tr><td>16</td><td>May 10–16</td><td>Monitoring and troubleshooting</td><td>Homework 16; recovery plan feedback</td><td>Tue, May 18</td><td>1, 2, 3</td></tr><tr><td>17</td><td>May 17–21</td><td>Final project</td><td>Final project and reflection</td><td><strong>Fri, May 21</strong></td><td>1, 2, 3, 4</td></tr></tbody></table></div><p>",
+        "weeks": []
+      },
+      {
+        "title": "How the Course Works",
+        "description": "You are the new system administrator at <strong>TechStart Solutions</strong>, a fictional consulting firm with 15 employees in four departments: Executive, Engineering, Sales and Operations. The company has outgrown its informal setup. Over the semester you build its servers and network, secure them, and prove you can recover them. Each week adds to what you built the week before.</p><p style=\"margin: 0.75rem 0;\">A normal week has three steps:</p><ol style=\"list-style-type: decimal; padding-left: 2rem; margin: 0.5rem 0;\"><li><strong>Read the lecture page.</strong> It explains the week's ideas, with examples.</li><li><strong>Do the scenario work.</strong> You carry out TechStart's request for the week on your own lab machines.</li><li><strong>Submit the homework.</strong> You answer questions in a Canvas quiz about the ideas and about what you found or built. Canvas scores it right away.</li></ol><p style=\"margin: 0.75rem 0;\">Each week opens on Monday and is due the <strong>following Tuesday at 11:59 PM</strong>, with these exceptions:</p><ul style=\"list-style-type: disc; padding-left: 2rem; margin: 0.5rem 0;\"><li>Week 1 opens on Tuesday, January 19.</li><li>Week 5 opens on Tuesday, February 16, because of the holiday.</li><li>Project 1 (Week 10) is due Tuesday, April 6, after spring break.</li><li>The final project (Week 17) is due Friday, May 21.</li></ul><p>",
+        "weeks": []
+      },
+      {
+        "title": "Your Lab Machines",
+        "description": "You work on a private set of machines on the college's servers. You reach them through a web browser after connecting to the course VPN, so to do the labs your own computer only needs the OpenVPN Connect app and a modern browser. Other students cannot reach your machines.</p><div class=\"table-scroll\" role=\"region\" aria-label=\"Lab machines\" tabindex=\"0\"><table class=\"grading-table\"><thead><tr><th scope=\"col\">Machine</th><th scope=\"col\">What it is</th><th scope=\"col\">Available from</th><th scope=\"col\">Who sets it up</th></tr></thead><tbody><tr><td><code>admin01</code></td><td>Linux desktop you work from</td><td>Week 1</td><td>Ready for you</td></tr><tr><td><code>gw01</code></td><td>pfSense gateway and firewall</td><td>Week 1</td><td>Ready for you. You configure it in Week 9.</td></tr><tr><td><code>lnx01</code></td><td>Ubuntu Server</td><td>Week 3</td><td>You install it</td></tr><tr><td><code>dc01</code></td><td>Windows Server</td><td>Week 4</td><td>You install it</td></tr></tbody></table></div><p style=\"margin: 0.75rem 0;\">VPN files, passwords and setup steps are in Canvas. <strong>Take a snapshot before each week's work</strong> so you can undo a mistake. The lab machines save your lab files and notes during the semester.",
+        "weeks": []
+      },
+      {
+        "title": "Weekly Homework",
+        "description": "Homework is open-note and has no time limit. You get three attempts, and Canvas keeps your highest score. Weeks 10 and 17 are project weeks with no homework, so there is no Homework 10 or 17.",
+        "weeks": []
+      },
+      {
+        "title": "Project 1: TechStart Server Handoff",
+        "description": "<em>Covers Weeks 3 to 9. CSLOs 1, 2 and 3. Due Tuesday, April 6.</em></p><p style=\"margin: 0.75rem 0;\">TechStart is adding a fifth department. Without step-by-step directions, you add its users, group, shared folder, DNS name and firewall rule to the environment you built. You submit:</p><ul style=\"list-style-type: disc; padding-left: 2rem; margin: 0.5rem 0;\"><li>A handoff document of up to four pages, with a network diagram, an access table and an asset list</li><li>A screen recording of about five minutes that shows the new department's access working, and access being refused where it should be. Explain what you are doing and why as you do it, out loud or in captions.</li><li>A half-page reflection on one problem you met and how you found the cause. Include one answer you checked, from AI or any other source, how you checked it, and what you found.</li></ul><table class=\"grading-table\"><thead><tr><th scope=\"col\">Rubric</th><th scope=\"col\">Points</th></tr></thead><tbody><tr><td>The new department works as requested</td><td>40</td></tr><tr><td>Access is refused where it should be</td><td>20</td></tr><tr><td>Another administrator could use the document</td><td>25</td></tr><tr><td>Reflection explains how you found the cause, and how you checked an answer</td><td>15</td></tr></tbody></table><p style=\"margin: 0.75rem 0;\">If you turn the project in on time, you'll have your score and comments by <strong>Tuesday, April 13</strong>, before the last day to drop with a W (April 16). Only I watch the recording.",
+        "weeks": []
+      },
+      {
+        "title": "Final Project: TechStart Recovery",
+        "description": "<em>Covers the whole course. All four CSLOs. Due Friday, May 21. No late submissions.</em></p><p style=\"margin: 0.75rem 0;\">TechStart loses a server's data. You show that the company can get it back, and that the rebuilt environment is secure. You submit:</p><ul style=\"list-style-type: disc; padding-left: 2rem; margin: 0.5rem 0;\"><li>A recovery plan of up to five pages, with recovery targets, the backup schedule, restore steps and a storage growth estimate</li><li>A screen recording of about seven minutes that shows a backup, the loss, the restore, and a check that the restored data and its permissions are right. Explain what you are doing and why as you do it, out loud or in captions.</li><li>A short list of the security measures in place, with the reason for each</li><li>A one-page reflection on what you would build differently, and how your troubleshooting changed over the semester. Include one answer you checked, from AI or any other source, how you checked it, and what you found.</li></ul><table class=\"grading-table\"><thead><tr><th scope=\"col\">Rubric</th><th scope=\"col\">Points</th></tr></thead><tbody><tr><td>Data and permissions are restored and checked</td><td>35</td></tr><tr><td>Recovery plan is complete and realistic</td><td>25</td></tr><tr><td>Security measures are in place and explained</td><td>20</td></tr><tr><td>Reflection uses specific examples from your own work, including an answer you checked</td><td>20</td></tr></tbody></table><p style=\"margin: 0.75rem 0;\">Only I watch the recording.",
+        "weeks": []
+      },
+      {
+        "title": "Classmate Exchanges",
+        "description": "</p><table class=\"grading-table\"><thead><tr><th scope=\"col\">Exchange</th><th scope=\"col\">What you do</th><th scope=\"col\">Due</th></tr></thead><tbody><tr><td>1. Introductions</td><td>Introduce yourself and reply to one classmate</td><td>January 26</td></tr><tr><td>2. Script swap</td><td>Post a script from Week 5, saying what each part does and how you tested it. Then review one classmate's script</td><td>Post February 23, review March 2</td></tr><tr><td>3. Project 1 review</td><td>Review two classmates' handoff documents</td><td>April 13</td></tr><tr><td>4. Recovery plan review</td><td>Post a one-page draft of your recovery plan, then give feedback on two others</td><td>Draft May 11, feedback May 18</td></tr></tbody></table><p style=\"margin: 0.75rem 0;\">In exchanges 2 and 4, the post and the review each count for half of the credit.",
+        "weeks": []
+      },
+      {
+        "title": "Weeks 1-10",
+        "description": "Building TechStart, through Project 1. Homework is due the following Tuesday at 11:59 PM.",
+        "weeks": [
+          {
+            "weekLabel": "Week 1 (Jan 19–24)",
+            "weekNumber": 1,
+            "dates": "Jan 19–24",
+            "topics": [
+              "<strong>Servers and virtualization</strong>",
+              "What servers do",
+              "Tower, rack and blade servers, and blade enclosures",
+              "Physical and virtual servers",
+              "How a hypervisor works"
+            ],
+            "assignments": [
+              "<strong>TechStart asks:</strong> Get your access working. Then recommend a type of server for three different offices.",
+              "<strong>Homework 1</strong>. Due Tue, Jan 26. It shows: you connected to the VPN, signed in to <code>admin01</code>, found the details listed there, and can justify a server type.",
+              "<strong>Classmate exchange 1: introductions</strong>. Due Tue, Jan 26"
+            ],
+            "notes": "CSLOs covered: 1."
+          },
+          {
+            "weekLabel": "Week 2 (Jan 25–31)",
+            "weekNumber": 2,
+            "dates": "Jan 25–31",
+            "topics": [
+              "<strong>Server hardware, data centers and cloud</strong>",
+              "Processors, memory, storage and network cards",
+              "Installing and maintaining components",
+              "Power, cooling and environmental controls",
+              "Cable management",
+              "Data centers",
+              "Cloud service types",
+              "Asset records"
+            ],
+            "assignments": [
+              "<strong>TechStart asks:</strong> Work out the power and cooling for a small server room, start the asset list, and decide which of three services belong in the cloud.",
+              "<strong>Homework 2</strong>. Due Tue, Feb 2. It shows: your calculations, your reading of a machine's hardware, and your cloud choices."
+            ],
+            "notes": "CSLOs covered: 1, 2, 3. January 29 is the last day to add, get a refund, or drop with nothing on your record."
+          },
+          {
+            "weekLabel": "Week 3 (Feb 1–7)",
+            "weekNumber": 3,
+            "dates": "Feb 1–7",
+            "topics": [
+              "<strong>Installing and managing Linux</strong>",
+              "Linux distributions for servers",
+              "Installation",
+              "The file system",
+              "Installing and updating software",
+              "Finding help"
+            ],
+            "assignments": [
+              "<strong>TechStart asks:</strong> Install <code>lnx01</code>, the company's first server, update it, and add it to the asset list.",
+              "<strong>Homework 3</strong>. Due Tue, Feb 9. It shows: the settings and versions on your server, and where to find things on it."
+            ],
+            "notes": "CSLOs covered: 1."
+          },
+          {
+            "weekLabel": "Week 4 (Feb 8–14)",
+            "weekNumber": 4,
+            "dates": "Feb 8–14",
+            "topics": [
+              "<strong>Installing and managing Windows Server</strong>",
+              "Windows Server editions",
+              "Installation",
+              "Server Manager",
+              "Roles and features",
+              "Updates and maintenance"
+            ],
+            "assignments": [
+              "<strong>TechStart asks:</strong> Install <code>dc01</code>, give it a name and fixed address, and add the file server role.",
+              "<strong>Homework 4</strong>. Due Tue, Feb 16. It shows: your server's settings, and which role or feature suits a given need."
+            ],
+            "notes": "CSLOs covered: 1. College holidays are February 12 and 15. Nothing is due February 12 to 15."
+          },
+          {
+            "weekLabel": "Week 5 (Feb 16–21)",
+            "weekNumber": 5,
+            "dates": "Feb 16–21",
+            "topics": [
+              "<strong>Command line, scripts and remote access</strong>",
+              "Bash and PowerShell",
+              "Short scripts",
+              "SSH and PowerShell remoting"
+            ],
+            "assignments": [
+              "<strong>TechStart asks:</strong> Manage both servers from <code>admin01</code>, and write one script for each that reports on the server's health.",
+              "<strong>Homework 5</strong>. Due Tue, Feb 23. It shows: what your scripts report, and what a given command will do.",
+              "<strong>Classmate exchange 2: script swap post</strong>. Due Tue, Feb 23"
+            ],
+            "notes": "CSLOs covered: 1. This week starts Tuesday, February 16, because of the holiday."
+          },
+          {
+            "weekLabel": "Week 6 (Feb 22–28)",
+            "weekNumber": 6,
+            "dates": "Feb 22–28",
+            "topics": [
+              "<strong>Users, groups and passwords</strong>",
+              "Accounts and groups on Linux and Windows",
+              "Password rules",
+              "Administrator rights and least privilege"
+            ],
+            "assignments": [
+              "<strong>TechStart asks:</strong> Create accounts for the 15 employees, group them by department, and limit who has administrator rights.",
+              "<strong>Homework 6</strong>. Due Tue, Mar 2. It shows: the accounts, groups and rights on your servers.",
+              "<strong>Classmate exchange 2: script swap review</strong>. Due Tue, Mar 2"
+            ],
+            "notes": "CSLOs covered: 1, 2."
+          },
+          {
+            "weekLabel": "Week 7 (Mar 1–7)",
+            "weekNumber": 7,
+            "dates": "Mar 1–7",
+            "topics": [
+              "<strong>Permissions and access control lists</strong>",
+              "Linux permissions and ownership",
+              "Linux and Windows access control lists",
+              "Inherited and effective permissions"
+            ],
+            "assignments": [
+              "<strong>TechStart asks:</strong> Give each department a private folder, add one folder that two departments share, and fix an access complaint.",
+              "<strong>Homework 7</strong>. Due Tue, Mar 9. It shows: who can and cannot open each folder, and why."
+            ],
+            "notes": "CSLOs covered: 1, 2."
+          },
+          {
+            "weekLabel": "Week 8 (Mar 8–14)",
+            "weekNumber": 8,
+            "dates": "Mar 8–14",
+            "topics": [
+              "<strong>Network setup and diagnosis</strong>",
+              "IPv4 and IPv6 addressing",
+              "Fixed and automatic addresses",
+              "Name lookup",
+              "Diagnostic tools and a method for using them"
+            ],
+            "assignments": [
+              "<strong>TechStart asks:</strong> Record the network settings of every machine, then find out why one of them has lost its connection.",
+              "<strong>Homework 8</strong>. Due Tue, Mar 16. It shows: your address records, and the cause and fix for the fault."
+            ],
+            "notes": "CSLOs covered: 3."
+          },
+          {
+            "weekLabel": "Week 9 (Mar 15–21)",
+            "weekNumber": 9,
+            "dates": "Mar 15–21",
+            "topics": [
+              "<strong>DNS, DHCP and firewalls</strong>",
+              "DNS zones and records",
+              "DHCP",
+              "Common ports and protocols",
+              "Firewall rules"
+            ],
+            "assignments": [
+              "<strong>TechStart asks:</strong> Give internal services names, reserve an address for <code>admin01</code>, and control what the office network can reach on the server network.",
+              "<strong>Homework 9</strong>. Due Tue, Mar 23. It shows: name lookups that work, and traffic that is allowed or blocked as planned."
+            ],
+            "notes": "CSLOs covered: 2, 3."
+          },
+          {
+            "weekLabel": "Week 10 (Mar 22–28)",
+            "weekNumber": 10,
+            "dates": "Mar 22–28",
+            "topics": [
+              "<strong>Project 1</strong>"
+            ],
+            "assignments": [
+              "<strong>TechStart asks:</strong> Add a fifth department and hand the environment over. The brief opens on March 8, in Week 8.",
+              "<strong>Project 1</strong>. Due Tue, Apr 6"
+            ],
+            "notes": "CSLOs covered: 1, 2, 3. There is no homework this week. Spring break is next, March 29 to April 4, and nothing is due."
+          }
+        ]
+      },
+      {
+        "title": "Weeks 11-17",
+        "description": "After spring break, through the final project. Homework is due the following Tuesday at 11:59 PM.",
+        "weeks": [
+          {
+            "weekLabel": "Week 11 (Apr 5–11)",
+            "weekNumber": 11,
+            "dates": "Apr 5–11",
+            "topics": [
+              "<strong>Storage, RAID and growth planning</strong>",
+              "Direct, network and storage-area storage",
+              "Partitions",
+              "RAID levels",
+              "Linux logical volumes",
+              "Windows storage pools",
+              "Planning for growth"
+            ],
+            "assignments": [
+              "<strong>TechStart asks:</strong> Add mirrored storage, survive a failed disk, extend a volume, and estimate when space will run out.",
+              "<strong>Homework 11</strong>. Due Tue, Apr 13. It shows: the state of your storage before and after the failure, and your growth estimate.",
+              "<strong>Classmate exchange 3: Project 1 review</strong>. Due Tue, Apr 13"
+            ],
+            "notes": "CSLOs covered: 1."
+          },
+          {
+            "weekLabel": "Week 12 (Apr 12–18)",
+            "weekNumber": 12,
+            "dates": "Apr 12–18",
+            "topics": [
+              "<strong>Active Directory and Group Policy</strong>",
+              "Domains and domain controllers",
+              "Organizational units",
+              "Domain users, groups and computers",
+              "Group Policy"
+            ],
+            "assignments": [
+              "<strong>TechStart asks:</strong> Make <code>dc01</code> the domain controller for <code>techstart.local</code>, move the staff into it, join <code>lnx01</code>, and set one company policy.",
+              "<strong>Homework 12</strong>. Due Tue, Apr 20. It shows: your domain's structure, the joined computer, and the policy taking effect."
+            ],
+            "notes": "CSLOs covered: 1, 2. April 16 is the last day to drop with a W."
+          },
+          {
+            "weekLabel": "Week 13 (Apr 19–25)",
+            "weekNumber": 13,
+            "dates": "Apr 19–25",
+            "topics": [
+              "<strong>OpenLDAP</strong>",
+              "How LDAP directories are organized",
+              "OpenLDAP setup",
+              "Adding and searching for entries",
+              "Signing in with LDAP",
+              "How it compares with Active Directory"
+            ],
+            "assignments": [
+              "<strong>TechStart asks:</strong> Test OpenLDAP on <code>lnx01</code> as a lower-cost option, and let <code>admin01</code> sign in with it.",
+              "<strong>Homework 13</strong>. Due Tue, Apr 27. It shows: your directory's entries, search results, and which directory suits a given company."
+            ],
+            "notes": "CSLOs covered: 1, 2."
+          },
+          {
+            "weekLabel": "Week 14 (Apr 26–May 2)",
+            "weekNumber": 14,
+            "dates": "Apr 26–May 2",
+            "topics": [
+              "<strong>Security and hardening</strong>",
+              "Physical security",
+              "Hardening Linux and Windows",
+              "Secure sign-in",
+              "Encryption in storage and in transit",
+              "Updates",
+              "Secure disposal of storage"
+            ],
+            "assignments": [
+              "<strong>TechStart asks:</strong> Close the gaps on a security checklist for both servers, encrypt one volume, and write the disposal rule for old drives.",
+              "<strong>Homework 14</strong>. Due Tue, May 4. It shows: settings before and after your changes, and why each one matters."
+            ],
+            "notes": "CSLOs covered: 2. The final project brief opens on April 26."
+          },
+          {
+            "weekLabel": "Week 15 (May 3–9)",
+            "weekNumber": 15,
+            "dates": "May 3–9",
+            "topics": [
+              "<strong>Backup and disaster recovery</strong>",
+              "Recovery targets",
+              "Full, incremental and differential backups",
+              "Schedules",
+              "Testing restores",
+              "High availability"
+            ],
+            "assignments": [
+              "<strong>TechStart asks:</strong> Automate a backup on each server, delete something, and bring it back.",
+              "<strong>Homework 15</strong>. Due Tue, May 11. It shows: your backups running, your restored files matching the originals, and the right strategy for a given business.",
+              "<strong>Classmate exchange 4: recovery plan draft</strong>. Due Tue, May 11"
+            ],
+            "notes": "CSLOs covered: 4."
+          },
+          {
+            "weekLabel": "Week 16 (May 10–16)",
+            "weekNumber": 16,
+            "dates": "May 10–16",
+            "topics": [
+              "<strong>Monitoring and troubleshooting</strong>",
+              "Performance monitoring",
+              "Reading logs",
+              "A troubleshooting method",
+              "Hardware, software, network, storage and security faults"
+            ],
+            "assignments": [
+              "<strong>TechStart asks:</strong> Clear a queue of support tickets from faults placed on your machines.",
+              "<strong>Homework 16</strong>. Due Tue, May 18. It shows: the cause of each fault, the evidence for it, and your fix.",
+              "<strong>Classmate exchange 4: recovery plan feedback</strong>. Due Tue, May 18",
+              "<strong>Optional, no credit:</strong> an introduction to Splunk, a widely used tool for searching logs."
+            ],
+            "notes": "CSLOs covered: 1, 2, 3."
+          },
+          {
+            "weekLabel": "Week 17 (May 17–21)",
+            "weekNumber": 17,
+            "dates": "May 17–21",
+            "topics": [
+              "<strong>Final project</strong>"
+            ],
+            "assignments": [
+              "<strong>TechStart asks:</strong> Prove that the company can recover. There is no new material.",
+              "<strong>Final project and reflection</strong>. Due Fri, May 21"
+            ],
+            "notes": "CSLOs covered: 1, 2, 3, 4. There is no homework this week. All work is due May 21, the last day of class."
+          }
+        ]
+      }
+    ]
+  },
+  "grading": {
+    "breakdown": [
+      {
+        "category": "Weekly homework (15)",
+        "percentage": 50,
+        "description": "Scored by Canvas. Your lowest score is dropped."
+      },
+      {
+        "category": "Project 1",
+        "percentage": 15,
+        "description": "Short rubric, scored by me."
+      },
+      {
+        "category": "Final project and reflection",
+        "percentage": 25,
+        "description": "Short rubric, scored by me."
+      },
+      {
+        "category": "Classmate exchanges (4)",
+        "percentage": 10,
+        "description": "Complete or incomplete. 2.5% each."
+      }
+    ],
+    "note": "<strong>There are no exams.</strong> The final project and its reflection take the place of a final.",
+    "scale": [
+      {
+        "grade": "A",
+        "range": "90% or higher"
+      },
+      {
+        "grade": "B",
+        "range": "80% to below 90%"
+      },
+      {
+        "grade": "C",
+        "range": "70% to below 80%"
+      },
+      {
+        "grade": "D",
+        "range": "60% to below 70%"
+      },
+      {
+        "grade": "F",
+        "range": "Below 60%"
+      },
+      {
+        "grade": "Pass/No Pass",
+        "range": "You can also take the course Pass/No Pass. Passing is 70%. The last day to apply is May 21. If you plan to use this course toward a major for an associate degree, choose a letter grade. The college doesn't count Pass/No Pass courses toward a major."
+      }
+    ]
+  },
+  "materials": {
+    "required": [
+      "<strong>A Windows or macOS computer.</strong> These are the only platforms supported in this course.",
+      "<strong>A modern browser and the OpenVPN Connect app.</strong> You don't install any servers on your own computer.",
+      "<strong>A way to record your screen,</strong> for the two projects. Windows 11 (Snipping Tool) and macOS (Screenshot) both include one. You also need a microphone, or you can add captions instead.",
+      "<strong>No textbook.</strong> The Canvas lecture pages are the course text. Each week's reading is that week's lecture page, on the topic shown in the schedule.",
+      "<strong>If your computer has an ARM processor</strong> (such as a Snapdragon laptop or a Mac with Apple silicon), I'll make every effort to support it, but it may not work for everything in this course."
+    ]
+  },
+  "importantDates": [
+    {
+      "event": "January 19",
+      "description": "Week 1 opens."
+    },
+    {
+      "event": "January 26",
+      "description": "Week 1 work is due."
+    },
+    {
+      "event": "January 29",
+      "description": "Last day to add, get a refund, or drop with nothing on your record."
+    },
+    {
+      "event": "February 12 and 15",
+      "description": "College holidays. Nothing is due February 12 to 15."
+    },
+    {
+      "event": "March 29 to April 4",
+      "description": "Spring break."
+    },
+    {
+      "event": "April 6",
+      "description": "Project 1 is due."
+    },
+    {
+      "event": "April 16",
+      "description": "Last day to drop with a W."
+    },
+    {
+      "event": "May 21",
+      "description": "Last day of class. All work is due. Last day to apply for Pass/No Pass."
+    }
+  ],
+  "workload": {
+    "hoursPerWeek": 9,
+    "breakdown": "Lecture pages, scenario work on your lab machines, homework, projects and classmate exchanges"
+  },
+  "policyOverrides": {
+    "PRIVACY": {
+      "extraContent": "The college lab machines save your lab files and notes during the semester."
+    }
+  },
+  "aiPolicy": {
+    "title": "Using AI in This Course",
+    "approach": "You may use AI tools, including for scripts and configurations.",
+    "summary": "AI often gives answers that sound right and are wrong, and an administrator has to catch the mistake before it reaches a server. So the goal is to know the concepts well enough to check what AI tells you.</p><p style=\"margin: 0.75rem 0;\">Here is where you show that you understand the work:</p><ul style=\"list-style-type: disc; padding-left: 2rem; margin: 0.5rem 0;\"><li><strong>Homework:</strong> some questions show an answer with a mistake in it and ask you to find the mistake.</li><li><strong>Script swap:</strong> your post says what each part of your script does and how you tested it.</li><li><strong>Project recordings:</strong> you explain what you are doing and why as you do it, out loud or in captions.</li><li><strong>Project reflections:</strong> you describe one answer you checked, from AI or any other source, how you checked it, and what you found.</li></ul><p style=\"margin: 0.75rem 0;\">If your work doesn't show that you understand it, I may ask you to explain it to me before I score it.",
+    "scopeNote": "This policy is for CSC 152 only. Other classes have their own rules. Check each instructor's syllabus.",
+    "required": [
+      "<strong>Say so.</strong> When you use AI on something you turn in, tell me which tool and what for.",
+      "<strong>Check it.</strong> Test what AI gives you on your own lab machines, and compare it with the lecture page or official documentation. Every result you report must come from work you did on your own machines. You're responsible for anything the AI got wrong.",
+      "<strong>Be able to explain it.</strong> Don't turn in a command, script or setting that you can't explain.",
+      "<strong>Protect people and systems.</strong> Don't put anyone's private information, including your classmates' work, or any passwords or VPN files into an AI tool."
+    ]
+  },
+  "policies": {
+    "attendance": "There are no scheduled class meetings. Finish the Week 1 work by January 26. It confirms that you can reach your lab machines while there is still time to fix problems or change your schedule. Students who have not submitted Homework 1 or posted an introduction by then may be dropped. If you add the class after January 26, this date does not apply to you.",
+    "lateWork": "</p><table class=\"grading-table\"><thead><tr><th scope=\"col\">Work</th><th scope=\"col\">If it's late</th></tr></thead><tbody><tr><td>Homework and Project 1</td><td>Loses 10% for each day late, for up to three days. After that it scores zero.</td></tr><tr><td><strong>Final project</strong></td><td><strong>No late submissions are accepted.</strong> This is an exception to the three-day late period, because the semester ends on May 21.</td></tr><tr><td>Exchange 1 (introductions), and the reviews in exchanges 2 and 3</td><td>Open one extra week, without a penalty.</td></tr><tr><td>Exchange 4 feedback</td><td>Due May 18, with no extra time, because your classmates need it for the final project.</td></tr></tbody></table><p style=\"margin: 0.75rem 0;\">Nothing is accepted after Friday, May 21. If something serious comes up, message me before the due date.</p><p style=\"margin: 0.75rem 0;\"><strong>Post your script and your recovery plan draft on time,</strong> because a classmate reviews them. If you miss a post, you can still do the review for its half of the credit. If you miss the recovery plan draft, you can still turn in the final project for full credit. If there's no classmate's work for you to review, you'll get a practice one for the same credit. A Project 1 that comes in late may miss its classmate review.</p><p style=\"margin: 0.75rem 0;\"><strong>If the lab machines are down for everyone,</strong> due dates move by at least the length of the outage. Nothing can move past May 21, so if an outage happens in the last week, I'll post what to do.",
+    "makeupExams": "There are no exams. The final project and its reflection take the place of a final.",
+    "academicIntegrity": "You may discuss ideas and help each other troubleshoot. The configurations, answers, recordings and writing you submit must be your own work, not a classmate's. AI help is allowed under the rules in \"Using AI in this course.\" The college's Academic Honesty Policy (AP 5500.2) applies to everything you turn in.",
+    "additional": [
+      {
+        "title": "Lab Use",
+        "content": "Work only on your own machines. Never scan or try to enter anyone else's. Do not share your VPN files or passwords."
+      },
+      {
+        "title": "If You Join Late",
+        "content": "The last day to add is January 29. If you add after the class starts, there generally isn't time to make up activities you missed. Work you can no longer turn in scores zero, but one late start doesn't have to hurt your grade:</p><ul style=\"list-style-type: disc; padding-left: 2rem; margin: 0.5rem 0;\"><li><strong>Homework 1</strong> is due January 26 and closes January 29, with the usual late deduction. If you miss it, that zero can be the lowest homework score that is dropped for every student.</li><li><strong>Introductions</strong> stay open until February 2, without a penalty.</li><li><strong>Homework 2</strong> is due February 2, so you can still turn it in on time.</li></ul><p style=\"margin: 0.75rem 0;\">Even if you miss Homework 1, you still need to connect to your lab machines, because every other week depends on it. If you missed something else that the TechStart scenario depends on, message me as soon as you add the class. We'll work it out case by case."
+      },
+      {
+        "title": "If You Have a Problem Using the Course Resources",
+        "content": "<strong>If you have a problem using the course resources,</strong> message me early. We'll work together to see what solutions we can find. If you use a screen reader, work with only a keyboard, or need another change to do the labs or recordings, message me in Week 1."
+      },
+      {
+        "title": "Staying in Touch",
+        "content": "Message me through the Canvas Inbox. I answer within 48 hours on weekdays. If I'll be away longer than that, I'll post an announcement. If you'd like to talk, come to student hours or <a href=\"https://calendly.com/dpai\" style=\"color: #1e3a8a;\" target=\"_blank\" rel=\"noopener\">make an appointment</a>.</p><ul style=\"list-style-type: disc; padding-left: 2rem; margin: 0.5rem 0;\"><li><strong>Every week:</strong> an announcement from me on what is coming and what the class found difficult.</li><li><strong>All semester:</strong> an open help forum where you can ask questions and help each other. I read it and join in.</li><li><strong>Four times:</strong> a graded exchange with classmates, such as reviewing a script or a project.</li><li><strong>On both projects:</strong> written feedback from me.</li></ul><p>"
+      }
+    ]
+  }
+}
